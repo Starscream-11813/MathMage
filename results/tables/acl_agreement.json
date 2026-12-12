@@ -65,23 +65,23 @@
  },
  "sat216": {
   "unanimous": {
-   "units": 51,
-   "member_correct": 139,
-   "member_n": 153,
+   "units": 50,
+   "member_correct": 138,
+   "member_n": 150,
    "program_answered": 33,
    "program_correct": 23,
-   "share": 0.2361111111111111,
-   "member_acc": 0.9084967320261438,
+   "share": 0.23148148148148148,
+   "member_acc": 0.92,
    "program_acc": 0.696969696969697
   },
   "all differ": {
-   "units": 108,
+   "units": 109,
    "member_correct": 36,
-   "member_n": 324,
+   "member_n": 327,
    "program_answered": 54,
    "program_correct": 30,
-   "share": 0.5,
-   "member_acc": 0.1111111111111111,
+   "share": 0.5046296296296297,
+   "member_acc": 0.11009174311926606,
    "program_acc": 0.5555555555555556
   },
   "2-1 split": {

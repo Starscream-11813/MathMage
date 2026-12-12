@@ -1,0 +1,264 @@
+{
+ "created_at_utc": "2026-11-14T11:21:13.813343+00:00",
+ "method": "MathMage-D",
+ "code_sha256": {
+  "v8_mathmage_d.py": "4dda9709d92230149e595b549d6b1056f33cd3e756115bcb2f07d4bcac9e4336",
+  "v8_fit_d.py": "5dd6520f52056ee21f90c38212129ee8281c40fd6a6fe6fdd493757a6d7b2f73"
+ },
+ "knee_rule": "cheapest development operating point within one percentage point of the best development accuracy (2-fold family cross-fitted revision parameters)",
+ "prior": "independent N(0, 2^2) on d_plus, d_minus and logit(k_echo)",
+ "teams": {
+  "sat26": {
+   "revision": {
+    "d_plus": 3.41891785674788,
+    "d_minus": -0.3289600999085347,
+    "k_echo": 0.7592278157630042
+   },
+   "revision_nll_per_unit": 1.5710988451209922,
+   "revision_by_fold": {
+    "0": {
+     "d_plus": 3.542834695574169,
+     "d_minus": -0.45889614645622223,
+     "k_echo": 0.7421876359165959
+    },
+    "1": {
+     "d_plus": 3.195695627466386,
+     "d_minus": -0.1539728689003011,
+     "k_echo": 0.7700335056445894
+    }
+   },
+   "mu_star_16": 23.14821768897697,
+   "mu_D": 5.0,
+   "knee_point": {
+    "mu": 5.0,
+    "accuracy": 0.7953900266400267,
+    "cost_usd": 0.026795502680213905,
+    "revisions_per_unit": 0.5454545454545454,
+    "n": 187
+   },
+   "development_curve": [
+    {
+     "mu": 0.0,
+     "accuracy": 0.7900557775557775,
+     "cost_usd": 0.0353315931224599,
+     "revisions_per_unit": 1.3101604278074865,
+     "n": 187
+    },
+    {
+     "mu": 1.0,
+     "accuracy": 0.7900557775557775,
+     "cost_usd": 0.030157122680748664,
+     "revisions_per_unit": 0.7807486631016043,
+     "n": 187
+    },
+    {
+     "mu": 2.0,
+     "accuracy": 0.7900557775557775,
+     "cost_usd": 0.0288999930973262,
+     "revisions_per_unit": 0.679144385026738,
+     "n": 187
+    },
+    {
+     "mu": 3.0,
+     "accuracy": 0.7963057775557776,
+     "cost_usd": 0.02850354950641711,
+     "revisions_per_unit": 0.6577540106951871,
+     "n": 187
+    },
+    {
+     "mu": 4.0,
+     "accuracy": 0.8010676823176823,
+     "cost_usd": 0.027672937674866314,
+     "revisions_per_unit": 0.6096256684491979,
+     "n": 187
+    },
+    {
+     "mu": 5.0,
+     "accuracy": 0.7953900266400267,
+     "cost_usd": 0.026795502680213905,
+     "revisions_per_unit": 0.5454545454545454,
+     "n": 187
+    },
+    {
+     "mu": 6.0,
+     "accuracy": 0.7852938727938727,
+     "cost_usd": 0.026023060483422462,
+     "revisions_per_unit": 0.49732620320855614,
+     "n": 187
+    },
+    {
+     "mu": 8.0,
+     "accuracy": 0.7790438727938728,
+     "cost_usd": 0.02548241197754011,
+     "revisions_per_unit": 0.45989304812834225,
+     "n": 187
+    },
+    {
+     "mu": 10.0,
+     "accuracy": 0.7790438727938728,
+     "cost_usd": 0.025295072405347594,
+     "revisions_per_unit": 0.42780748663101603,
+     "n": 187
+    },
+    {
+     "mu": 12.0,
+     "accuracy": 0.7790438727938728,
+     "cost_usd": 0.024909337879144382,
+     "revisions_per_unit": 0.41711229946524064,
+     "n": 187
+    },
+    {
+     "mu": 15.0,
+     "accuracy": 0.7665438727938728,
+     "cost_usd": 0.023892201751871657,
+     "revisions_per_unit": 0.3155080213903743,
+     "n": 187
+    },
+    {
+     "mu": 20.0,
+     "accuracy": 0.7665438727938728,
+     "cost_usd": 0.02350331169251337,
+     "revisions_per_unit": 0.3155080213903743,
+     "n": 187
+    },
+    {
+     "mu": 23.15,
+     "accuracy": 0.7493277555777557,
+     "cost_usd": 0.022711047990374333,
+     "revisions_per_unit": 0.2192513368983957,
+     "n": 187
+    }
+   ],
+   "cost_estimate_usd": {
+    "deepseek-v3": 0.0026968608000000004,
+    "gpt-5-mini-low": 0.004894,
+    "haiku-4.5": 0.013771
+   },
+   "epsilon": 0.002,
+   "mode": "both",
+   "max_revisions": 3,
+   "development_data": {
+    "mathmage16": "runs\\live_20261018\\program_v6\\sat26\\fresh_mm",
+    "revisions": "runs\\live_20261018\\program_v7\\sat26\\fresh_debate_p",
+    "units": 187,
+    "units_sha256": "03c6051b9c557abfe6752c4939c129f389a78de84a55e728413aeb7e8138d38a"
+   },
+   "posterior_artifact_sha256": "70eab1e8910f034a4eea9ceb9f7a250bf4148be2f667056b00558dfcf1db147a"
+  },
+  "lane": {
+   "revision": {
+    "d_plus": 2.662713340491248,
+    "d_minus": -1.9382787321946857,
+    "k_echo": 0.7376950431044876
+   },
+   "revision_nll_per_unit": 1.5836310284496842,
+   "revision_by_fold": {
+    "0": {
+     "d_plus": 2.386585148685837,
+     "d_minus": -1.7943830727994485,
+     "k_echo": 0.7298213723523902
+    },
+    "1": {
+     "d_plus": 2.9655459574030507,
+     "d_minus": -2.1691145171755988,
+     "k_echo": 0.7479799155535688
+    }
+   },
+   "mu_star_16": 420.30719218835964,
+   "mu_D": 200.0,
+   "knee_point": {
+    "mu": 200.0,
+    "accuracy": 0.7753930964868465,
+    "cost_usd": 0.001923017165775401,
+    "revisions_per_unit": 0.09893048128342247,
+    "n": 1496
+   },
+   "development_curve": [
+    {
+     "mu": 0.0,
+     "accuracy": 0.7794923826173827,
+     "cost_usd": 0.0028556997259358294,
+     "revisions_per_unit": 1.6310160427807487,
+     "n": 1496
+    },
+    {
+     "mu": 10.0,
+     "accuracy": 0.7805983079420579,
+     "cost_usd": 0.002609680387700535,
+     "revisions_per_unit": 1.1537433155080214,
+     "n": 1496
+    },
+    {
+     "mu": 25.0,
+     "accuracy": 0.7850417811355312,
+     "cost_usd": 0.002374849699197861,
+     "revisions_per_unit": 0.7814171122994652,
+     "n": 1496
+    },
+    {
+     "mu": 50.0,
+     "accuracy": 0.7822646103896104,
+     "cost_usd": 0.002188855381016043,
+     "revisions_per_unit": 0.5046791443850267,
+     "n": 1496
+    },
+    {
+     "mu": 75.0,
+     "accuracy": 0.7844803633866133,
+     "cost_usd": 0.0020976496189839574,
+     "revisions_per_unit": 0.3449197860962567,
+     "n": 1496
+    },
+    {
+     "mu": 100.0,
+     "accuracy": 0.7745239135864136,
+     "cost_usd": 0.0019842708556149736,
+     "revisions_per_unit": 0.19518716577540107,
+     "n": 1496
+    },
+    {
+     "mu": 150.0,
+     "accuracy": 0.7732590326340326,
+     "cost_usd": 0.001955416323529412,
+     "revisions_per_unit": 0.1463903743315508,
+     "n": 1496
+    },
+    {
+     "mu": 200.0,
+     "accuracy": 0.7753930964868465,
+     "cost_usd": 0.001923017165775401,
+     "revisions_per_unit": 0.09893048128342247,
+     "n": 1496
+    },
+    {
+     "mu": 300.0,
+     "accuracy": 0.7687203421578421,
+     "cost_usd": 0.00189624814171123,
+     "revisions_per_unit": 0.07419786096256685,
+     "n": 1496
+    },
+    {
+     "mu": 420.31,
+     "accuracy": 0.753661963036963,
+     "cost_usd": 0.0018821693449197863,
+     "revisions_per_unit": 0.07754010695187166,
+     "n": 1496
+    }
+   ],
+   "cost_estimate_usd": {
+    "gpt-oss-120b-low": 0.00036165000000000004
+   },
+   "epsilon": 0.002,
+   "mode": "both",
+   "max_revisions": 3,
+   "development_data": {
+    "mathmage16": "runs\\live_20261018\\program_v6\\lane\\fresh_mm",
+    "revisions": "runs\\live_20261018\\program_v7\\lane\\fresh_debate_p",
+    "units": 1496,
+    "units_sha256": "baf5582f69ccdf68e47db0dfc1b7bb44561e24a2a164df6db0bdda0b668a231b"
+   },
+   "posterior_artifact_sha256": "ff0207dddf27ec152676f15a3aa2510811dfe866ce7cee05058b397c5b6b1da2"
+  }
+ },
+ "sha256": "626761b6720a2d9738855a3113d73cca75102746e6675a6bfac0d1b3825e5e13"
+}

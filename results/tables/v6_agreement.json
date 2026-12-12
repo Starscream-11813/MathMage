@@ -3,46 +3,46 @@
   "n_units": 187,
   "patterns": {
    "2-1 split": {
-    "units": 51,
-    "share": 0.2727272727272727,
-    "member_acc": 0.45751633986928103,
+    "units": 50,
+    "share": 0.26737967914438504,
+    "member_acc": 0.46,
     "by_member": {
      "deepseek-v3": {
-      "acc": 0.5098039215686274,
-      "n": 51
+      "acc": 0.5,
+      "n": 50
      },
      "gpt-5-mini-low": {
-      "acc": 0.6470588235294118,
-      "n": 51
+      "acc": 0.66,
+      "n": 50
      },
      "haiku-4.5": {
-      "acc": 0.21568627450980393,
-      "n": 51
+      "acc": 0.22,
+      "n": 50
      }
     },
-    "program_acc": 0.5,
-    "program_answered": 32
+    "program_acc": 0.5161290322580645,
+    "program_answered": 31
    },
    "all differ": {
-    "units": 72,
-    "share": 0.3850267379679144,
-    "member_acc": 0.16203703703703703,
+    "units": 73,
+    "share": 0.39037433155080214,
+    "member_acc": 0.1598173515981735,
     "by_member": {
      "deepseek-v3": {
-      "acc": 0.05555555555555555,
-      "n": 72
+      "acc": 0.0547945205479452,
+      "n": 73
      },
      "gpt-5-mini-low": {
-      "acc": 0.4305555555555556,
-      "n": 72
+      "acc": 0.4246575342465753,
+      "n": 73
      },
      "haiku-4.5": {
       "acc": 0.0,
-      "n": 72
+      "n": 73
      }
     },
-    "program_acc": 0.5,
-    "program_answered": 38
+    "program_acc": 0.48717948717948717,
+    "program_answered": 39
    },
    "unanimous": {
     "units": 64,
@@ -71,43 +71,43 @@
   "n_units": 1496,
   "patterns": {
    "unanimous": {
-    "units": 722,
-    "share": 0.48262032085561496,
-    "member_acc": 0.9044321329639889,
+    "units": 720,
+    "share": 0.48128342245989303,
+    "member_acc": 0.9037037037037037,
     "by_member": {
      "gpt-oss-120b-low": {
-      "acc": 0.9044321329639889,
-      "n": 2166
+      "acc": 0.9037037037037037,
+      "n": 2160
      }
     },
-    "program_acc": 0.8725868725868726,
-    "program_answered": 518
+    "program_acc": 0.874031007751938,
+    "program_answered": 516
    },
    "all differ": {
-    "units": 389,
-    "share": 0.2600267379679144,
-    "member_acc": 0.11139674378748929,
+    "units": 393,
+    "share": 0.2627005347593583,
+    "member_acc": 0.1111111111111111,
     "by_member": {
      "gpt-oss-120b-low": {
-      "acc": 0.11139674378748929,
-      "n": 1167
+      "acc": 0.1111111111111111,
+      "n": 1179
      }
     },
-    "program_acc": 0.7174887892376681,
-    "program_answered": 223
+    "program_acc": 0.7142857142857143,
+    "program_answered": 224
    },
    "2-1 split": {
-    "units": 385,
-    "share": 0.25735294117647056,
-    "member_acc": 0.41904761904761906,
+    "units": 383,
+    "share": 0.2560160427807487,
+    "member_acc": 0.41688424717145345,
     "by_member": {
      "gpt-oss-120b-low": {
-      "acc": 0.41904761904761906,
-      "n": 1155
+      "acc": 0.41688424717145345,
+      "n": 1149
      }
     },
-    "program_acc": 0.7792792792792793,
-    "program_answered": 222
+    "program_acc": 0.7802690582959642,
+    "program_answered": 223
    }
   }
  }

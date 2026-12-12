@@ -1,0 +1,73 @@
+{
+  "purpose": "v8 fifth wave: fresh post-cutoff contests transcribed from official sources; earlier registries unchanged",
+  "items": 117,
+  "cells": [
+    "cmm_2026",
+    "hmmt_nov_2026_guts",
+    "nysml_2026",
+    "pmo_2025",
+    "purple_comet_2026"
+  ],
+  "per_contest": {
+    "purple_comet_2026": {
+      "total": 30,
+      "kept": 30,
+      "excluded": {}
+    },
+    "pmo_2025": {
+      "total": 23,
+      "kept": 23,
+      "excluded": {}
+    },
+    "nysml_2026": {
+      "total": 23,
+      "kept": 19,
+      "excluded": {
+        "figure-dependent": 2,
+        "answer is a set (six values of a)": 1,
+        "answer is a list of two values": 1
+      }
+    },
+    "cmm_2026": {
+      "total": 16,
+      "kept": 15,
+      "excluded": {
+        "ambiguous statement": 1
+      }
+    },
+    "hmmt_nov_2026_guts": {
+      "total": 36,
+      "kept": 30,
+      "excluded": {
+        "figure-dependent": 3,
+        "estimation problem (scored by closeness); official answer is": 1,
+        "estimation problem (scored by closeness to the true value)": 2
+      }
+    }
+  },
+  "near_duplicate_threshold": 0.85,
+  "near_duplicates": [],
+  "excluded_after_transcription": {},
+  "items_sha256": "e43259cf18cfbe1e868d0972d992bf67eaecccd1eb8c8a42a98a962ccf41dec1",
+  "answers_sha256": "365454da107b9a6f282e67d2ec345f6a724044f3cbab46311e07584aa7864879",
+  "transcriptions_sha256": {
+    "purple_comet_2026": "5d05c3f598f80b5766859507add9dafb30fb17d1390f0483347e81928f9a26b7",
+    "pmo_2025": "d2845da4ce05323323fc03a7a97ea094cfe3cb1342081ce4a62aadab7ec4e9a8",
+    "nysml_2026": "3e265d9bd94e34eb574a4aa07dcdbcccd166a4ac6ea3b7f99a19f707b7fa8831",
+    "cmm_2026": "28bf324c2bec71bef3402155a431d2f30540a6ab97ab5adb760aea884ddbfbb1",
+    "hmmt_nov_2026_guts": "4ad854451ac5ca87f0165e2b5a412a0abc2cc6056a7a51051f7049441a712fd1"
+  },
+  "curation_overrides": {},
+  "partial_testing_registry": false,
+  "base_registry_sha256": "cbd58f857808817667283722c3d5fcfc456f3efdcef3eeb914bf549d186921a2",
+  "ext_registry_sha256": "2399d4c95d035253b0854ebac44e599438ad099e6a0f6eeb876cf2e3093b30e6",
+  "v6_registry_sha256": "c2566ddae535bac1459135a6ed29fc743baa4e3b95ec4d06b50d811fe0740160",
+  "training_cutoffs": {
+    "o3-mini-low": "2023-10",
+    "gpt-5-mini-low": "2024-05",
+    "deepseek-v3": "2024-07",
+    "haiku-4.5": "2025-07 (training data)",
+    "gpt-oss-120b-low": "2024-06"
+  },
+  "strict_post_cutoff": "every v8 item postdates every member of every team (latest cutoff 2025-07)"
+}

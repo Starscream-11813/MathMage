@@ -42,6 +42,18 @@
  ],
  "files": [
   {
+   "path": "analysis/grading_audit.py",
+   "sha256": "83364f2bc63832d33bc5585030f7f32305446d2ba6475528ad9127f6a85fe35d",
+   "recorded_as": [
+    "grading_audit_sha256"
+   ],
+   "records": 2,
+   "example_records": [
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
    "path": "configs/models.yaml",
    "sha256": "fbe3458f2a52c9e131bde107f16c40606f8659e279e7f0624fd7abf0472771c0",
    "recorded_as": [
@@ -111,24 +123,28 @@
    "path": "data/registry_v6/answers.parquet",
    "sha256": "32a1741601b40dec932362d37995b9b22519380827428ef2ec95ebbcf6f8c7da",
    "recorded_as": [
+    "answers_sha256",
     "v6_answers_sha256"
    ],
-   "records": 2,
+   "records": 4,
    "example_records": [
     "program_v6/plan.json",
-    "program_v6/plan_sat26.json"
+    "program_v6/plan_sat26.json",
+    "program_v9/plan_v9a.json"
    ]
   },
   {
    "path": "data/registry_v6/items.parquet",
    "sha256": "c2566ddae535bac1459135a6ed29fc743baa4e3b95ec4d06b50d811fe0740160",
    "recorded_as": [
+    "items_sha256",
     "v6_items_sha256"
    ],
-   "records": 2,
+   "records": 4,
    "example_records": [
     "program_v6/plan.json",
-    "program_v6/plan_sat26.json"
+    "program_v6/plan_sat26.json",
+    "program_v9/plan_v9a.json"
    ]
   },
   {
@@ -141,6 +157,80 @@
    "example_records": [
     "program_v6/plan.json",
     "program_v6/plan_sat26.json"
+   ]
+  },
+  {
+   "path": "data/registry_v8/answers.parquet",
+   "sha256": "365454da107b9a6f282e67d2ec345f6a724044f3cbab46311e07584aa7864879",
+   "recorded_as": [
+    "answers_sha256"
+   ],
+   "records": 3,
+   "example_records": [
+    "program_v8/plan_v8b.json",
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "data/registry_v8/items.parquet",
+   "sha256": "e43259cf18cfbe1e868d0972d992bf67eaecccd1eb8c8a42a98a962ccf41dec1",
+   "recorded_as": [
+    "items_sha256"
+   ],
+   "records": 3,
+   "example_records": [
+    "program_v8/plan_v8b.json",
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "data/registry_v8/manifest.json",
+   "sha256": "ddde802d7b8a79eaf01f9e01644c7ac1f0845411d56375dade398825c58787e5",
+   "recorded_as": [
+    "manifest_sha256"
+   ],
+   "records": 1,
+   "example_records": [
+    "program_v8/plan_v8b.json"
+   ]
+  },
+  {
+   "path": "data/registry_v8c/answers.parquet",
+   "sha256": "2b710a038c1ee0c22751a4997d975f157906d77eef6d1619711255aaa3f28a6d",
+   "recorded_as": [
+    "answers_sha256"
+   ],
+   "records": 3,
+   "example_records": [
+    "program_v8/plan_v8c.json",
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "data/registry_v8c/items.parquet",
+   "sha256": "55a53d4775d6401d0419d107cd044353aa2ec27ddc2d8e43f43fde0086d60b65",
+   "recorded_as": [
+    "items_sha256"
+   ],
+   "records": 3,
+   "example_records": [
+    "program_v8/plan_v8c.json",
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "data/registry_v8c/manifest.json",
+   "sha256": "f4a22206ef6eabb50a4aba8bb1645d7665f5fca2808263627767b2e02aa750ca",
+   "recorded_as": [
+    "manifest_sha256"
+   ],
+   "records": 1,
+   "example_records": [
+    "program_v8/plan_v8c.json"
    ]
   },
   {
@@ -160,7 +250,7 @@
    "recorded_as": [
     "models_sha256"
    ],
-   "records": 6,
+   "records": 8,
    "example_records": [
     "program_open/e2/manifest.json",
     "program_open/offline_open/manifest.json",
@@ -195,10 +285,36 @@
    "recorded_as": [
     "models_sha256"
    ],
-   "records": 2,
+   "records": 4,
    "example_records": [
     "program_v6/offline_sat26/manifest.json",
-    "program_v6/plan_sat26.json"
+    "program_v6/plan_sat26.json",
+    "program_v9/plan_v9a.json"
+   ]
+  },
+  {
+   "path": "results/artifacts/cisc_artifact.json",
+   "sha256": "3968a1188b198acd6d2d3df9e5a0b31fb7a225f4396fa64abf120949ab17994d",
+   "recorded_as": [
+    "cisc_artifact_sha256"
+   ],
+   "records": 1,
+   "example_records": [
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "results/artifacts/mathmage_d_artifact.json",
+   "sha256": "6b6dfde5d9a44da8937acf9fb4139756c074445a10c4b6fca6de8734817672e2",
+   "recorded_as": [
+    "artifact_sha256",
+    "mathmage_d_artifact_sha256"
+   ],
+   "records": 4,
+   "example_records": [
+    "program_v8/plan_v8b.json",
+    "program_v8/plan_v8c.json",
+    "program_v9/plan_v9a.json"
    ]
   },
   {
@@ -241,7 +357,7 @@
     "runner_sha256",
     "v4_runner_sha256"
    ],
-   "records": 4,
+   "records": 5,
    "example_records": [
     "program_v4/plan.json",
     "program_v5/plan.json",
@@ -255,7 +371,7 @@
     "runner_sha256",
     "v5_runner_sha256"
    ],
-   "records": 3,
+   "records": 4,
    "example_records": [
     "program_v5/plan.json",
     "program_v6/plan.json",
@@ -281,7 +397,7 @@
     "runner_sha256",
     "v6_runner_sha256"
    ],
-   "records": 3,
+   "records": 7,
    "example_records": [
     "program_v6/plan.json",
     "program_v6/plan_sat26.json",
@@ -294,9 +410,11 @@
    "recorded_as": [
     "grading_child_sha256"
    ],
-   "records": 1,
+   "records": 6,
    "example_records": [
-    "program_v7/plan_v7.json"
+    "program_v7/plan_v7.json",
+    "program_v8/plan_v8a.json",
+    "program_v8/plan_v8b.json"
    ]
   },
   {
@@ -305,20 +423,147 @@
    "recorded_as": [
     "guard_sha256"
    ],
-   "records": 1,
+   "records": 5,
    "example_records": [
-    "program_v7/plan_v7.json"
+    "program_v7/plan_v7.json",
+    "program_v8/plan_v8b.json",
+    "program_v8/plan_v8c.json"
    ]
   },
   {
    "path": "scripts/v7_parity.py",
    "sha256": "f568b0de0b37da77dbd094ea63a943df456da02c5f11e89339fd3746f5413890",
    "recorded_as": [
+    "driver_sha256",
+    "v7_driver_sha256"
+   ],
+   "records": 4,
+   "example_records": [
+    "program_v7/plan_v7.json",
+    "program_v8/plan_v8a.json",
+    "program_v8/plan_v8b.json"
+   ]
+  },
+  {
+   "path": "scripts/v8_fit_d.py",
+   "sha256": "5dd6520f52056ee21f90c38212129ee8281c40fd6a6fe6fdd493757a6d7b2f73",
+   "recorded_as": [
+    "v8_fit_d.py",
+    "v8_fit_d_sha256"
+   ],
+   "records": 3,
+   "example_records": [
+    "program_v8/mathmage_d_artifact.json",
+    "program_v8/plan_v8b.json",
+    "program_v8/plan_v8c.json"
+   ]
+  },
+  {
+   "path": "scripts/v8_fresh.py",
+   "sha256": "7677d307937e904e624e9ca31345657a96b44f2ba89399053e9e953f095fe817",
+   "recorded_as": [
+    "driver_sha256"
+   ],
+   "records": 2,
+   "example_records": [
+    "program_v8/plan_v8b.json",
+    "program_v8/plan_v8c.json"
+   ]
+  },
+  {
+   "path": "scripts/v8_mathmage_d.py",
+   "sha256": "4dda9709d92230149e595b549d6b1056f33cd3e756115bcb2f07d4bcac9e4336",
+   "recorded_as": [
+    "v8_mathmage_d.py",
+    "v8_mathmage_d_sha256"
+   ],
+   "records": 3,
+   "example_records": [
+    "program_v8/mathmage_d_artifact.json",
+    "program_v8/plan_v8b.json",
+    "program_v8/plan_v8c.json"
+   ]
+  },
+  {
+   "path": "scripts/v8_parity.py",
+   "sha256": "6dcc95e53cf8b48a26aaca37ae8e38c0059f052db84c9410f5674b47551179b5",
+   "recorded_as": [
     "driver_sha256"
    ],
    "records": 1,
    "example_records": [
-    "program_v7/plan_v7.json"
+    "program_v8/plan_v8a.json"
+   ]
+  },
+  {
+   "path": "scripts/v8_worker_guarded.py",
+   "sha256": "025e3aa6c8774687df02be155b1b71e64ea948269f70a4b1402885d9fdab160d",
+   "recorded_as": [
+    "guard_sha256"
+   ],
+   "records": 1,
+   "example_records": [
+    "program_v8/plan_v8a.json"
+   ]
+  },
+  {
+   "path": "scripts/v9_fit.py",
+   "sha256": "42736026cfdebfeb77491dbe3a26c244615e0dae8b97bcb63583bba177e86a63",
+   "recorded_as": [
+    "v9_fit.py",
+    "v9_fit_sha256"
+   ],
+   "records": 2,
+   "example_records": [
+    "program_v9/cisc_artifact.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "scripts/v9_prompts/LICENSE_dynamic_cheatsheet.txt",
+   "sha256": "a4df4dc6609de8582e24c3bd5d69af28a7e836df9196a0685065bbc18af5ad72",
+   "recorded_as": [
+    "LICENSE_dynamic_cheatsheet.txt"
+   ],
+   "records": 2,
+   "example_records": [
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "scripts/v9_prompts/dc_curator_prompt_cumulative.txt",
+   "sha256": "2b93bd3347b4878fb50c0674cb642d3ba3939cf0442680a3978ab1449bfe3dc0",
+   "recorded_as": [
+    "dc_curator_prompt_cumulative.txt"
+   ],
+   "records": 2,
+   "example_records": [
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "scripts/v9_prompts/dc_generator_prompt.txt",
+   "sha256": "2e2024da6695120aab0e1bde08efff5193b75053814eb5bd18d67ce7ac00ca40",
+   "recorded_as": [
+    "dc_generator_prompt.txt"
+   ],
+   "records": 2,
+   "example_records": [
+    "program_v9/plan_v9a.json",
+    "program_v9/plan_v9b.json"
+   ]
+  },
+  {
+   "path": "scripts/v9_wave.py",
+   "sha256": "bb99c1847a094b2ae59e9143f13bdb117350c036f2b28ac45e41a44b57c30a03",
+   "recorded_as": [
+    "driver_sha256"
+   ],
+   "records": 1,
+   "example_records": [
+    "program_v9/plan_v9b.json"
    ]
   }
  ],
@@ -326,6 +571,7 @@
   "protocol_sha256 of the two pilot runs and of the first paid program (program/), which ran code that predates the frozen v3 package",
   "driver_sha256 and provider-helper hashes of the first paid program and of its two recovery waves (program/recovery_*, program_v3/recovery_*), whose launchers were edited after those runs; the package those recovery waves ran is the frozen v3 package above",
   "budget_sha256 of every wave: configs/budget.yaml gained spending lines between waves",
-  "calibration-artifact, plan, unit and record digests that refer to files inside the run directories"
+  "driver_sha256 of plan v9a, the fourth-wave fitting phase: its driver was extended before plan v9b froze, and scripts/v9_wave.py here is the file that plan v9b bound",
+  "calibration-artifact, plan, design-document, unit and record digests that refer to files inside the run directories, and the request cache keys that index the recorded responses"
  ]
 }

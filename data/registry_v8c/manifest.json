@@ -1,0 +1,39 @@
+{
+  "purpose": "v8 fifth wave: fresh post-cutoff contests transcribed from official sources; earlier registries unchanged",
+  "items": 27,
+  "cells": [
+    "hmmt_nov_2026"
+  ],
+  "per_contest": {
+    "hmmt_nov_2026": {
+      "total": 30,
+      "kept": 27,
+      "excluded": {
+        "figure-dependent": 1,
+        "integer answer of about 5,800 digits, stated only in closed ": 1,
+        "answer is a tuple": 1
+      }
+    }
+  },
+  "near_duplicate_threshold": 0.85,
+  "near_duplicates": [],
+  "excluded_after_transcription": {},
+  "items_sha256": "55a53d4775d6401d0419d107cd044353aa2ec27ddc2d8e43f43fde0086d60b65",
+  "answers_sha256": "2b710a038c1ee0c22751a4997d975f157906d77eef6d1619711255aaa3f28a6d",
+  "transcriptions_sha256": {
+    "hmmt_nov_2026": "2c0505c4ce09737167e564cb9426b3aaaa2ed478edbbd2218c7cf0672ce6c044"
+  },
+  "curation_overrides": {},
+  "partial_testing_registry": false,
+  "base_registry_sha256": "cbd58f857808817667283722c3d5fcfc456f3efdcef3eeb914bf549d186921a2",
+  "ext_registry_sha256": "2399d4c95d035253b0854ebac44e599438ad099e6a0f6eeb876cf2e3093b30e6",
+  "v6_registry_sha256": "c2566ddae535bac1459135a6ed29fc743baa4e3b95ec4d06b50d811fe0740160",
+  "training_cutoffs": {
+    "o3-mini-low": "2023-10",
+    "gpt-5-mini-low": "2024-05",
+    "deepseek-v3": "2024-07",
+    "haiku-4.5": "2025-07 (training data)",
+    "gpt-oss-120b-low": "2024-06"
+  },
+  "strict_post_cutoff": "every v8 item postdates every member of every team (latest cutoff 2025-07)"
+}

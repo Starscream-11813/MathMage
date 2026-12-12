@@ -1,0 +1,508 @@
+{
+ "stats": {
+  "infinity rule": 51,
+  "deadline": 2,
+  "tower deadline": 1
+ },
+ "jobs": {
+  "program_open/e2": {
+   "rows:mathmage": 580
+  },
+  "program_v3/ablations_primary": {
+   "rows:mathmage": 315
+  },
+  "program_v3/ablations_secondary": {
+   "rows:mathmage": 270
+  },
+  "program_v3/e1_primary": {
+   "rows:mathmage": 237
+  },
+  "program_v3/z3": {
+   "rows:mathmage": 10
+  },
+  "program_v3/z6": {
+   "rows:mathmage": 20
+  },
+  "program_v4/e1_debate": {
+   "rows:baseline": 237
+  },
+  "program_v4/e1_sc": {
+   "rows:baseline": 237
+  },
+  "program_v4/e1_usc": {
+   "rows:baseline": 237
+  },
+  "program_v4/e2_debate": {
+   "rows:baseline": 580
+  },
+  "program_v4/e2_usc": {
+   "rows:baseline": 580
+  },
+  "program_v4/new_e1_debate_nov": {
+   "rows:baseline": 30
+  },
+  "program_v4/new_e1_mathmage_apr": {
+   "rows:mathmage": 123,
+   "rows changed": 1,
+   "anytime:T->F": 1,
+   "candidate_grades:T->F": 1,
+   "covered:value": 1,
+   "covered_with_tool:value": 1,
+   "final_correct:T->F": 1,
+   "initial_correct:T->F": 1,
+   "pool_covered:value": 1,
+   "stage0_correct:value": 1,
+   "strict_final_correct:T->F": 1
+  },
+  "program_v4/new_e1_mathmage_nov": {
+   "rows:mathmage": 30
+  },
+  "program_v4/new_e1_sc_nov": {
+   "rows:baseline": 30
+  },
+  "program_v4/new_e1_usc_nov": {
+   "rows:baseline": 30
+  },
+  "program_v4/new_e2_debate_nov": {
+   "rows:baseline": 240
+  },
+  "program_v4/new_e2_mathmage_apr": {
+   "rows:mathmage": 1488
+  },
+  "program_v4/new_e2_mathmage_nov": {
+   "rows:mathmage": 240
+  },
+  "program_v4/new_e2_usc_nov": {
+   "rows:baseline": 240
+  },
+  "program_v5/apr_e1_debate": {
+   "rows:baseline": 123,
+   "rows changed": 1,
+   "samples:T->F": 2,
+   "stage0_correct:value": 1
+  },
+  "program_v5/apr_e1_moa": {
+   "rows:baseline": 123,
+   "rows changed": 1,
+   "stage0_correct:value": 1
+  },
+  "program_v5/apr_e1_sc": {
+   "rows:baseline": 123
+  },
+  "program_v5/apr_e1_usc": {
+   "rows:baseline": 123,
+   "rows changed": 1,
+   "stage0_correct:value": 1
+  },
+  "program_v5/apr_e2_debate": {
+   "rows:baseline": 1488
+  },
+  "program_v5/apr_e2_moa": {
+   "rows:baseline": 1488
+  },
+  "program_v5/apr_e2_usc": {
+   "rows:baseline": 1488
+  },
+  "program_v5/e1_moa": {
+   "rows:baseline": 237
+  },
+  "program_v5/e2_moa": {
+   "rows:baseline": 580
+  },
+  "program_v5/nov_e1_moa": {
+   "rows:baseline": 30
+  },
+  "program_v5/nov_e2_moa": {
+   "rows:baseline": 240
+  },
+  "program_v6/lane/dense": {
+   "rows:dense": 137,
+   "answers": 1560,
+   "rows changed": 1,
+   "retry_correct:T->F": 1
+  },
+  "program_v6/lane/dev_r": {
+   "rows:mathmage": 10,
+   "rows changed": 3,
+   "anytime:F->T": 4,
+   "candidate_grades:F->T": 7,
+   "covered:value": 2,
+   "covered_with_tool:value": 2,
+   "final_correct:F->T": 2,
+   "initial_correct:F->T": 1,
+   "pool_covered:value": 2,
+   "stage0_correct:value": 4,
+   "strict_final_correct:F->T": 2,
+   "initial_vote_id:value": 1
+  },
+  "program_v6/lane/fresh_debate": {
+   "rows:baseline": 1496,
+   "rows changed": 8,
+   "samples:T->F": 13,
+   "stage0_correct:value": 11
+  },
+  "program_v6/lane/fresh_mm": {
+   "rows:mathmage": 1496,
+   "rows changed": 8,
+   "anytime:T->F": 9,
+   "candidate_grades:T->F": 14,
+   "covered:value": 5,
+   "covered_with_tool:value": 5,
+   "final_correct:T->F": 4,
+   "initial_correct:T->F": 4,
+   "pool_covered:value": 6,
+   "stage0_correct:value": 11,
+   "strict_final_correct:T->F": 4
+  },
+  "program_v6/lane/fresh_moa": {
+   "rows:baseline": 1496,
+   "rows changed": 7,
+   "stage0_correct:value": 11,
+   "moa_correct:T->F": 3,
+   "samples:T->F": 3
+  },
+  "program_v6/lane/fresh_r": {
+   "rows:mathmage": 1496,
+   "rows changed": 48,
+   "anytime:T->F": 5,
+   "candidate_grades:T->F": 11,
+   "covered:value": 30,
+   "covered_with_tool:value": 31,
+   "final_correct:T->F": 4,
+   "initial_correct:T->F": 4,
+   "pool_covered:value": 30,
+   "stage0_correct:value": 102,
+   "strict_final_correct:T->F": 4,
+   "anytime:F->T": 89,
+   "candidate_grades:F->T": 132,
+   "final_correct:F->T": 33,
+   "initial_correct:F->T": 30,
+   "strict_final_correct:F->T": 33,
+   "initial_vote_id:value": 6
+  },
+  "program_v6/lane/fresh_usc": {
+   "rows:baseline": 1496,
+   "rows changed": 7,
+   "stage0_correct:value": 11,
+   "usc_correct:T->F": 4
+  },
+  "program_v6/lane/mech": {
+   "rows:mech": 1579,
+   "answers": 21257,
+   "rows changed": 3,
+   "arms:T->F": 4
+  },
+  "program_v6/sat26/fresh_debate": {
+   "rows:baseline": 187,
+   "rows changed": 1,
+   "stage0_correct:value": 1
+  },
+  "program_v6/sat26/fresh_mm": {
+   "rows:mathmage": 187,
+   "rows changed": 1,
+   "candidate_grades:T->F": 1,
+   "covered:value": 1,
+   "covered_with_tool:value": 1,
+   "pool_covered:value": 1,
+   "stage0_correct:value": 1
+  },
+  "program_v6/sat26/fresh_moa": {
+   "rows:baseline": 187,
+   "rows changed": 1,
+   "stage0_correct:value": 1
+  },
+  "program_v6/sat26/fresh_sc": {
+   "rows:baseline": 187,
+   "rows changed": 2,
+   "samples:T->F": 3
+  },
+  "program_v6/sat26/fresh_sc_best": {
+   "rows:baseline": 187,
+   "rows changed": 1,
+   "samples:T->F": 1
+  },
+  "program_v6/sat26/fresh_usc": {
+   "rows:baseline": 187,
+   "rows changed": 1,
+   "stage0_correct:value": 1,
+   "usc_correct:T->F": 1
+  },
+  "program_v6/sat26/mech": {
+   "rows:mech": 187,
+   "answers": 2393,
+   "rows changed": 1,
+   "stage0_member_correct:T->F": 1
+  },
+  "program_v7/lane/fresh_debate_p": {
+   "rows:baseline": 1496,
+   "rows changed": 13,
+   "samples:T->F": 14,
+   "stage0_correct:value": 14,
+   "program_correct:F->T": 4,
+   "samples:F->T": 13
+  },
+  "program_v7/lane/fresh_moa_p": {
+   "rows:baseline": 1496,
+   "rows changed": 30,
+   "moa_correct:T->F": 4,
+   "samples:T->F": 4,
+   "stage0_correct:value": 55,
+   "moa_correct:F->T": 17,
+   "samples:F->T": 17,
+   "program_correct:F->T": 19
+  },
+  "program_v7/lane/fresh_usc_p": {
+   "rows:baseline": 1496,
+   "rows changed": 22,
+   "stage0_correct:value": 49,
+   "usc_correct:T->F": 3,
+   "usc_correct:F->T": 14,
+   "program_correct:F->T": 12,
+   "usc_answer:value": 3
+  },
+  "program_v7/sat26/fresh_debate_p": {
+   "rows:baseline": 187,
+   "rows changed": 5,
+   "program_correct:F->T": 2,
+   "samples:F->T": 9,
+   "stage0_correct:value": 7
+  },
+  "program_v7/sat26/fresh_moa_p": {
+   "rows:baseline": 187,
+   "rows changed": 4,
+   "moa_correct:F->T": 3,
+   "program_correct:F->T": 2,
+   "samples:F->T": 3,
+   "stage0_correct:value": 6
+  },
+  "program_v7/sat26/fresh_usc_p": {
+   "rows:baseline": 187,
+   "rows changed": 4,
+   "program_correct:F->T": 2,
+   "stage0_correct:value": 6,
+   "usc_correct:F->T": 2
+  },
+  "program_v8/lane/debate_p": {
+   "rows:baseline": 2308
+  },
+  "program_v8/lane/moa_p": {
+   "rows:baseline": 2308,
+   "rows changed": 4,
+   "program_correct:F->T": 4,
+   "stage0_correct:value": 6,
+   "final_correct:F->T": 1,
+   "moa_correct:F->T": 1,
+   "samples:F->T": 1
+  },
+  "program_v8/lane/usc_p": {
+   "rows:baseline": 2308,
+   "rows changed": 9,
+   "final_correct:F->T": 4,
+   "program_correct:F->T": 7,
+   "stage0_correct:value": 13,
+   "usc_correct:F->T": 4,
+   "usc_answer:value": 1,
+   "samples:F->T": 1
+  },
+  "program_v8/lane/v8b_debate_p": {
+   "rows:baseline": 936,
+   "rows changed": 7,
+   "final_correct:T->F": 2,
+   "samples:T->F": 1,
+   "program_correct:F->T": 3,
+   "samples:F->T": 8,
+   "final_correct:F->T": 2,
+   "stage0_correct:value": 3
+  },
+  "program_v8/lane/v8b_fresh_mm": {
+   "rows:mathmage": 936,
+   "rows changed": 6,
+   "anytime:F->T": 10,
+   "candidate_grades:F->T": 9,
+   "final_correct:F->T": 3,
+   "strict_final_correct:F->T": 3,
+   "covered_with_tool:value": 2,
+   "pool_covered:value": 2,
+   "covered:value": 1,
+   "initial_correct:F->T": 2,
+   "stage0_correct:value": 3,
+   "initial_vote_id:value": 2
+  },
+  "program_v8/lane/v8b_moa_p": {
+   "rows:baseline": 936,
+   "rows changed": 5,
+   "program_correct:F->T": 3,
+   "final_correct:F->T": 2,
+   "moa_correct:F->T": 2,
+   "samples:F->T": 2,
+   "stage0_correct:value": 3
+  },
+  "program_v8/lane/v8b_usc_p": {
+   "rows:baseline": 936,
+   "rows changed": 6,
+   "program_correct:F->T": 3,
+   "final_correct:F->T": 2,
+   "stage0_correct:value": 3,
+   "usc_correct:F->T": 2,
+   "final_correct:T->F": 1,
+   "usc_answer:value": 1,
+   "usc_correct:T->F": 1
+  },
+  "program_v8/lane/v8c_debate_p": {
+   "rows:baseline": 216,
+   "rows changed": 16,
+   "final_correct:F->T": 16,
+   "samples:F->T": 49,
+   "stage0_correct:value": 42,
+   "program_correct:F->T": 2
+  },
+  "program_v8/lane/v8c_fresh_mm": {
+   "rows:mathmage": 216,
+   "rows changed": 15,
+   "anytime:F->T": 51,
+   "candidate_grades:F->T": 54,
+   "covered:value": 14,
+   "covered_with_tool:value": 14,
+   "final_correct:F->T": 14,
+   "initial_correct:F->T": 14,
+   "pool_covered:value": 12,
+   "stage0_correct:value": 42,
+   "strict_final_correct:F->T": 14,
+   "initial_vote_id:value": 1
+  },
+  "program_v8/lane/v8c_moa_p": {
+   "rows:baseline": 216,
+   "rows changed": 16,
+   "final_correct:F->T": 16,
+   "moa_correct:F->T": 16,
+   "samples:F->T": 16,
+   "stage0_correct:value": 42,
+   "program_correct:F->T": 2
+  },
+  "program_v8/lane/v8c_usc_p": {
+   "rows:baseline": 216,
+   "rows changed": 15,
+   "final_correct:F->T": 14,
+   "stage0_correct:value": 42,
+   "usc_correct:F->T": 14,
+   "program_correct:F->T": 2
+  },
+  "program_v8/main/debate_p_partial": {
+   "rows:baseline": 390,
+   "rows changed": 3,
+   "samples:F->T": 3,
+   "stage0_correct:value": 3,
+   "final_correct:value": 1,
+   "program_correct:F->T": 1,
+   "final_correct:T->F": 1,
+   "samples:T->F": 2
+  },
+  "program_v8/main/moa_p": {
+   "rows:baseline": 390,
+   "rows changed": 3,
+   "stage0_correct:value": 3,
+   "program_correct:F->T": 1
+  },
+  "program_v8/main/usc_p": {
+   "rows:baseline": 390,
+   "rows changed": 3,
+   "final_correct:F->T": 1,
+   "stage0_correct:value": 3,
+   "usc_correct:F->T": 1,
+   "program_correct:F->T": 1,
+   "samples:F->T": 1
+  },
+  "program_v8/sat26/v8b_debate_p": {
+   "rows:baseline": 117,
+   "rows changed": 7,
+   "program_correct:F->T": 3,
+   "samples:F->T": 13,
+   "stage0_correct:value": 9,
+   "final_correct:F->T": 4
+  },
+  "program_v8/sat26/v8b_fresh_mm": {
+   "rows:mathmage": 117,
+   "rows changed": 5,
+   "anytime:F->T": 12,
+   "candidate_grades:F->T": 8,
+   "covered:value": 3,
+   "covered_with_tool:value": 3,
+   "final_correct:F->T": 3,
+   "initial_correct:F->T": 3,
+   "stage0_correct:value": 6,
+   "strict_final_correct:F->T": 3,
+   "pool_covered:value": 2,
+   "initial_vote_id:value": 1
+  },
+  "program_v8/sat26/v8b_moa_p": {
+   "rows:baseline": 117,
+   "rows changed": 7,
+   "final_correct:F->T": 5,
+   "moa_correct:F->T": 5,
+   "program_correct:F->T": 3,
+   "samples:F->T": 5,
+   "stage0_correct:value": 9
+  },
+  "program_v8/sat26/v8b_sc_best": {
+   "rows:baseline": 117,
+   "rows changed": 6,
+   "final_correct:F->T": 5,
+   "samples:F->T": 22
+  },
+  "program_v8/sat26/v8b_usc_p": {
+   "rows:baseline": 117,
+   "rows changed": 7,
+   "final_correct:F->T": 4,
+   "program_correct:F->T": 3,
+   "stage0_correct:value": 9,
+   "usc_correct:F->T": 4
+  },
+  "program_v8/sat26/v8c_debate_p": {
+   "rows:baseline": 27,
+   "rows changed": 9,
+   "final_correct:value": 2,
+   "samples:F->T": 15,
+   "stage0_correct:value": 14,
+   "final_correct:F->T": 3,
+   "final_correct:T->F": 2,
+   "program_correct:F->T": 1
+  },
+  "program_v8/sat26/v8c_fresh_mm": {
+   "rows:mathmage": 27,
+   "rows changed": 8,
+   "anytime:F->T": 15,
+   "candidate_grades:F->T": 15,
+   "final_correct:F->T": 5,
+   "initial_correct:F->T": 5,
+   "stage0_correct:value": 14,
+   "strict_final_correct:F->T": 5,
+   "covered:value": 5,
+   "covered_with_tool:value": 5,
+   "pool_covered:value": 5,
+   "initial_vote_id:value": 1
+  },
+  "program_v8/sat26/v8c_moa_p": {
+   "rows:baseline": 27,
+   "rows changed": 8,
+   "final_correct:F->T": 6,
+   "moa_correct:F->T": 6,
+   "samples:F->T": 6,
+   "stage0_correct:value": 14,
+   "program_correct:F->T": 1
+  },
+  "program_v8/sat26/v8c_sc_best": {
+   "rows:baseline": 27,
+   "rows changed": 6,
+   "final_correct:F->T": 6,
+   "samples:F->T": 26
+  },
+  "program_v8/sat26/v8c_usc_p": {
+   "rows:baseline": 27,
+   "rows changed": 8,
+   "final_correct:F->T": 6,
+   "stage0_correct:value": 14,
+   "usc_correct:F->T": 6,
+   "program_correct:F->T": 1
+  }
+ }
+}

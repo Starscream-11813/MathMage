@@ -1,0 +1,4533 @@
+{
+ "samples": 2000,
+ "teams": {
+  "sat26": {
+   "n_units": 144,
+   "n_problems": 144,
+   "batch_counts": {
+    "b": 117,
+    "c": 27
+   },
+   "benchmarks": [
+    "cmm_2026",
+    "hmmt_nov_2026",
+    "hmmt_nov_2026_guts",
+    "nysml_2026",
+    "pmo_2025",
+    "purple_comet_2026"
+   ],
+   "check": {
+    "vote": {
+     "mine": [
+      0.07619007260502303,
+      0.022831454643048844,
+      0.1331216628527841,
+      0.006
+     ],
+     "stored": [
+      0.07619007260502303,
+      0.022831454643048844,
+      0.1331216628527841,
+      0.006
+     ],
+     "equal": true
+    },
+    "SC@5 (GPT-5-mini)": {
+     "mine": [
+      0.053973218069327915,
+      3.5253693815860304e-05,
+      0.11104163488431218,
+      0.05
+     ],
+     "stored": [
+      0.053973218069327915,
+      3.5253693815860304e-05,
+      0.11104163488431218,
+      0.05
+     ],
+     "equal": true
+    },
+    "USC + program": {
+     "mine": [
+      0.031159420289855074,
+      -0.005267713365539452,
+      0.07297369833601718,
+      0.097
+     ],
+     "stored": [
+      0.031159420289855074,
+      -0.005267713365539452,
+      0.07297369833601718,
+      0.097
+     ],
+     "equal": true
+    },
+    "MoA + program": {
+     "mine": [
+      0.04593892137751787,
+      0.0067901234567901226,
+      0.09187784275503574,
+      0.019
+     ],
+     "stored": [
+      0.04593892137751787,
+      0.0067901234567901226,
+      0.09187784275503574,
+      0.019
+     ],
+     "equal": true
+    },
+    "debate + program": {
+     "mine": [
+      0.015416560725485211,
+      -0.012613833799474531,
+      0.05197034706331043,
+      0.332
+     ],
+     "stored": [
+      0.015416560725485211,
+      -0.012613833799474531,
+      0.05197034706331043,
+      0.332
+     ],
+     "equal": true
+    }
+   },
+   "results": {
+    "six:bc": {
+     "accuracy": {
+      "vote": {
+       "acc": 74.43,
+       "low": 67.18,
+       "high": 80.86,
+       "se": 3.54,
+       "cost_per_1k": 16.185
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 76.66,
+       "low": 70.2,
+       "high": 82.61,
+       "se": 3.14,
+       "cost_per_1k": 26.672
+      },
+      "weighted vote + program": {
+       "acc": 79.11,
+       "low": 72.52,
+       "high": 84.95,
+       "se": 3.23,
+       "cost_per_1k": 17.058
+      },
+      "USC + program": {
+       "acc": 78.94,
+       "low": 72.15,
+       "high": 85.25,
+       "se": 3.3,
+       "cost_per_1k": 18.743
+      },
+      "MoA + program": {
+       "acc": 77.46,
+       "low": 70.3,
+       "high": 83.78,
+       "se": 3.45,
+       "cost_per_1k": 20.11
+      },
+      "debate + program": {
+       "acc": 80.51,
+       "low": 74.02,
+       "high": 86.36,
+       "se": 3.13,
+       "cost_per_1k": 37.642
+      },
+      "adaptive debate + program": {
+       "acc": 80.51,
+       "low": 74.02,
+       "high": 86.36,
+       "se": 3.13,
+       "cost_per_1k": 31.4
+      },
+      "mu*": {
+       "acc": 81.88,
+       "low": 75.59,
+       "high": 87.8,
+       "se": 3.13,
+       "cost_per_1k": 19.927
+      },
+      "MathMage-D": {
+       "acc": 82.05,
+       "low": 75.94,
+       "high": 87.8,
+       "se": 3.08,
+       "cost_per_1k": 24.05
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.62,
+       "low": 2.28,
+       "high": 13.31,
+       "p": 0.006,
+       "n": 144,
+       "wins": 12,
+       "losses": 1,
+       "holm_p": 0.03
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.4,
+       "low": 0.0,
+       "high": 11.1,
+       "p": 0.05,
+       "n": 144,
+       "wins": 13,
+       "losses": 7,
+       "holm_p": 0.15000000000000002
+      },
+      "USC + program": {
+       "estimate": 3.12,
+       "low": -0.53,
+       "high": 7.3,
+       "p": 0.097,
+       "n": 144,
+       "wins": 6,
+       "losses": 2,
+       "holm_p": 0.194
+      },
+      "MoA + program": {
+       "estimate": 4.59,
+       "low": 0.68,
+       "high": 9.19,
+       "p": 0.019,
+       "n": 144,
+       "wins": 8,
+       "losses": 2,
+       "holm_p": 0.076
+      },
+      "debate + program": {
+       "estimate": 1.54,
+       "low": -1.26,
+       "high": 5.2,
+       "p": 0.332,
+       "n": 144,
+       "wins": 5,
+       "losses": 4,
+       "holm_p": 0.332
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 7.45,
+       "low": 2.17,
+       "high": 12.96,
+       "p": 0.004,
+       "n": 144,
+       "wins": 14,
+       "losses": 2,
+       "holm_p": 0.02
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.23,
+       "low": -0.8,
+       "high": 11.44,
+       "p": 0.084,
+       "n": 144,
+       "wins": 15,
+       "losses": 8,
+       "holm_p": 0.252
+      },
+      "USC + program": {
+       "estimate": 2.95,
+       "low": -0.63,
+       "high": 6.85,
+       "p": 0.117,
+       "n": 144,
+       "wins": 7,
+       "losses": 2,
+       "holm_p": 0.252
+      },
+      "MoA + program": {
+       "estimate": 4.42,
+       "low": 0.71,
+       "high": 8.81,
+       "p": 0.019,
+       "n": 144,
+       "wins": 9,
+       "losses": 2,
+       "holm_p": 0.076
+      },
+      "debate + program": {
+       "estimate": 1.37,
+       "low": -1.35,
+       "high": 4.14,
+       "p": 0.296,
+       "n": 144,
+       "wins": 6,
+       "losses": 3,
+       "holm_p": 0.296
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.54,
+       "low": -1.26,
+       "high": 5.2,
+       "p": 0.332,
+       "n": 144,
+       "wins": 5,
+       "losses": 4
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 0.17,
+       "low": -2.78,
+       "high": 3.62,
+       "p": 0.944,
+       "n": 144,
+       "wins": 2,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 2.95,
+       "low": -1.11,
+       "high": 7.39,
+       "p": 0.178,
+       "n": 144,
+       "wins": 7,
+       "losses": 2
+      }
+     },
+     "primary_passed": 1,
+     "mm16_passed": 1,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       82.05
+      ],
+      [
+       "mu*",
+       81.88
+      ],
+      [
+       "debate + program",
+       80.51
+      ],
+      [
+       "adaptive debate + program",
+       80.51
+      ],
+      [
+       "weighted vote + program",
+       79.11
+      ],
+      [
+       "USC + program",
+       78.94
+      ],
+      [
+       "MoA + program",
+       77.46
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       76.66
+      ],
+      [
+       "vote",
+       74.43
+      ]
+     ]
+    },
+    "six:b": {
+     "accuracy": {
+      "vote": {
+       "acc": 77.47,
+       "low": 69.55,
+       "high": 84.95,
+       "se": 3.87,
+       "cost_per_1k": 15.794
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 79.76,
+       "low": 73.1,
+       "high": 86.04,
+       "se": 3.34,
+       "cost_per_1k": 26.446
+      },
+      "weighted vote + program": {
+       "acc": 81.59,
+       "low": 74.26,
+       "high": 88.26,
+       "se": 3.46,
+       "cost_per_1k": 16.662
+      },
+      "USC + program": {
+       "acc": 81.39,
+       "low": 74.26,
+       "high": 88.26,
+       "se": 3.56,
+       "cost_per_1k": 18.349
+      },
+      "MoA + program": {
+       "acc": 80.36,
+       "low": 73.12,
+       "high": 87.23,
+       "se": 3.58,
+       "cost_per_1k": 19.642
+      },
+      "debate + program": {
+       "acc": 83.28,
+       "low": 76.43,
+       "high": 89.37,
+       "se": 3.23,
+       "cost_per_1k": 36.922
+      },
+      "adaptive debate + program": {
+       "acc": 83.28,
+       "low": 76.43,
+       "high": 89.37,
+       "se": 3.23,
+       "cost_per_1k": 30.558
+      },
+      "mu*": {
+       "acc": 84.93,
+       "low": 78.26,
+       "high": 91.13,
+       "se": 3.28,
+       "cost_per_1k": 19.316
+      },
+      "MathMage-D": {
+       "acc": 85.13,
+       "low": 78.67,
+       "high": 90.93,
+       "se": 3.2,
+       "cost_per_1k": 23.414
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.66,
+       "low": 1.46,
+       "high": 13.77,
+       "p": 0.019,
+       "n": 117,
+       "wins": 10,
+       "losses": 1,
+       "holm_p": 0.095
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.37,
+       "low": -1.11,
+       "high": 11.71,
+       "p": 0.103,
+       "n": 117,
+       "wins": 11,
+       "losses": 7,
+       "holm_p": 0.21000000000000002
+      },
+      "USC + program": {
+       "estimate": 3.74,
+       "low": 0.0,
+       "high": 7.94,
+       "p": 0.07,
+       "n": 117,
+       "wins": 5,
+       "losses": 1,
+       "holm_p": 0.21000000000000002
+      },
+      "MoA + program": {
+       "estimate": 4.77,
+       "low": 0.0,
+       "high": 9.93,
+       "p": 0.051,
+       "n": 117,
+       "wins": 7,
+       "losses": 2,
+       "holm_p": 0.204
+      },
+      "debate + program": {
+       "estimate": 1.85,
+       "low": -1.81,
+       "high": 5.92,
+       "p": 0.387,
+       "n": 117,
+       "wins": 5,
+       "losses": 4,
+       "holm_p": 0.387
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 7.46,
+       "low": 1.54,
+       "high": 13.74,
+       "p": 0.014,
+       "n": 117,
+       "wins": 12,
+       "losses": 2,
+       "holm_p": 0.07
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.16,
+       "low": -1.94,
+       "high": 12.5,
+       "p": 0.152,
+       "n": 117,
+       "wins": 13,
+       "losses": 8,
+       "holm_p": 0.304
+      },
+      "USC + program": {
+       "estimate": 3.54,
+       "low": -0.2,
+       "high": 7.48,
+       "p": 0.061,
+       "n": 117,
+       "wins": 6,
+       "losses": 1,
+       "holm_p": 0.183
+      },
+      "MoA + program": {
+       "estimate": 4.57,
+       "low": 0.26,
+       "high": 9.26,
+       "p": 0.032,
+       "n": 117,
+       "wins": 8,
+       "losses": 2,
+       "holm_p": 0.128
+      },
+      "debate + program": {
+       "estimate": 1.65,
+       "low": -1.51,
+       "high": 4.96,
+       "p": 0.311,
+       "n": 117,
+       "wins": 6,
+       "losses": 3,
+       "holm_p": 0.311
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.85,
+       "low": -1.81,
+       "high": 5.92,
+       "p": 0.387,
+       "n": 117,
+       "wins": 5,
+       "losses": 4
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 0.2,
+       "low": -3.33,
+       "high": 3.94,
+       "p": 0.988,
+       "n": 117,
+       "wins": 2,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 3.54,
+       "low": -1.34,
+       "high": 8.61,
+       "p": 0.211,
+       "n": 117,
+       "wins": 7,
+       "losses": 2
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       85.13
+      ],
+      [
+       "mu*",
+       84.93
+      ],
+      [
+       "debate + program",
+       83.28
+      ],
+      [
+       "adaptive debate + program",
+       83.28
+      ],
+      [
+       "weighted vote + program",
+       81.59
+      ],
+      [
+       "USC + program",
+       81.39
+      ],
+      [
+       "MoA + program",
+       80.36
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       79.76
+      ],
+      [
+       "vote",
+       77.47
+      ]
+     ]
+    },
+    "six:c": {
+     "accuracy": {
+      "vote": {
+       "acc": 59.26,
+       "low": 40.74,
+       "high": 77.78,
+       "se": 9.44,
+       "cost_per_1k": 17.877
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 61.11,
+       "low": 42.59,
+       "high": 77.78,
+       "se": 9.05,
+       "cost_per_1k": 27.648
+      },
+      "weighted vote + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 18.771
+      },
+      "USC + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 85.19,
+       "se": 9.04,
+       "cost_per_1k": 20.452
+      },
+      "MoA + program": {
+       "acc": 62.96,
+       "low": 44.44,
+       "high": 81.48,
+       "se": 9.1,
+       "cost_per_1k": 22.14
+      },
+      "debate + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 40.762
+      },
+      "adaptive debate + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 35.049
+      },
+      "mu*": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 22.576
+      },
+      "MathMage-D": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 85.19,
+       "se": 9.18,
+       "cost_per_1k": 26.809
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.41,
+       "low": 0.0,
+       "high": 18.52,
+       "p": 0.232,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.56,
+       "low": 0.0,
+       "high": 14.81,
+       "p": 0.26,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "USC + program": {
+       "estimate": 0.0,
+       "low": -11.11,
+       "high": 11.11,
+       "p": 1.0,
+       "n": 27,
+       "wins": 1,
+       "losses": 1,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 3.7,
+       "low": 0.0,
+       "high": 11.11,
+       "p": 0.734,
+       "n": 27,
+       "wins": 1,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0,
+       "holm_p": 1.0
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 7.41,
+       "low": 0.0,
+       "high": 18.52,
+       "p": 0.254,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.56,
+       "low": 0.0,
+       "high": 14.81,
+       "p": 0.259,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "USC + program": {
+       "estimate": 0.0,
+       "low": -11.11,
+       "high": 11.11,
+       "p": 1.0,
+       "n": 27,
+       "wins": 1,
+       "losses": 1,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 3.7,
+       "low": 0.0,
+       "high": 11.11,
+       "p": 0.731,
+       "n": 27,
+       "wins": 1,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0,
+       "holm_p": 1.0
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "weighted vote + program",
+     "ranking": [
+      [
+       "weighted vote + program",
+       66.67
+      ],
+      [
+       "USC + program",
+       66.67
+      ],
+      [
+       "debate + program",
+       66.67
+      ],
+      [
+       "adaptive debate + program",
+       66.67
+      ],
+      [
+       "mu*",
+       66.67
+      ],
+      [
+       "MathMage-D",
+       66.67
+      ],
+      [
+       "MoA + program",
+       62.96
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       61.11
+      ],
+      [
+       "vote",
+       59.26
+      ]
+     ]
+    },
+    "micro:bc": {
+     "accuracy": {
+      "vote": {
+       "acc": 74.31,
+       "low": 66.67,
+       "high": 81.94,
+       "se": 3.62,
+       "cost_per_1k": 16.185
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 77.53,
+       "low": 71.04,
+       "high": 83.96,
+       "se": 3.34,
+       "cost_per_1k": 26.672
+      },
+      "weighted vote + program": {
+       "acc": 78.47,
+       "low": 71.53,
+       "high": 84.72,
+       "se": 3.38,
+       "cost_per_1k": 17.058
+      },
+      "USC + program": {
+       "acc": 79.17,
+       "low": 72.22,
+       "high": 85.42,
+       "se": 3.39,
+       "cost_per_1k": 18.743
+      },
+      "MoA + program": {
+       "acc": 77.78,
+       "low": 70.83,
+       "high": 84.72,
+       "se": 3.43,
+       "cost_per_1k": 20.11
+      },
+      "debate + program": {
+       "acc": 80.79,
+       "low": 74.19,
+       "high": 86.69,
+       "se": 3.18,
+       "cost_per_1k": 37.642
+      },
+      "adaptive debate + program": {
+       "acc": 80.79,
+       "low": 74.19,
+       "high": 86.69,
+       "se": 3.18,
+       "cost_per_1k": 31.4
+      },
+      "mu*": {
+       "acc": 82.64,
+       "low": 76.39,
+       "high": 88.19,
+       "se": 3.15,
+       "cost_per_1k": 19.927
+      },
+      "MathMage-D": {
+       "acc": 81.94,
+       "low": 75.69,
+       "high": 87.5,
+       "se": 3.17,
+       "cost_per_1k": 24.05
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.64,
+       "low": 3.47,
+       "high": 12.5,
+       "p": 0.001,
+       "n": 144,
+       "wins": 12,
+       "losses": 1,
+       "holm_p": 0.005
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 4.41,
+       "low": -0.1,
+       "high": 9.45,
+       "p": 0.054,
+       "n": 144,
+       "wins": 13,
+       "losses": 7,
+       "holm_p": 0.216
+      },
+      "USC + program": {
+       "estimate": 2.78,
+       "low": -0.69,
+       "high": 6.94,
+       "p": 0.21,
+       "n": 144,
+       "wins": 6,
+       "losses": 2,
+       "holm_p": 0.42
+      },
+      "MoA + program": {
+       "estimate": 4.17,
+       "low": 0.0,
+       "high": 9.03,
+       "p": 0.062,
+       "n": 144,
+       "wins": 8,
+       "losses": 2,
+       "holm_p": 0.216
+      },
+      "debate + program": {
+       "estimate": 1.16,
+       "low": -1.85,
+       "high": 4.29,
+       "p": 0.507,
+       "n": 144,
+       "wins": 5,
+       "losses": 4,
+       "holm_p": 0.507
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 8.33,
+       "low": 3.47,
+       "high": 13.89,
+       "p": 0.002,
+       "n": 144,
+       "wins": 14,
+       "losses": 2,
+       "holm_p": 0.01
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.1,
+       "low": -0.49,
+       "high": 10.52,
+       "p": 0.079,
+       "n": 144,
+       "wins": 15,
+       "losses": 8,
+       "holm_p": 0.237
+      },
+      "USC + program": {
+       "estimate": 3.47,
+       "low": -0.69,
+       "high": 7.64,
+       "p": 0.115,
+       "n": 144,
+       "wins": 7,
+       "losses": 2,
+       "holm_p": 0.237
+      },
+      "MoA + program": {
+       "estimate": 4.86,
+       "low": 0.69,
+       "high": 9.03,
+       "p": 0.039,
+       "n": 144,
+       "wins": 9,
+       "losses": 2,
+       "holm_p": 0.156
+      },
+      "debate + program": {
+       "estimate": 1.85,
+       "low": -1.16,
+       "high": 5.09,
+       "p": 0.246,
+       "n": 144,
+       "wins": 6,
+       "losses": 3,
+       "holm_p": 0.246
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.16,
+       "low": -1.85,
+       "high": 4.29,
+       "p": 0.507,
+       "n": 144,
+       "wins": 5,
+       "losses": 4
+      },
+      "MathMage-D vs mu*": {
+       "estimate": -0.69,
+       "low": -3.47,
+       "high": 2.08,
+       "p": 0.865,
+       "n": 144,
+       "wins": 2,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 3.47,
+       "low": 0.0,
+       "high": 7.64,
+       "p": 0.105,
+       "n": 144,
+       "wins": 7,
+       "losses": 2
+      }
+     },
+     "primary_passed": 1,
+     "mm16_passed": 1,
+     "most_accurate": "mu*",
+     "ranking": [
+      [
+       "mu*",
+       82.64
+      ],
+      [
+       "MathMage-D",
+       81.94
+      ],
+      [
+       "debate + program",
+       80.79
+      ],
+      [
+       "adaptive debate + program",
+       80.79
+      ],
+      [
+       "USC + program",
+       79.17
+      ],
+      [
+       "weighted vote + program",
+       78.47
+      ],
+      [
+       "MoA + program",
+       77.78
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       77.53
+      ],
+      [
+       "vote",
+       74.31
+      ]
+     ]
+    },
+    "micro:b": {
+     "accuracy": {
+      "vote": {
+       "acc": 77.78,
+       "low": 70.09,
+       "high": 84.62,
+       "se": 3.82,
+       "cost_per_1k": 15.794
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 81.32,
+       "low": 74.36,
+       "high": 87.35,
+       "se": 3.37,
+       "cost_per_1k": 26.446
+      },
+      "weighted vote + program": {
+       "acc": 81.2,
+       "low": 73.5,
+       "high": 88.03,
+       "se": 3.64,
+       "cost_per_1k": 16.662
+      },
+      "USC + program": {
+       "acc": 82.05,
+       "low": 75.21,
+       "high": 88.89,
+       "se": 3.5,
+       "cost_per_1k": 18.349
+      },
+      "MoA + program": {
+       "acc": 81.2,
+       "low": 74.36,
+       "high": 88.03,
+       "se": 3.5,
+       "cost_per_1k": 19.642
+      },
+      "debate + program": {
+       "acc": 84.05,
+       "low": 77.49,
+       "high": 89.74,
+       "se": 3.19,
+       "cost_per_1k": 36.922
+      },
+      "adaptive debate + program": {
+       "acc": 84.05,
+       "low": 77.49,
+       "high": 89.74,
+       "se": 3.19,
+       "cost_per_1k": 30.558
+      },
+      "mu*": {
+       "acc": 86.32,
+       "low": 79.49,
+       "high": 91.45,
+       "se": 3.12,
+       "cost_per_1k": 19.316
+      },
+      "MathMage-D": {
+       "acc": 85.47,
+       "low": 78.63,
+       "high": 91.45,
+       "se": 3.24,
+       "cost_per_1k": 23.414
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.69,
+       "low": 2.56,
+       "high": 13.68,
+       "p": 0.004,
+       "n": 117,
+       "wins": 10,
+       "losses": 1,
+       "holm_p": 0.02
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 4.15,
+       "low": -1.71,
+       "high": 9.91,
+       "p": 0.155,
+       "n": 117,
+       "wins": 11,
+       "losses": 7,
+       "holm_p": 0.464
+      },
+      "USC + program": {
+       "estimate": 3.42,
+       "low": 0.0,
+       "high": 7.69,
+       "p": 0.132,
+       "n": 117,
+       "wins": 5,
+       "losses": 1,
+       "holm_p": 0.464
+      },
+      "MoA + program": {
+       "estimate": 4.27,
+       "low": 0.0,
+       "high": 9.4,
+       "p": 0.116,
+       "n": 117,
+       "wins": 7,
+       "losses": 2,
+       "holm_p": 0.464
+      },
+      "debate + program": {
+       "estimate": 1.42,
+       "low": -2.28,
+       "high": 5.7,
+       "p": 0.476,
+       "n": 117,
+       "wins": 5,
+       "losses": 4,
+       "holm_p": 0.476
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 8.55,
+       "low": 2.56,
+       "high": 14.53,
+       "p": 0.004,
+       "n": 117,
+       "wins": 12,
+       "losses": 2,
+       "holm_p": 0.02
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.0,
+       "low": -1.37,
+       "high": 11.45,
+       "p": 0.128,
+       "n": 117,
+       "wins": 13,
+       "losses": 8,
+       "holm_p": 0.256
+      },
+      "USC + program": {
+       "estimate": 4.27,
+       "low": 0.0,
+       "high": 8.55,
+       "p": 0.065,
+       "n": 117,
+       "wins": 6,
+       "losses": 1,
+       "holm_p": 0.252
+      },
+      "MoA + program": {
+       "estimate": 5.13,
+       "low": 0.0,
+       "high": 10.26,
+       "p": 0.063,
+       "n": 117,
+       "wins": 8,
+       "losses": 2,
+       "holm_p": 0.252
+      },
+      "debate + program": {
+       "estimate": 2.28,
+       "low": -1.28,
+       "high": 6.13,
+       "p": 0.229,
+       "n": 117,
+       "wins": 6,
+       "losses": 3,
+       "holm_p": 0.256
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.42,
+       "low": -2.28,
+       "high": 5.7,
+       "p": 0.476,
+       "n": 117,
+       "wins": 5,
+       "losses": 4
+      },
+      "MathMage-D vs mu*": {
+       "estimate": -0.85,
+       "low": -5.13,
+       "high": 2.56,
+       "p": 0.831,
+       "n": 117,
+       "wins": 2,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 4.27,
+       "low": -0.02,
+       "high": 9.4,
+       "p": 0.11,
+       "n": 117,
+       "wins": 7,
+       "losses": 2
+      }
+     },
+     "primary_passed": 1,
+     "mm16_passed": 1,
+     "most_accurate": "mu*",
+     "ranking": [
+      [
+       "mu*",
+       86.32
+      ],
+      [
+       "MathMage-D",
+       85.47
+      ],
+      [
+       "debate + program",
+       84.05
+      ],
+      [
+       "adaptive debate + program",
+       84.05
+      ],
+      [
+       "USC + program",
+       82.05
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       81.32
+      ],
+      [
+       "weighted vote + program",
+       81.2
+      ],
+      [
+       "MoA + program",
+       81.2
+      ],
+      [
+       "vote",
+       77.78
+      ]
+     ]
+    },
+    "micro:c": {
+     "accuracy": {
+      "vote": {
+       "acc": 59.26,
+       "low": 40.74,
+       "high": 77.78,
+       "se": 9.44,
+       "cost_per_1k": 17.877
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 61.11,
+       "low": 42.59,
+       "high": 77.78,
+       "se": 9.05,
+       "cost_per_1k": 27.648
+      },
+      "weighted vote + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 18.771
+      },
+      "USC + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 85.19,
+       "se": 9.04,
+       "cost_per_1k": 20.452
+      },
+      "MoA + program": {
+       "acc": 62.96,
+       "low": 44.44,
+       "high": 81.48,
+       "se": 9.1,
+       "cost_per_1k": 22.14
+      },
+      "debate + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 40.762
+      },
+      "adaptive debate + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 35.049
+      },
+      "mu*": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 22.576
+      },
+      "MathMage-D": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 85.19,
+       "se": 9.18,
+       "cost_per_1k": 26.809
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.41,
+       "low": 0.0,
+       "high": 18.52,
+       "p": 0.232,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.56,
+       "low": 0.0,
+       "high": 14.81,
+       "p": 0.26,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "USC + program": {
+       "estimate": 0.0,
+       "low": -11.11,
+       "high": 11.11,
+       "p": 1.0,
+       "n": 27,
+       "wins": 1,
+       "losses": 1,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 3.7,
+       "low": 0.0,
+       "high": 11.11,
+       "p": 0.734,
+       "n": 27,
+       "wins": 1,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0,
+       "holm_p": 1.0
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 7.41,
+       "low": 0.0,
+       "high": 18.52,
+       "p": 0.254,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.56,
+       "low": 0.0,
+       "high": 14.81,
+       "p": 0.259,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "USC + program": {
+       "estimate": 0.0,
+       "low": -11.11,
+       "high": 11.11,
+       "p": 1.0,
+       "n": 27,
+       "wins": 1,
+       "losses": 1,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 3.7,
+       "low": 0.0,
+       "high": 11.11,
+       "p": 0.731,
+       "n": 27,
+       "wins": 1,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0,
+       "holm_p": 1.0
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "weighted vote + program",
+     "ranking": [
+      [
+       "weighted vote + program",
+       66.67
+      ],
+      [
+       "USC + program",
+       66.67
+      ],
+      [
+       "debate + program",
+       66.67
+      ],
+      [
+       "adaptive debate + program",
+       66.67
+      ],
+      [
+       "mu*",
+       66.67
+      ],
+      [
+       "MathMage-D",
+       66.67
+      ],
+      [
+       "MoA + program",
+       62.96
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       61.11
+      ],
+      [
+       "vote",
+       59.26
+      ]
+     ]
+    },
+    "five:bc": {
+     "accuracy": {
+      "vote": {
+       "acc": 76.77,
+       "low": 69.35,
+       "high": 83.82,
+       "se": 3.68,
+       "cost_per_1k": 16.185
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 79.08,
+       "low": 72.88,
+       "high": 85.37,
+       "se": 3.18,
+       "cost_per_1k": 26.672
+      },
+      "weighted vote + program": {
+       "acc": 81.59,
+       "low": 74.93,
+       "high": 87.75,
+       "se": 3.24,
+       "cost_per_1k": 17.058
+      },
+      "USC + program": {
+       "acc": 80.76,
+       "low": 73.67,
+       "high": 86.89,
+       "se": 3.37,
+       "cost_per_1k": 18.743
+      },
+      "MoA + program": {
+       "acc": 79.38,
+       "low": 72.32,
+       "high": 85.87,
+       "se": 3.53,
+       "cost_per_1k": 20.11
+      },
+      "debate + program": {
+       "acc": 82.49,
+       "low": 76.16,
+       "high": 88.3,
+       "se": 3.11,
+       "cost_per_1k": 37.642
+      },
+      "adaptive debate + program": {
+       "acc": 82.49,
+       "low": 76.16,
+       "high": 88.3,
+       "se": 3.11,
+       "cost_per_1k": 31.4
+      },
+      "mu*": {
+       "acc": 83.66,
+       "low": 77.35,
+       "high": 89.72,
+       "se": 3.19,
+       "cost_per_1k": 19.927
+      },
+      "MathMage-D": {
+       "acc": 84.18,
+       "low": 77.76,
+       "high": 90.07,
+       "se": 3.08,
+       "cost_per_1k": 24.05
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.42,
+       "low": 1.64,
+       "high": 13.39,
+       "p": 0.01,
+       "n": 144,
+       "wins": 12,
+       "losses": 1,
+       "holm_p": 0.05
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.1,
+       "low": -1.03,
+       "high": 11.08,
+       "p": 0.106,
+       "n": 144,
+       "wins": 13,
+       "losses": 7,
+       "holm_p": 0.22499999999999998
+      },
+      "USC + program": {
+       "estimate": 3.42,
+       "low": -0.18,
+       "high": 7.84,
+       "p": 0.075,
+       "n": 144,
+       "wins": 6,
+       "losses": 2,
+       "holm_p": 0.22499999999999998
+      },
+      "MoA + program": {
+       "estimate": 4.81,
+       "low": 0.74,
+       "high": 9.61,
+       "p": 0.015,
+       "n": 144,
+       "wins": 8,
+       "losses": 2,
+       "holm_p": 0.06
+      },
+      "debate + program": {
+       "estimate": 1.69,
+       "low": -1.45,
+       "high": 5.84,
+       "p": 0.352,
+       "n": 144,
+       "wins": 5,
+       "losses": 4,
+       "holm_p": 0.352
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 6.9,
+       "low": 1.16,
+       "high": 12.89,
+       "p": 0.015,
+       "n": 144,
+       "wins": 14,
+       "losses": 2,
+       "holm_p": 0.075
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 4.58,
+       "low": -2.17,
+       "high": 11.46,
+       "p": 0.17,
+       "n": 144,
+       "wins": 15,
+       "losses": 8,
+       "holm_p": 0.34
+      },
+      "USC + program": {
+       "estimate": 2.9,
+       "low": -0.52,
+       "high": 6.53,
+       "p": 0.111,
+       "n": 144,
+       "wins": 7,
+       "losses": 2,
+       "holm_p": 0.333
+      },
+      "MoA + program": {
+       "estimate": 4.29,
+       "low": 0.37,
+       "high": 8.6,
+       "p": 0.031,
+       "n": 144,
+       "wins": 9,
+       "losses": 2,
+       "holm_p": 0.124
+      },
+      "debate + program": {
+       "estimate": 1.17,
+       "low": -1.64,
+       "high": 4.02,
+       "p": 0.383,
+       "n": 144,
+       "wins": 6,
+       "losses": 3,
+       "holm_p": 0.383
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.69,
+       "low": -1.45,
+       "high": 5.84,
+       "p": 0.352,
+       "n": 144,
+       "wins": 5,
+       "losses": 4
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 0.52,
+       "low": -2.7,
+       "high": 4.41,
+       "p": 0.807,
+       "n": 144,
+       "wins": 2,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 2.59,
+       "low": -2.04,
+       "high": 7.89,
+       "p": 0.286,
+       "n": 144,
+       "wins": 7,
+       "losses": 2
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       84.18
+      ],
+      [
+       "mu*",
+       83.66
+      ],
+      [
+       "debate + program",
+       82.49
+      ],
+      [
+       "adaptive debate + program",
+       82.49
+      ],
+      [
+       "weighted vote + program",
+       81.59
+      ],
+      [
+       "USC + program",
+       80.76
+      ],
+      [
+       "MoA + program",
+       79.38
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       79.08
+      ],
+      [
+       "vote",
+       76.77
+      ]
+     ]
+    },
+    "five:b": {
+     "accuracy": {
+      "vote": {
+       "acc": 77.47,
+       "low": 69.55,
+       "high": 84.95,
+       "se": 3.87,
+       "cost_per_1k": 15.794
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 79.76,
+       "low": 73.1,
+       "high": 86.04,
+       "se": 3.34,
+       "cost_per_1k": 26.446
+      },
+      "weighted vote + program": {
+       "acc": 81.59,
+       "low": 74.26,
+       "high": 88.26,
+       "se": 3.46,
+       "cost_per_1k": 16.662
+      },
+      "USC + program": {
+       "acc": 81.39,
+       "low": 74.26,
+       "high": 88.26,
+       "se": 3.56,
+       "cost_per_1k": 18.349
+      },
+      "MoA + program": {
+       "acc": 80.36,
+       "low": 73.12,
+       "high": 87.23,
+       "se": 3.58,
+       "cost_per_1k": 19.642
+      },
+      "debate + program": {
+       "acc": 83.28,
+       "low": 76.43,
+       "high": 89.37,
+       "se": 3.23,
+       "cost_per_1k": 36.922
+      },
+      "adaptive debate + program": {
+       "acc": 83.28,
+       "low": 76.43,
+       "high": 89.37,
+       "se": 3.23,
+       "cost_per_1k": 30.558
+      },
+      "mu*": {
+       "acc": 84.93,
+       "low": 78.26,
+       "high": 91.13,
+       "se": 3.28,
+       "cost_per_1k": 19.316
+      },
+      "MathMage-D": {
+       "acc": 85.13,
+       "low": 78.67,
+       "high": 90.93,
+       "se": 3.2,
+       "cost_per_1k": 23.414
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.66,
+       "low": 1.46,
+       "high": 13.77,
+       "p": 0.019,
+       "n": 117,
+       "wins": 10,
+       "losses": 1,
+       "holm_p": 0.095
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.37,
+       "low": -1.11,
+       "high": 11.71,
+       "p": 0.103,
+       "n": 117,
+       "wins": 11,
+       "losses": 7,
+       "holm_p": 0.21000000000000002
+      },
+      "USC + program": {
+       "estimate": 3.74,
+       "low": 0.0,
+       "high": 7.94,
+       "p": 0.07,
+       "n": 117,
+       "wins": 5,
+       "losses": 1,
+       "holm_p": 0.21000000000000002
+      },
+      "MoA + program": {
+       "estimate": 4.77,
+       "low": 0.0,
+       "high": 9.93,
+       "p": 0.051,
+       "n": 117,
+       "wins": 7,
+       "losses": 2,
+       "holm_p": 0.204
+      },
+      "debate + program": {
+       "estimate": 1.85,
+       "low": -1.81,
+       "high": 5.92,
+       "p": 0.387,
+       "n": 117,
+       "wins": 5,
+       "losses": 4,
+       "holm_p": 0.387
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 7.46,
+       "low": 1.54,
+       "high": 13.74,
+       "p": 0.014,
+       "n": 117,
+       "wins": 12,
+       "losses": 2,
+       "holm_p": 0.07
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.16,
+       "low": -1.94,
+       "high": 12.5,
+       "p": 0.152,
+       "n": 117,
+       "wins": 13,
+       "losses": 8,
+       "holm_p": 0.304
+      },
+      "USC + program": {
+       "estimate": 3.54,
+       "low": -0.2,
+       "high": 7.48,
+       "p": 0.061,
+       "n": 117,
+       "wins": 6,
+       "losses": 1,
+       "holm_p": 0.183
+      },
+      "MoA + program": {
+       "estimate": 4.57,
+       "low": 0.26,
+       "high": 9.26,
+       "p": 0.032,
+       "n": 117,
+       "wins": 8,
+       "losses": 2,
+       "holm_p": 0.128
+      },
+      "debate + program": {
+       "estimate": 1.65,
+       "low": -1.51,
+       "high": 4.96,
+       "p": 0.311,
+       "n": 117,
+       "wins": 6,
+       "losses": 3,
+       "holm_p": 0.311
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.85,
+       "low": -1.81,
+       "high": 5.92,
+       "p": 0.387,
+       "n": 117,
+       "wins": 5,
+       "losses": 4
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 0.2,
+       "low": -3.33,
+       "high": 3.94,
+       "p": 0.988,
+       "n": 117,
+       "wins": 2,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 3.54,
+       "low": -1.34,
+       "high": 8.61,
+       "p": 0.211,
+       "n": 117,
+       "wins": 7,
+       "losses": 2
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       85.13
+      ],
+      [
+       "mu*",
+       84.93
+      ],
+      [
+       "debate + program",
+       83.28
+      ],
+      [
+       "adaptive debate + program",
+       83.28
+      ],
+      [
+       "weighted vote + program",
+       81.59
+      ],
+      [
+       "USC + program",
+       81.39
+      ],
+      [
+       "MoA + program",
+       80.36
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       79.76
+      ],
+      [
+       "vote",
+       77.47
+      ]
+     ]
+    },
+    "five:c": {
+     "accuracy": {
+      "vote": {
+       "acc": 59.26,
+       "low": 40.74,
+       "high": 77.78,
+       "se": 9.44,
+       "cost_per_1k": 17.877
+      },
+      "SC@5 (GPT-5-mini)": {
+       "acc": 61.11,
+       "low": 42.59,
+       "high": 77.78,
+       "se": 9.05,
+       "cost_per_1k": 27.648
+      },
+      "weighted vote + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 18.771
+      },
+      "USC + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 85.19,
+       "se": 9.04,
+       "cost_per_1k": 20.452
+      },
+      "MoA + program": {
+       "acc": 62.96,
+       "low": 44.44,
+       "high": 81.48,
+       "se": 9.1,
+       "cost_per_1k": 22.14
+      },
+      "debate + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 40.762
+      },
+      "adaptive debate + program": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 35.049
+      },
+      "mu*": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 81.48,
+       "se": 9.0,
+       "cost_per_1k": 22.576
+      },
+      "MathMage-D": {
+       "acc": 66.67,
+       "low": 48.15,
+       "high": 85.19,
+       "se": 9.18,
+       "cost_per_1k": 26.809
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 7.41,
+       "low": 0.0,
+       "high": 18.52,
+       "p": 0.232,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.56,
+       "low": 0.0,
+       "high": 14.81,
+       "p": 0.26,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "USC + program": {
+       "estimate": 0.0,
+       "low": -11.11,
+       "high": 11.11,
+       "p": 1.0,
+       "n": 27,
+       "wins": 1,
+       "losses": 1,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 3.7,
+       "low": 0.0,
+       "high": 11.11,
+       "p": 0.734,
+       "n": 27,
+       "wins": 1,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0,
+       "holm_p": 1.0
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 7.41,
+       "low": 0.0,
+       "high": 18.52,
+       "p": 0.254,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "SC@5 (GPT-5-mini)": {
+       "estimate": 5.56,
+       "low": 0.0,
+       "high": 14.81,
+       "p": 0.259,
+       "n": 27,
+       "wins": 2,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "USC + program": {
+       "estimate": 0.0,
+       "low": -11.11,
+       "high": 11.11,
+       "p": 1.0,
+       "n": 27,
+       "wins": 1,
+       "losses": 1,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 3.7,
+       "low": 0.0,
+       "high": 11.11,
+       "p": 0.731,
+       "n": 27,
+       "wins": 1,
+       "losses": 0,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0,
+       "holm_p": 1.0
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 27,
+       "wins": 0,
+       "losses": 0
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "weighted vote + program",
+     "ranking": [
+      [
+       "weighted vote + program",
+       66.67
+      ],
+      [
+       "USC + program",
+       66.67
+      ],
+      [
+       "debate + program",
+       66.67
+      ],
+      [
+       "adaptive debate + program",
+       66.67
+      ],
+      [
+       "mu*",
+       66.67
+      ],
+      [
+       "MathMage-D",
+       66.67
+      ],
+      [
+       "MoA + program",
+       62.96
+      ],
+      [
+       "SC@5 (GPT-5-mini)",
+       61.11
+      ],
+      [
+       "vote",
+       59.26
+      ]
+     ]
+    }
+   }
+  },
+  "lane": {
+   "n_units": 1152,
+   "n_problems": 144,
+   "batch_counts": {
+    "b": 117,
+    "c": 27
+   },
+   "benchmarks": [
+    "cmm_2026",
+    "hmmt_nov_2026",
+    "hmmt_nov_2026_guts",
+    "nysml_2026",
+    "pmo_2025",
+    "purple_comet_2026"
+   ],
+   "check": {
+    "vote": {
+     "mine": [
+      0.16199130576037515,
+      0.10777479376783342,
+      0.21833147053422605,
+      0.0
+     ],
+     "stored": [
+      0.16199130576037515,
+      0.10777479376783342,
+      0.21833147053422605,
+      0.0
+     ],
+     "equal": true
+    },
+    "SC@5 (pooled seeds)": {
+     "mine": [
+      0.13500054806904535,
+      0.08477533083076721,
+      0.18742045675951824,
+      0.0
+     ],
+     "stored": [
+      0.13500054806904535,
+      0.08477533083076721,
+      0.18742045675951824,
+      0.0
+     ],
+     "equal": true
+    },
+    "USC + program": {
+     "mine": [
+      0.07808518377263611,
+      0.03640253323021725,
+      0.11954831535864618,
+      0.0
+     ],
+     "stored": [
+      0.07808518377263611,
+      0.03640253323021725,
+      0.11954831535864618,
+      0.0
+     ],
+     "equal": true
+    },
+    "MoA + program": {
+     "mine": [
+      0.07888468655535778,
+      0.03515173425714043,
+      0.12223123163686182,
+      0.001
+     ],
+     "stored": [
+      0.07888468655535778,
+      0.03515173425714043,
+      0.12223123163686182,
+      0.001
+     ],
+     "equal": true
+    },
+    "debate + program": {
+     "mine": [
+      0.016819619247393853,
+      -0.017894231046534075,
+      0.0522617563076202,
+      0.326
+     ],
+     "stored": [
+      0.016819619247393853,
+      -0.017894231046534075,
+      0.0522617563076202,
+      0.326
+     ],
+     "equal": true
+    }
+   },
+   "results": {
+    "six:bc": {
+     "accuracy": {
+      "vote": {
+       "acc": 62.47,
+       "low": 55.82,
+       "high": 69.37,
+       "se": 3.46,
+       "cost_per_1k": 1.17
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 65.17,
+       "low": 58.81,
+       "high": 71.65,
+       "se": 3.31,
+       "cost_per_1k": 1.95
+      },
+      "weighted vote + program": {
+       "acc": 74.59,
+       "low": 68.33,
+       "high": 80.97,
+       "se": 3.15,
+       "cost_per_1k": 1.325
+      },
+      "USC + program": {
+       "acc": 70.86,
+       "low": 64.6,
+       "high": 77.27,
+       "se": 3.21,
+       "cost_per_1k": 1.4
+      },
+      "MoA + program": {
+       "acc": 70.78,
+       "low": 64.33,
+       "high": 77.12,
+       "se": 3.23,
+       "cost_per_1k": 1.579
+      },
+      "debate + program": {
+       "acc": 76.99,
+       "low": 71.19,
+       "high": 83.13,
+       "se": 2.99,
+       "cost_per_1k": 2.373
+      },
+      "adaptive debate + program": {
+       "acc": 76.99,
+       "low": 71.19,
+       "high": 83.13,
+       "se": 2.99,
+       "cost_per_1k": 2.01
+      },
+      "mu*": {
+       "acc": 76.37,
+       "low": 70.14,
+       "high": 82.62,
+       "se": 3.14,
+       "cost_per_1k": 1.706
+      },
+      "MathMage-D": {
+       "acc": 78.67,
+       "low": 72.75,
+       "high": 84.36,
+       "se": 2.95,
+       "cost_per_1k": 1.796
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 16.2,
+       "low": 10.78,
+       "high": 21.83,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 210,
+       "losses": 26,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 13.5,
+       "low": 8.48,
+       "high": 18.74,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 367,
+       "losses": 117,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 7.81,
+       "low": 3.64,
+       "high": 11.95,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 118,
+       "losses": 30,
+       "holm_p": 0.0
+      },
+      "MoA + program": {
+       "estimate": 7.89,
+       "low": 3.52,
+       "high": 12.22,
+       "p": 0.001,
+       "n": 1152,
+       "wins": 127,
+       "losses": 36,
+       "holm_p": 0.002
+      },
+      "debate + program": {
+       "estimate": 1.68,
+       "low": -1.79,
+       "high": 5.23,
+       "p": 0.326,
+       "n": 1152,
+       "wins": 71,
+       "losses": 49,
+       "holm_p": 0.326
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 13.9,
+       "low": 8.39,
+       "high": 19.35,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 197,
+       "losses": 40,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 11.2,
+       "low": 5.79,
+       "high": 16.64,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 342,
+       "losses": 142,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 5.51,
+       "low": 1.33,
+       "high": 9.58,
+       "p": 0.009,
+       "n": 1152,
+       "wins": 108,
+       "losses": 47,
+       "holm_p": 0.026999999999999996
+      },
+      "MoA + program": {
+       "estimate": 5.59,
+       "low": 1.14,
+       "high": 10.12,
+       "p": 0.016,
+       "n": 1152,
+       "wins": 119,
+       "losses": 55,
+       "holm_p": 0.032
+      },
+      "debate + program": {
+       "estimate": -0.61,
+       "low": -4.13,
+       "high": 2.94,
+       "p": 0.725,
+       "n": 1152,
+       "wins": 64,
+       "losses": 70,
+       "holm_p": 0.725
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.68,
+       "low": -1.79,
+       "high": 5.23,
+       "p": 0.326,
+       "n": 1152,
+       "wins": 71,
+       "losses": 49
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 2.3,
+       "low": 0.63,
+       "high": 4.21,
+       "p": 0.009,
+       "n": 1152,
+       "wins": 30,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 4.08,
+       "low": 1.3,
+       "high": 7.0,
+       "p": 0.005,
+       "n": 1152,
+       "wins": 69,
+       "losses": 19
+      }
+     },
+     "primary_passed": 4,
+     "mm16_passed": 4,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       78.67
+      ],
+      [
+       "debate + program",
+       76.99
+      ],
+      [
+       "adaptive debate + program",
+       76.99
+      ],
+      [
+       "mu*",
+       76.37
+      ],
+      [
+       "weighted vote + program",
+       74.59
+      ],
+      [
+       "USC + program",
+       70.86
+      ],
+      [
+       "MoA + program",
+       70.78
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       65.17
+      ],
+      [
+       "vote",
+       62.47
+      ]
+     ]
+    },
+    "six:b": {
+     "accuracy": {
+      "vote": {
+       "acc": 63.76,
+       "low": 56.18,
+       "high": 71.16,
+       "se": 3.8,
+       "cost_per_1k": 1.161
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 66.6,
+       "low": 59.63,
+       "high": 73.49,
+       "se": 3.49,
+       "cost_per_1k": 1.936
+      },
+      "weighted vote + program": {
+       "acc": 76.92,
+       "low": 70.39,
+       "high": 83.37,
+       "se": 3.31,
+       "cost_per_1k": 1.315
+      },
+      "USC + program": {
+       "acc": 72.26,
+       "low": 65.6,
+       "high": 79.03,
+       "se": 3.43,
+       "cost_per_1k": 1.391
+      },
+      "MoA + program": {
+       "acc": 72.35,
+       "low": 65.65,
+       "high": 78.83,
+       "se": 3.43,
+       "cost_per_1k": 1.573
+      },
+      "debate + program": {
+       "acc": 78.59,
+       "low": 72.5,
+       "high": 84.81,
+       "se": 3.14,
+       "cost_per_1k": 2.365
+      },
+      "adaptive debate + program": {
+       "acc": 78.59,
+       "low": 72.5,
+       "high": 84.81,
+       "se": 3.14,
+       "cost_per_1k": 2.002
+      },
+      "mu*": {
+       "acc": 78.78,
+       "low": 72.24,
+       "high": 85.18,
+       "se": 3.41,
+       "cost_per_1k": 1.67
+      },
+      "MathMage-D": {
+       "acc": 80.89,
+       "low": 74.16,
+       "high": 86.98,
+       "se": 3.3,
+       "cost_per_1k": 1.758
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 17.12,
+       "low": 10.93,
+       "high": 23.38,
+       "p": 0.0,
+       "n": 936,
+       "wins": 179,
+       "losses": 20,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 14.29,
+       "low": 8.61,
+       "high": 20.19,
+       "p": 0.0,
+       "n": 936,
+       "wins": 306,
+       "losses": 86,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 8.63,
+       "low": 4.15,
+       "high": 13.45,
+       "p": 0.0,
+       "n": 936,
+       "wins": 104,
+       "losses": 24,
+       "holm_p": 0.0
+      },
+      "MoA + program": {
+       "estimate": 8.54,
+       "low": 3.58,
+       "high": 14.03,
+       "p": 0.0,
+       "n": 936,
+       "wins": 106,
+       "losses": 25,
+       "holm_p": 0.0
+      },
+      "debate + program": {
+       "estimate": 2.3,
+       "low": -1.59,
+       "high": 6.65,
+       "p": 0.26,
+       "n": 936,
+       "wins": 65,
+       "losses": 39,
+       "holm_p": 0.26
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 15.02,
+       "low": 8.63,
+       "high": 21.55,
+       "p": 0.0,
+       "n": 936,
+       "wins": 167,
+       "losses": 28,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 12.18,
+       "low": 6.16,
+       "high": 18.18,
+       "p": 0.0,
+       "n": 936,
+       "wins": 286,
+       "losses": 104,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 6.52,
+       "low": 1.74,
+       "high": 11.3,
+       "p": 0.009,
+       "n": 936,
+       "wins": 95,
+       "losses": 35,
+       "holm_p": 0.026999999999999996
+      },
+      "MoA + program": {
+       "estimate": 6.43,
+       "low": 1.32,
+       "high": 11.66,
+       "p": 0.014,
+       "n": 936,
+       "wins": 99,
+       "losses": 38,
+       "holm_p": 0.028
+      },
+      "debate + program": {
+       "estimate": 0.19,
+       "low": -3.79,
+       "high": 4.11,
+       "p": 0.922,
+       "n": 936,
+       "wins": 58,
+       "losses": 53,
+       "holm_p": 0.922
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 2.3,
+       "low": -1.59,
+       "high": 6.65,
+       "p": 0.26,
+       "n": 936,
+       "wins": 65,
+       "losses": 39
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 2.11,
+       "low": 0.17,
+       "high": 4.19,
+       "p": 0.035,
+       "n": 936,
+       "wins": 23,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 3.97,
+       "low": 0.95,
+       "high": 7.03,
+       "p": 0.009,
+       "n": 936,
+       "wins": 55,
+       "losses": 15
+      }
+     },
+     "primary_passed": 4,
+     "mm16_passed": 4,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       80.89
+      ],
+      [
+       "mu*",
+       78.78
+      ],
+      [
+       "debate + program",
+       78.59
+      ],
+      [
+       "adaptive debate + program",
+       78.59
+      ],
+      [
+       "weighted vote + program",
+       76.92
+      ],
+      [
+       "MoA + program",
+       72.35
+      ],
+      [
+       "USC + program",
+       72.26
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       66.6
+      ],
+      [
+       "vote",
+       63.76
+      ]
+     ]
+    },
+    "six:c": {
+     "accuracy": {
+      "vote": {
+       "acc": 56.02,
+       "low": 38.43,
+       "high": 72.7,
+       "se": 8.86,
+       "cost_per_1k": 1.207
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 58.02,
+       "low": 40.61,
+       "high": 75.23,
+       "se": 8.8,
+       "cost_per_1k": 2.011
+      },
+      "weighted vote + program": {
+       "acc": 62.96,
+       "low": 46.3,
+       "high": 78.24,
+       "se": 8.26,
+       "cost_per_1k": 1.365
+      },
+      "USC + program": {
+       "acc": 63.89,
+       "low": 47.22,
+       "high": 80.09,
+       "se": 8.27,
+       "cost_per_1k": 1.436
+      },
+      "MoA + program": {
+       "acc": 62.96,
+       "low": 45.83,
+       "high": 78.7,
+       "se": 8.23,
+       "cost_per_1k": 1.608
+      },
+      "debate + program": {
+       "acc": 68.98,
+       "low": 52.0,
+       "high": 84.03,
+       "se": 8.06,
+       "cost_per_1k": 2.407
+      },
+      "adaptive debate + program": {
+       "acc": 68.98,
+       "low": 52.0,
+       "high": 84.03,
+       "se": 8.06,
+       "cost_per_1k": 2.045
+      },
+      "mu*": {
+       "acc": 64.35,
+       "low": 48.15,
+       "high": 79.17,
+       "se": 7.84,
+       "cost_per_1k": 1.862
+      },
+      "MathMage-D": {
+       "acc": 67.59,
+       "low": 51.39,
+       "high": 81.94,
+       "se": 7.9,
+       "cost_per_1k": 1.964
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 11.57,
+       "low": 0.93,
+       "high": 24.07,
+       "p": 0.034,
+       "n": 216,
+       "wins": 31,
+       "losses": 6,
+       "holm_p": 0.17
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 9.57,
+       "low": -0.61,
+       "high": 22.04,
+       "p": 0.069,
+       "n": 216,
+       "wins": 61,
+       "losses": 31,
+       "holm_p": 0.276
+      },
+      "USC + program": {
+       "estimate": 3.7,
+       "low": -3.24,
+       "high": 11.57,
+       "p": 0.337,
+       "n": 216,
+       "wins": 14,
+       "losses": 6,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 4.63,
+       "low": -4.64,
+       "high": 14.81,
+       "p": 0.367,
+       "n": 216,
+       "wins": 21,
+       "losses": 11,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": -1.39,
+       "low": -6.95,
+       "high": 3.86,
+       "p": 0.602,
+       "n": 216,
+       "wins": 6,
+       "losses": 10,
+       "holm_p": 1.0
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 8.33,
+       "low": -3.24,
+       "high": 21.31,
+       "p": 0.195,
+       "n": 216,
+       "wins": 30,
+       "losses": 12,
+       "holm_p": 0.8899999999999999
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 6.33,
+       "low": -5.23,
+       "high": 19.39,
+       "p": 0.322,
+       "n": 216,
+       "wins": 56,
+       "losses": 38,
+       "holm_p": 0.966
+      },
+      "USC + program": {
+       "estimate": 0.46,
+       "low": -8.33,
+       "high": 9.72,
+       "p": 0.997,
+       "n": 216,
+       "wins": 13,
+       "losses": 12,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 1.39,
+       "low": -8.8,
+       "high": 12.5,
+       "p": 0.832,
+       "n": 216,
+       "wins": 20,
+       "losses": 17,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": -4.63,
+       "low": -12.11,
+       "high": 2.32,
+       "p": 0.178,
+       "n": 216,
+       "wins": 6,
+       "losses": 17,
+       "holm_p": 0.8899999999999999
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": -1.39,
+       "low": -6.95,
+       "high": 3.86,
+       "p": 0.602,
+       "n": 216,
+       "wins": 6,
+       "losses": 10
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 3.24,
+       "low": 0.0,
+       "high": 7.87,
+       "p": 0.07,
+       "n": 216,
+       "wins": 7,
+       "losses": 0
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 4.63,
+       "low": -1.85,
+       "high": 12.96,
+       "p": 0.188,
+       "n": 216,
+       "wins": 14,
+       "losses": 4
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "debate + program",
+     "ranking": [
+      [
+       "debate + program",
+       68.98
+      ],
+      [
+       "adaptive debate + program",
+       68.98
+      ],
+      [
+       "MathMage-D",
+       67.59
+      ],
+      [
+       "mu*",
+       64.35
+      ],
+      [
+       "USC + program",
+       63.89
+      ],
+      [
+       "weighted vote + program",
+       62.96
+      ],
+      [
+       "MoA + program",
+       62.96
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       58.02
+      ],
+      [
+       "vote",
+       56.02
+      ]
+     ]
+    },
+    "micro:bc": {
+     "accuracy": {
+      "vote": {
+       "acc": 63.63,
+       "low": 56.68,
+       "high": 70.4,
+       "se": 3.55,
+       "cost_per_1k": 1.17
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 66.33,
+       "low": 59.88,
+       "high": 72.67,
+       "se": 3.38,
+       "cost_per_1k": 1.95
+      },
+      "weighted vote + program": {
+       "acc": 75.26,
+       "low": 68.75,
+       "high": 81.34,
+       "se": 3.15,
+       "cost_per_1k": 1.325
+      },
+      "USC + program": {
+       "acc": 71.96,
+       "low": 65.71,
+       "high": 78.39,
+       "se": 3.26,
+       "cost_per_1k": 1.4
+      },
+      "MoA + program": {
+       "acc": 71.7,
+       "low": 65.62,
+       "high": 78.04,
+       "se": 3.21,
+       "cost_per_1k": 1.579
+      },
+      "debate + program": {
+       "acc": 77.87,
+       "low": 71.65,
+       "high": 83.59,
+       "se": 2.99,
+       "cost_per_1k": 2.373
+      },
+      "adaptive debate + program": {
+       "acc": 77.87,
+       "low": 71.65,
+       "high": 83.59,
+       "se": 2.99,
+       "cost_per_1k": 2.01
+      },
+      "mu*": {
+       "acc": 77.26,
+       "low": 71.09,
+       "high": 83.07,
+       "se": 3.04,
+       "cost_per_1k": 1.706
+      },
+      "MathMage-D": {
+       "acc": 79.6,
+       "low": 73.61,
+       "high": 85.33,
+       "se": 2.95,
+       "cost_per_1k": 1.796
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 15.97,
+       "low": 10.59,
+       "high": 21.53,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 210,
+       "losses": 26,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 13.27,
+       "low": 8.5,
+       "high": 18.42,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 367,
+       "losses": 117,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 7.64,
+       "low": 3.82,
+       "high": 11.63,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 118,
+       "losses": 30,
+       "holm_p": 0.0
+      },
+      "MoA + program": {
+       "estimate": 7.9,
+       "low": 3.73,
+       "high": 12.33,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 127,
+       "losses": 36,
+       "holm_p": 0.0
+      },
+      "debate + program": {
+       "estimate": 1.73,
+       "low": -1.35,
+       "high": 5.02,
+       "p": 0.269,
+       "n": 1152,
+       "wins": 71,
+       "losses": 49,
+       "holm_p": 0.269
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 13.63,
+       "low": 8.51,
+       "high": 19.36,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 197,
+       "losses": 40,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 10.93,
+       "low": 6.02,
+       "high": 16.23,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 342,
+       "losses": 142,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 5.3,
+       "low": 1.22,
+       "high": 9.46,
+       "p": 0.014,
+       "n": 1152,
+       "wins": 108,
+       "losses": 47,
+       "holm_p": 0.036000000000000004
+      },
+      "MoA + program": {
+       "estimate": 5.56,
+       "low": 1.3,
+       "high": 10.07,
+       "p": 0.012,
+       "n": 1152,
+       "wins": 119,
+       "losses": 55,
+       "holm_p": 0.036000000000000004
+      },
+      "debate + program": {
+       "estimate": -0.61,
+       "low": -4.01,
+       "high": 2.99,
+       "p": 0.715,
+       "n": 1152,
+       "wins": 64,
+       "losses": 70,
+       "holm_p": 0.715
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.73,
+       "low": -1.35,
+       "high": 5.02,
+       "p": 0.269,
+       "n": 1152,
+       "wins": 71,
+       "losses": 49
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 2.34,
+       "low": 0.69,
+       "high": 4.34,
+       "p": 0.005,
+       "n": 1152,
+       "wins": 30,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 4.34,
+       "low": 1.56,
+       "high": 7.29,
+       "p": 0.002,
+       "n": 1152,
+       "wins": 69,
+       "losses": 19
+      }
+     },
+     "primary_passed": 4,
+     "mm16_passed": 4,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       79.6
+      ],
+      [
+       "debate + program",
+       77.87
+      ],
+      [
+       "adaptive debate + program",
+       77.87
+      ],
+      [
+       "mu*",
+       77.26
+      ],
+      [
+       "weighted vote + program",
+       75.26
+      ],
+      [
+       "USC + program",
+       71.96
+      ],
+      [
+       "MoA + program",
+       71.7
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       66.33
+      ],
+      [
+       "vote",
+       63.63
+      ]
+     ]
+    },
+    "micro:b": {
+     "accuracy": {
+      "vote": {
+       "acc": 65.38,
+       "low": 57.48,
+       "high": 73.29,
+       "se": 3.98,
+       "cost_per_1k": 1.161
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 68.25,
+       "low": 60.98,
+       "high": 75.68,
+       "se": 3.7,
+       "cost_per_1k": 1.936
+      },
+      "weighted vote + program": {
+       "acc": 78.1,
+       "low": 71.26,
+       "high": 84.19,
+       "se": 3.28,
+       "cost_per_1k": 1.315
+      },
+      "USC + program": {
+       "acc": 73.82,
+       "low": 66.98,
+       "high": 80.66,
+       "se": 3.54,
+       "cost_per_1k": 1.391
+      },
+      "MoA + program": {
+       "acc": 73.72,
+       "low": 66.67,
+       "high": 80.66,
+       "se": 3.61,
+       "cost_per_1k": 1.573
+      },
+      "debate + program": {
+       "acc": 79.92,
+       "low": 73.56,
+       "high": 86.06,
+       "se": 3.16,
+       "cost_per_1k": 2.365
+      },
+      "adaptive debate + program": {
+       "acc": 79.92,
+       "low": 73.56,
+       "high": 86.06,
+       "se": 3.16,
+       "cost_per_1k": 2.002
+      },
+      "mu*": {
+       "acc": 80.24,
+       "low": 73.61,
+       "high": 86.11,
+       "se": 3.24,
+       "cost_per_1k": 1.67
+      },
+      "MathMage-D": {
+       "acc": 82.37,
+       "low": 76.28,
+       "high": 88.35,
+       "se": 3.09,
+       "cost_per_1k": 1.758
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 16.99,
+       "low": 11.0,
+       "high": 23.5,
+       "p": 0.0,
+       "n": 936,
+       "wins": 179,
+       "losses": 20,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 14.13,
+       "low": 8.74,
+       "high": 19.92,
+       "p": 0.0,
+       "n": 936,
+       "wins": 306,
+       "losses": 86,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 8.55,
+       "low": 4.27,
+       "high": 13.35,
+       "p": 0.0,
+       "n": 936,
+       "wins": 104,
+       "losses": 24,
+       "holm_p": 0.0
+      },
+      "MoA + program": {
+       "estimate": 8.65,
+       "low": 4.06,
+       "high": 13.68,
+       "p": 0.0,
+       "n": 936,
+       "wins": 106,
+       "losses": 25,
+       "holm_p": 0.0
+      },
+      "debate + program": {
+       "estimate": 2.45,
+       "low": -0.96,
+       "high": 6.26,
+       "p": 0.17,
+       "n": 936,
+       "wins": 65,
+       "losses": 39,
+       "holm_p": 0.17
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 14.85,
+       "low": 8.76,
+       "high": 20.83,
+       "p": 0.0,
+       "n": 936,
+       "wins": 167,
+       "losses": 28,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 11.99,
+       "low": 6.24,
+       "high": 17.57,
+       "p": 0.0,
+       "n": 936,
+       "wins": 286,
+       "losses": 104,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 6.41,
+       "low": 1.92,
+       "high": 10.79,
+       "p": 0.008,
+       "n": 936,
+       "wins": 95,
+       "losses": 35,
+       "holm_p": 0.024
+      },
+      "MoA + program": {
+       "estimate": 6.52,
+       "low": 1.82,
+       "high": 11.33,
+       "p": 0.011,
+       "n": 936,
+       "wins": 99,
+       "losses": 38,
+       "holm_p": 0.024
+      },
+      "debate + program": {
+       "estimate": 0.31,
+       "low": -3.59,
+       "high": 4.13,
+       "p": 0.888,
+       "n": 936,
+       "wins": 58,
+       "losses": 53,
+       "holm_p": 0.888
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 2.45,
+       "low": -0.96,
+       "high": 6.26,
+       "p": 0.17,
+       "n": 936,
+       "wins": 65,
+       "losses": 39
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 2.14,
+       "low": 0.42,
+       "high": 4.27,
+       "p": 0.023,
+       "n": 936,
+       "wins": 23,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 4.27,
+       "low": 1.39,
+       "high": 7.37,
+       "p": 0.002,
+       "n": 936,
+       "wins": 55,
+       "losses": 15
+      }
+     },
+     "primary_passed": 4,
+     "mm16_passed": 4,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       82.37
+      ],
+      [
+       "mu*",
+       80.24
+      ],
+      [
+       "debate + program",
+       79.92
+      ],
+      [
+       "adaptive debate + program",
+       79.92
+      ],
+      [
+       "weighted vote + program",
+       78.1
+      ],
+      [
+       "USC + program",
+       73.82
+      ],
+      [
+       "MoA + program",
+       73.72
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       68.25
+      ],
+      [
+       "vote",
+       65.38
+      ]
+     ]
+    },
+    "micro:c": {
+     "accuracy": {
+      "vote": {
+       "acc": 56.02,
+       "low": 38.43,
+       "high": 72.7,
+       "se": 8.86,
+       "cost_per_1k": 1.207
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 58.02,
+       "low": 40.61,
+       "high": 75.23,
+       "se": 8.8,
+       "cost_per_1k": 2.011
+      },
+      "weighted vote + program": {
+       "acc": 62.96,
+       "low": 46.3,
+       "high": 78.24,
+       "se": 8.26,
+       "cost_per_1k": 1.365
+      },
+      "USC + program": {
+       "acc": 63.89,
+       "low": 47.22,
+       "high": 80.09,
+       "se": 8.27,
+       "cost_per_1k": 1.436
+      },
+      "MoA + program": {
+       "acc": 62.96,
+       "low": 45.83,
+       "high": 78.7,
+       "se": 8.23,
+       "cost_per_1k": 1.608
+      },
+      "debate + program": {
+       "acc": 68.98,
+       "low": 52.0,
+       "high": 84.03,
+       "se": 8.06,
+       "cost_per_1k": 2.407
+      },
+      "adaptive debate + program": {
+       "acc": 68.98,
+       "low": 52.0,
+       "high": 84.03,
+       "se": 8.06,
+       "cost_per_1k": 2.045
+      },
+      "mu*": {
+       "acc": 64.35,
+       "low": 48.15,
+       "high": 79.17,
+       "se": 7.84,
+       "cost_per_1k": 1.862
+      },
+      "MathMage-D": {
+       "acc": 67.59,
+       "low": 51.39,
+       "high": 81.94,
+       "se": 7.9,
+       "cost_per_1k": 1.964
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 11.57,
+       "low": 0.93,
+       "high": 24.07,
+       "p": 0.034,
+       "n": 216,
+       "wins": 31,
+       "losses": 6,
+       "holm_p": 0.17
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 9.57,
+       "low": -0.61,
+       "high": 22.04,
+       "p": 0.069,
+       "n": 216,
+       "wins": 61,
+       "losses": 31,
+       "holm_p": 0.276
+      },
+      "USC + program": {
+       "estimate": 3.7,
+       "low": -3.24,
+       "high": 11.57,
+       "p": 0.337,
+       "n": 216,
+       "wins": 14,
+       "losses": 6,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 4.63,
+       "low": -4.64,
+       "high": 14.81,
+       "p": 0.367,
+       "n": 216,
+       "wins": 21,
+       "losses": 11,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": -1.39,
+       "low": -6.95,
+       "high": 3.86,
+       "p": 0.602,
+       "n": 216,
+       "wins": 6,
+       "losses": 10,
+       "holm_p": 1.0
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 8.33,
+       "low": -3.24,
+       "high": 21.31,
+       "p": 0.195,
+       "n": 216,
+       "wins": 30,
+       "losses": 12,
+       "holm_p": 0.8899999999999999
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 6.33,
+       "low": -5.23,
+       "high": 19.39,
+       "p": 0.322,
+       "n": 216,
+       "wins": 56,
+       "losses": 38,
+       "holm_p": 0.966
+      },
+      "USC + program": {
+       "estimate": 0.46,
+       "low": -8.33,
+       "high": 9.72,
+       "p": 0.997,
+       "n": 216,
+       "wins": 13,
+       "losses": 12,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 1.39,
+       "low": -8.8,
+       "high": 12.5,
+       "p": 0.832,
+       "n": 216,
+       "wins": 20,
+       "losses": 17,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": -4.63,
+       "low": -12.11,
+       "high": 2.32,
+       "p": 0.178,
+       "n": 216,
+       "wins": 6,
+       "losses": 17,
+       "holm_p": 0.8899999999999999
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": -1.39,
+       "low": -6.95,
+       "high": 3.86,
+       "p": 0.602,
+       "n": 216,
+       "wins": 6,
+       "losses": 10
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 3.24,
+       "low": 0.0,
+       "high": 7.87,
+       "p": 0.07,
+       "n": 216,
+       "wins": 7,
+       "losses": 0
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 4.63,
+       "low": -1.85,
+       "high": 12.96,
+       "p": 0.188,
+       "n": 216,
+       "wins": 14,
+       "losses": 4
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "debate + program",
+     "ranking": [
+      [
+       "debate + program",
+       68.98
+      ],
+      [
+       "adaptive debate + program",
+       68.98
+      ],
+      [
+       "MathMage-D",
+       67.59
+      ],
+      [
+       "mu*",
+       64.35
+      ],
+      [
+       "USC + program",
+       63.89
+      ],
+      [
+       "weighted vote + program",
+       62.96
+      ],
+      [
+       "MoA + program",
+       62.96
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       58.02
+      ],
+      [
+       "vote",
+       56.02
+      ]
+     ]
+    },
+    "five:bc": {
+     "accuracy": {
+      "vote": {
+       "acc": 63.82,
+       "low": 56.8,
+       "high": 70.96,
+       "se": 3.6,
+       "cost_per_1k": 1.17
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 66.66,
+       "low": 60.13,
+       "high": 73.41,
+       "se": 3.4,
+       "cost_per_1k": 1.95
+      },
+      "weighted vote + program": {
+       "acc": 75.78,
+       "low": 69.4,
+       "high": 81.92,
+       "se": 3.24,
+       "cost_per_1k": 1.325
+      },
+      "USC + program": {
+       "acc": 71.91,
+       "low": 65.39,
+       "high": 78.4,
+       "se": 3.3,
+       "cost_per_1k": 1.4
+      },
+      "MoA + program": {
+       "acc": 72.15,
+       "low": 65.54,
+       "high": 78.68,
+       "se": 3.32,
+       "cost_per_1k": 1.579
+      },
+      "debate + program": {
+       "acc": 78.03,
+       "low": 72.14,
+       "high": 84.08,
+       "se": 3.07,
+       "cost_per_1k": 2.373
+      },
+      "adaptive debate + program": {
+       "acc": 78.03,
+       "low": 72.14,
+       "high": 84.08,
+       "se": 3.07,
+       "cost_per_1k": 2.01
+      },
+      "mu*": {
+       "acc": 77.45,
+       "low": 71.2,
+       "high": 83.65,
+       "se": 3.29,
+       "cost_per_1k": 1.706
+      },
+      "MathMage-D": {
+       "acc": 79.71,
+       "low": 73.31,
+       "high": 85.91,
+       "se": 3.14,
+       "cost_per_1k": 1.796
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 15.89,
+       "low": 9.88,
+       "high": 22.04,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 210,
+       "losses": 26,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 13.05,
+       "low": 7.91,
+       "high": 18.72,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 367,
+       "losses": 117,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 7.8,
+       "low": 3.08,
+       "high": 12.29,
+       "p": 0.003,
+       "n": 1152,
+       "wins": 118,
+       "losses": 30,
+       "holm_p": 0.009000000000000001
+      },
+      "MoA + program": {
+       "estimate": 7.56,
+       "low": 2.85,
+       "high": 12.25,
+       "p": 0.005,
+       "n": 1152,
+       "wins": 127,
+       "losses": 36,
+       "holm_p": 0.01
+      },
+      "debate + program": {
+       "estimate": 1.68,
+       "low": -2.27,
+       "high": 5.63,
+       "p": 0.361,
+       "n": 1152,
+       "wins": 71,
+       "losses": 49,
+       "holm_p": 0.361
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 13.64,
+       "low": 7.75,
+       "high": 19.68,
+       "p": 0.0,
+       "n": 1152,
+       "wins": 197,
+       "losses": 40,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 10.8,
+       "low": 5.09,
+       "high": 16.62,
+       "p": 0.001,
+       "n": 1152,
+       "wins": 342,
+       "losses": 142,
+       "holm_p": 0.004
+      },
+      "USC + program": {
+       "estimate": 5.54,
+       "low": 0.84,
+       "high": 9.98,
+       "p": 0.016,
+       "n": 1152,
+       "wins": 108,
+       "losses": 47,
+       "holm_p": 0.048
+      },
+      "MoA + program": {
+       "estimate": 5.3,
+       "low": 0.1,
+       "high": 10.57,
+       "p": 0.049,
+       "n": 1152,
+       "wins": 119,
+       "losses": 55,
+       "holm_p": 0.098
+      },
+      "debate + program": {
+       "estimate": -0.58,
+       "low": -4.52,
+       "high": 3.36,
+       "p": 0.761,
+       "n": 1152,
+       "wins": 64,
+       "losses": 70,
+       "holm_p": 0.761
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 1.68,
+       "low": -2.27,
+       "high": 5.63,
+       "p": 0.361,
+       "n": 1152,
+       "wins": 71,
+       "losses": 49
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 2.26,
+       "low": 0.47,
+       "high": 4.34,
+       "p": 0.015,
+       "n": 1152,
+       "wins": 30,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 3.93,
+       "low": 0.88,
+       "high": 7.14,
+       "p": 0.011,
+       "n": 1152,
+       "wins": 69,
+       "losses": 19
+      }
+     },
+     "primary_passed": 4,
+     "mm16_passed": 3,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       79.71
+      ],
+      [
+       "debate + program",
+       78.03
+      ],
+      [
+       "adaptive debate + program",
+       78.03
+      ],
+      [
+       "mu*",
+       77.45
+      ],
+      [
+       "weighted vote + program",
+       75.78
+      ],
+      [
+       "MoA + program",
+       72.15
+      ],
+      [
+       "USC + program",
+       71.91
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       66.66
+      ],
+      [
+       "vote",
+       63.82
+      ]
+     ]
+    },
+    "five:b": {
+     "accuracy": {
+      "vote": {
+       "acc": 63.76,
+       "low": 56.18,
+       "high": 71.16,
+       "se": 3.8,
+       "cost_per_1k": 1.161
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 66.6,
+       "low": 59.63,
+       "high": 73.49,
+       "se": 3.49,
+       "cost_per_1k": 1.936
+      },
+      "weighted vote + program": {
+       "acc": 76.92,
+       "low": 70.39,
+       "high": 83.37,
+       "se": 3.31,
+       "cost_per_1k": 1.315
+      },
+      "USC + program": {
+       "acc": 72.26,
+       "low": 65.6,
+       "high": 79.03,
+       "se": 3.43,
+       "cost_per_1k": 1.391
+      },
+      "MoA + program": {
+       "acc": 72.35,
+       "low": 65.65,
+       "high": 78.83,
+       "se": 3.43,
+       "cost_per_1k": 1.573
+      },
+      "debate + program": {
+       "acc": 78.59,
+       "low": 72.5,
+       "high": 84.81,
+       "se": 3.14,
+       "cost_per_1k": 2.365
+      },
+      "adaptive debate + program": {
+       "acc": 78.59,
+       "low": 72.5,
+       "high": 84.81,
+       "se": 3.14,
+       "cost_per_1k": 2.002
+      },
+      "mu*": {
+       "acc": 78.78,
+       "low": 72.24,
+       "high": 85.18,
+       "se": 3.41,
+       "cost_per_1k": 1.67
+      },
+      "MathMage-D": {
+       "acc": 80.89,
+       "low": 74.16,
+       "high": 86.98,
+       "se": 3.3,
+       "cost_per_1k": 1.758
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 17.12,
+       "low": 10.93,
+       "high": 23.38,
+       "p": 0.0,
+       "n": 936,
+       "wins": 179,
+       "losses": 20,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 14.29,
+       "low": 8.61,
+       "high": 20.19,
+       "p": 0.0,
+       "n": 936,
+       "wins": 306,
+       "losses": 86,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 8.63,
+       "low": 4.15,
+       "high": 13.45,
+       "p": 0.0,
+       "n": 936,
+       "wins": 104,
+       "losses": 24,
+       "holm_p": 0.0
+      },
+      "MoA + program": {
+       "estimate": 8.54,
+       "low": 3.58,
+       "high": 14.03,
+       "p": 0.0,
+       "n": 936,
+       "wins": 106,
+       "losses": 25,
+       "holm_p": 0.0
+      },
+      "debate + program": {
+       "estimate": 2.3,
+       "low": -1.59,
+       "high": 6.65,
+       "p": 0.26,
+       "n": 936,
+       "wins": 65,
+       "losses": 39,
+       "holm_p": 0.26
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 15.02,
+       "low": 8.63,
+       "high": 21.55,
+       "p": 0.0,
+       "n": 936,
+       "wins": 167,
+       "losses": 28,
+       "holm_p": 0.0
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 12.18,
+       "low": 6.16,
+       "high": 18.18,
+       "p": 0.0,
+       "n": 936,
+       "wins": 286,
+       "losses": 104,
+       "holm_p": 0.0
+      },
+      "USC + program": {
+       "estimate": 6.52,
+       "low": 1.74,
+       "high": 11.3,
+       "p": 0.009,
+       "n": 936,
+       "wins": 95,
+       "losses": 35,
+       "holm_p": 0.026999999999999996
+      },
+      "MoA + program": {
+       "estimate": 6.43,
+       "low": 1.32,
+       "high": 11.66,
+       "p": 0.014,
+       "n": 936,
+       "wins": 99,
+       "losses": 38,
+       "holm_p": 0.028
+      },
+      "debate + program": {
+       "estimate": 0.19,
+       "low": -3.79,
+       "high": 4.11,
+       "p": 0.922,
+       "n": 936,
+       "wins": 58,
+       "losses": 53,
+       "holm_p": 0.922
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": 2.3,
+       "low": -1.59,
+       "high": 6.65,
+       "p": 0.26,
+       "n": 936,
+       "wins": 65,
+       "losses": 39
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 2.11,
+       "low": 0.17,
+       "high": 4.19,
+       "p": 0.035,
+       "n": 936,
+       "wins": 23,
+       "losses": 3
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 3.97,
+       "low": 0.95,
+       "high": 7.03,
+       "p": 0.009,
+       "n": 936,
+       "wins": 55,
+       "losses": 15
+      }
+     },
+     "primary_passed": 4,
+     "mm16_passed": 4,
+     "most_accurate": "MathMage-D",
+     "ranking": [
+      [
+       "MathMage-D",
+       80.89
+      ],
+      [
+       "mu*",
+       78.78
+      ],
+      [
+       "debate + program",
+       78.59
+      ],
+      [
+       "adaptive debate + program",
+       78.59
+      ],
+      [
+       "weighted vote + program",
+       76.92
+      ],
+      [
+       "MoA + program",
+       72.35
+      ],
+      [
+       "USC + program",
+       72.26
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       66.6
+      ],
+      [
+       "vote",
+       63.76
+      ]
+     ]
+    },
+    "five:c": {
+     "accuracy": {
+      "vote": {
+       "acc": 56.02,
+       "low": 38.43,
+       "high": 72.7,
+       "se": 8.86,
+       "cost_per_1k": 1.207
+      },
+      "SC@5 (pooled seeds)": {
+       "acc": 58.02,
+       "low": 40.61,
+       "high": 75.23,
+       "se": 8.8,
+       "cost_per_1k": 2.011
+      },
+      "weighted vote + program": {
+       "acc": 62.96,
+       "low": 46.3,
+       "high": 78.24,
+       "se": 8.26,
+       "cost_per_1k": 1.365
+      },
+      "USC + program": {
+       "acc": 63.89,
+       "low": 47.22,
+       "high": 80.09,
+       "se": 8.27,
+       "cost_per_1k": 1.436
+      },
+      "MoA + program": {
+       "acc": 62.96,
+       "low": 45.83,
+       "high": 78.7,
+       "se": 8.23,
+       "cost_per_1k": 1.608
+      },
+      "debate + program": {
+       "acc": 68.98,
+       "low": 52.0,
+       "high": 84.03,
+       "se": 8.06,
+       "cost_per_1k": 2.407
+      },
+      "adaptive debate + program": {
+       "acc": 68.98,
+       "low": 52.0,
+       "high": 84.03,
+       "se": 8.06,
+       "cost_per_1k": 2.045
+      },
+      "mu*": {
+       "acc": 64.35,
+       "low": 48.15,
+       "high": 79.17,
+       "se": 7.84,
+       "cost_per_1k": 1.862
+      },
+      "MathMage-D": {
+       "acc": 67.59,
+       "low": 51.39,
+       "high": 81.94,
+       "se": 7.9,
+       "cost_per_1k": 1.964
+      }
+     },
+     "primary": {
+      "vote": {
+       "estimate": 11.57,
+       "low": 0.93,
+       "high": 24.07,
+       "p": 0.034,
+       "n": 216,
+       "wins": 31,
+       "losses": 6,
+       "holm_p": 0.17
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 9.57,
+       "low": -0.61,
+       "high": 22.04,
+       "p": 0.069,
+       "n": 216,
+       "wins": 61,
+       "losses": 31,
+       "holm_p": 0.276
+      },
+      "USC + program": {
+       "estimate": 3.7,
+       "low": -3.24,
+       "high": 11.57,
+       "p": 0.337,
+       "n": 216,
+       "wins": 14,
+       "losses": 6,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 4.63,
+       "low": -4.64,
+       "high": 14.81,
+       "p": 0.367,
+       "n": 216,
+       "wins": 21,
+       "losses": 11,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": -1.39,
+       "low": -6.95,
+       "high": 3.86,
+       "p": 0.602,
+       "n": 216,
+       "wins": 6,
+       "losses": 10,
+       "holm_p": 1.0
+      }
+     },
+     "mm16": {
+      "vote": {
+       "estimate": 8.33,
+       "low": -3.24,
+       "high": 21.31,
+       "p": 0.195,
+       "n": 216,
+       "wins": 30,
+       "losses": 12,
+       "holm_p": 0.8899999999999999
+      },
+      "SC@5 (pooled seeds)": {
+       "estimate": 6.33,
+       "low": -5.23,
+       "high": 19.39,
+       "p": 0.322,
+       "n": 216,
+       "wins": 56,
+       "losses": 38,
+       "holm_p": 0.966
+      },
+      "USC + program": {
+       "estimate": 0.46,
+       "low": -8.33,
+       "high": 9.72,
+       "p": 0.997,
+       "n": 216,
+       "wins": 13,
+       "losses": 12,
+       "holm_p": 1.0
+      },
+      "MoA + program": {
+       "estimate": 1.39,
+       "low": -8.8,
+       "high": 12.5,
+       "p": 0.832,
+       "n": 216,
+       "wins": 20,
+       "losses": 17,
+       "holm_p": 1.0
+      },
+      "debate + program": {
+       "estimate": -4.63,
+       "low": -12.11,
+       "high": 2.32,
+       "p": 0.178,
+       "n": 216,
+       "wins": 6,
+       "losses": 17,
+       "holm_p": 0.8899999999999999
+      }
+     },
+     "secondary": {
+      "MathMage-D vs adaptive debate + program": {
+       "estimate": -1.39,
+       "low": -6.95,
+       "high": 3.86,
+       "p": 0.602,
+       "n": 216,
+       "wins": 6,
+       "losses": 10
+      },
+      "MathMage-D vs mu*": {
+       "estimate": 3.24,
+       "low": 0.0,
+       "high": 7.87,
+       "p": 0.07,
+       "n": 216,
+       "wins": 7,
+       "losses": 0
+      },
+      "MathMage-D vs weighted vote + program": {
+       "estimate": 4.63,
+       "low": -1.85,
+       "high": 12.96,
+       "p": 0.188,
+       "n": 216,
+       "wins": 14,
+       "losses": 4
+      }
+     },
+     "primary_passed": 0,
+     "mm16_passed": 0,
+     "most_accurate": "debate + program",
+     "ranking": [
+      [
+       "debate + program",
+       68.98
+      ],
+      [
+       "adaptive debate + program",
+       68.98
+      ],
+      [
+       "MathMage-D",
+       67.59
+      ],
+      [
+       "mu*",
+       64.35
+      ],
+      [
+       "USC + program",
+       63.89
+      ],
+      [
+       "weighted vote + program",
+       62.96
+      ],
+      [
+       "MoA + program",
+       62.96
+      ],
+      [
+       "SC@5 (pooled seeds)",
+       58.02
+      ],
+      [
+       "vote",
+       56.02
+      ]
+     ]
+    }
+   }
+  }
+ }
+}

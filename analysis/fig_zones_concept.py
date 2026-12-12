@@ -3,7 +3,7 @@
     python analysis/fig_zones_concept.py
 
 Reuses the conceptual drawing (mathmage.analysis.concepts.zones), then rewrites it for the paper: Definition 1's
-notation (r_K for the reach of K fresh attempts, c for success after one scaffold), roman type throughout
+notation (r_K for the reach of K fresh attempts, p^+ for success after one scaffold), roman type throughout
 (the conceptual drawing uses sans), upright zone symbols, and legible text colours in the house palette.
 The original drawing in outputs/figures/concepts is left untouched.
 Output: results/figures/zones_concept.{pdf,png}
@@ -28,7 +28,7 @@ OUT = REPO / "results/figures"
 P = style.P
 RELABEL = {
     r"$p=\tau_K$": r"$r_K=\tau$",
-    r"$c(\bar\lambda)=\tau$": r"$c=\tau$",
+    r"$c(\bar\lambda)=\tau$": r"$p^{+}=\tau$",
     "Missed by $K$ attempts, solved with a\ncapped scaffold: the ZPD proper.\n"
     "Act: least-informative help, matched tutor.":
         "Missed by $K$ attempts, solved with one\nscaffold: the ZPD proper.\n"
@@ -39,7 +39,7 @@ RELABEL = {
         "Act: verified search, escalate, or stop.",
 }
 BANNER = (r"$\mathrm{A}=\{p\geq\tau\}\qquad \mathrm{L}=\{p<\tau\leq r_K\}\qquad "
-          r"\mathrm{P}=\{r_K<\tau\leq c\}\qquad \mathrm{U}=\{r_K<\tau,\ c<\tau\}$")
+          r"\mathrm{P}=\{r_K<\tau\leq p^{+}\}\qquad \mathrm{U}=\{r_K<\tau,\ p^{+}<\tau\}$")
 DARKER = {P["cyan"]: P["indigo"], P["pink"]: P["violet"], P["lav2"]: P["lav4"]}
 # each zone's heading and in-figure tag in a deep shade of the zone's own colour (same hue, legible on white):
 # sky for the cyan latent zone, orchid for the pink proximal zone, deep lavender for the dense autonomous core and

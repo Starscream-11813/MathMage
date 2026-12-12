@@ -1,0 +1,268 @@
+{
+ "E1 (SAT-style orig.)": {
+  "counts": {
+   "units": 237,
+   "steps": 548,
+   "mu0:purchases": 311,
+   "mu*:purchases": 209,
+   "mu_D:purchases": 209,
+   "mu0:floor_stops": 172,
+   "mu0:undetermined": 172,
+   "mu*:floor_stops": 154,
+   "mu_D:floor_stops": 154
+  },
+  "maximal_run_stop_reasons": {
+   "action budget exhausted": 65,
+   "no action has value": 172
+  },
+  "stops_by_price": {
+   "mu0": {
+    "action budget exhausted": 65,
+    "floor": 172
+   },
+   "mu*": {
+    "price": 54,
+    "floor": 154,
+    "action budget exhausted": 29
+   },
+   "mu_D": {
+    "price": 54,
+    "floor": 154,
+    "action budget exhausted": 29
+   }
+  },
+  "examples": []
+ },
+ "SAT-style MA (apr+nov, new units)": {
+  "counts": {
+   "units": 153,
+   "steps": 457,
+   "mu0:purchases": 304,
+   "mu*:purchases": 183,
+   "mu_D:purchases": 183,
+   "mu0:floor_stops": 92,
+   "mu0:undetermined": 92,
+   "mu*:floor_stops": 70,
+   "mu_D:floor_stops": 70
+  },
+  "maximal_run_stop_reasons": {
+   "action budget exhausted": 61,
+   "no action has value": 92
+  },
+  "stops_by_price": {
+   "mu0": {
+    "action budget exhausted": 61,
+    "floor": 92
+   },
+   "mu*": {
+    "price": 65,
+    "floor": 70,
+    "action budget exhausted": 18
+   },
+   "mu_D": {
+    "price": 65,
+    "floor": 70,
+    "action budget exhausted": 18
+   }
+  },
+  "examples": []
+ },
+ "E2 (open orig.)": {
+  "counts": {
+   "units": 580,
+   "steps": 1047,
+   "mu0:floor_stops": 523,
+   "mu0:undetermined": 523,
+   "mu*:floor_stops": 407,
+   "mu_D:floor_stops": 429,
+   "mu0:purchases": 467,
+   "mu*:purchases": 137,
+   "mu_D:purchases": 213
+  },
+  "maximal_run_stop_reasons": {
+   "no action has value": 523,
+   "action budget exhausted": 57
+  },
+  "stops_by_price": {
+   "mu0": {
+    "floor": 523,
+    "action budget exhausted": 57
+   },
+   "mu*": {
+    "floor": 407,
+    "price": 173
+   },
+   "mu_D": {
+    "floor": 429,
+    "price": 150,
+    "action budget exhausted": 1
+   }
+  },
+  "examples": []
+ },
+ "Open MA (apr+nov, new units)": {
+  "counts": {
+   "units": 1728,
+   "steps": 3724,
+   "mu0:purchases": 1996,
+   "mu0:floor_stops": 1476,
+   "mu0:undetermined": 1475,
+   "mu*:purchases": 566,
+   "mu_D:purchases": 775,
+   "mu*:floor_stops": 998,
+   "mu_D:floor_stops": 1054
+  },
+  "maximal_run_stop_reasons": {
+   "no action has value": 1476,
+   "action budget exhausted": 252
+  },
+  "stops_by_price": {
+   "mu0": {
+    "floor": 1476,
+    "action budget exhausted": 252
+   },
+   "mu*": {
+    "price": 730,
+    "floor": 998
+   },
+   "mu_D": {
+    "price": 674,
+    "floor": 1054
+   }
+  },
+  "examples": []
+ },
+ "2026 team, 4th wave": {
+  "counts": {
+   "units": 187,
+   "steps": 420,
+   "mu0:purchases": 233,
+   "mu0:floor_stops": 158,
+   "mu0:undetermined": 158,
+   "mu*:purchases": 115,
+   "mu_D:purchases": 176,
+   "mu_D:floor_stops": 140,
+   "mu*:floor_stops": 121
+  },
+  "maximal_run_stop_reasons": {
+   "no action has value": 158,
+   "action budget exhausted": 29
+  },
+  "stops_by_price": {
+   "mu0": {
+    "floor": 158,
+    "action budget exhausted": 29
+   },
+   "mu*": {
+    "price": 64,
+    "floor": 121,
+    "action budget exhausted": 2
+   },
+   "mu_D": {
+    "price": 38,
+    "floor": 140,
+    "action budget exhausted": 9
+   }
+  },
+  "examples": []
+ },
+ "Open, 4th wave": {
+  "counts": {
+   "units": 1496,
+   "steps": 2945,
+   "mu0:floor_stops": 1334,
+   "mu0:undetermined": 1334,
+   "mu*:floor_stops": 944,
+   "mu_D:floor_stops": 991,
+   "mu0:purchases": 1449,
+   "mu*:purchases": 378,
+   "mu_D:purchases": 562
+  },
+  "maximal_run_stop_reasons": {
+   "no action has value": 1334,
+   "action budget exhausted": 162
+  },
+  "stops_by_price": {
+   "mu0": {
+    "floor": 1334,
+    "action budget exhausted": 162
+   },
+   "mu*": {
+    "floor": 944,
+    "price": 552
+   },
+   "mu_D": {
+    "floor": 991,
+    "price": 505
+   }
+  },
+  "examples": []
+ },
+ "2026 team, 5th wave": {
+  "counts": {
+   "units": 144,
+   "steps": 289,
+   "mu0:floor_stops": 127,
+   "mu0:undetermined": 126,
+   "mu*:floor_stops": 102,
+   "mu_D:floor_stops": 124,
+   "mu0:purchases": 145,
+   "mu*:purchases": 72,
+   "mu_D:purchases": 116,
+   "mu0:edge": 1
+  },
+  "maximal_run_stop_reasons": {
+   "no action has value": 127,
+   "action budget exhausted": 17
+  },
+  "stops_by_price": {
+   "mu0": {
+    "floor": 127,
+    "action budget exhausted": 17
+   },
+   "mu*": {
+    "floor": 102,
+    "price": 41,
+    "action budget exhausted": 1
+   },
+   "mu_D": {
+    "floor": 124,
+    "price": 15,
+    "action budget exhausted": 5
+   }
+  },
+  "examples": []
+ },
+ "Open, 5th wave": {
+  "counts": {
+   "units": 1152,
+   "steps": 2221,
+   "mu0:floor_stops": 1013,
+   "mu0:undetermined": 1013,
+   "mu*:floor_stops": 764,
+   "mu_D:floor_stops": 795,
+   "mu0:purchases": 1069,
+   "mu*:purchases": 295,
+   "mu_D:purchases": 434
+  },
+  "maximal_run_stop_reasons": {
+   "no action has value": 1013,
+   "action budget exhausted": 139
+  },
+  "stops_by_price": {
+   "mu0": {
+    "floor": 1013,
+    "action budget exhausted": 139
+   },
+   "mu*": {
+    "floor": 764,
+    "price": 388
+   },
+   "mu_D": {
+    "floor": 795,
+    "price": 357
+   }
+  },
+  "examples": []
+ }
+}

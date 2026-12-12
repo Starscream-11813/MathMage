@@ -1,0 +1,3141 @@
+{
+ "teams": {
+  "sat26": {
+   "n": 144,
+   "rescues": {
+    "vote": {
+     "label": "Majority vote",
+     "n": 144,
+     "rescued": 12.0,
+     "lost": 1.0,
+     "cost_ratio": 0.6729571510651
+    },
+    "SC@5": {
+     "label": "Strongest SC@5",
+     "n": 144,
+     "rescued": 10.8,
+     "lost": 4.45,
+     "cost_ratio": 1.1090026730276312
+    },
+    "CISC": {
+     "label": "CISC",
+     "n": 144,
+     "rescued": 9.0,
+     "lost": 4.0,
+     "cost_ratio": 1.2647868271660683
+    },
+    "PoT self-consistency": {
+     "label": "PoT self-consistency",
+     "n": 144,
+     "rescued": 31.583333333333332,
+     "lost": 5.666666666666667,
+     "cost_ratio": 0.18346571479770715
+    },
+    "USC + program": {
+     "label": "USC + program",
+     "n": 144,
+     "rescued": 6.0,
+     "lost": 2.0,
+     "cost_ratio": 0.7793228728633464
+    },
+    "MoA + program": {
+     "label": "MoA + program",
+     "n": 144,
+     "rescued": 8.0,
+     "lost": 2.0,
+     "cost_ratio": 0.8361838786994694
+    },
+    "Self-MoA": {
+     "label": "Self-MoA",
+     "n": 144,
+     "rescued": 12.0,
+     "lost": 6.0,
+     "cost_ratio": 1.2393256905424466
+    },
+    "ReConcile + program": {
+     "label": "ReConcile + program",
+     "n": 144,
+     "rescued": 2.0,
+     "lost": 3.5,
+     "cost_ratio": 1.5614446938059978
+    },
+    "debate + program": {
+     "label": "Debate + program",
+     "n": 144,
+     "rescued": 4.0,
+     "lost": 2.3333333333333335,
+     "cost_ratio": 1.5651345203510576
+    },
+    "Debate + program, 2 rounds": {
+     "label": "Debate + program, two rounds",
+     "n": 144,
+     "rescued": 2.5,
+     "lost": 5.0,
+     "cost_ratio": 2.2969712300596887
+    },
+    "Debate + program, 3 rounds": {
+     "label": "Debate + program, three rounds",
+     "n": 144,
+     "rescued": 1.5,
+     "lost": 6.0,
+     "cost_ratio": 3.0247305012448824
+    },
+    "Self-Refine": {
+     "label": "Self-Refine",
+     "n": 144,
+     "rescued": 8.0,
+     "lost": 3.0,
+     "cost_ratio": 0.5008783760942294
+    },
+    "Dynamic Cheatsheet": {
+     "label": "Dynamic Cheatsheet",
+     "n": 144,
+     "rescued": 18.0,
+     "lost": 4.0,
+     "cost_ratio": 0.5689725802718085
+    },
+    "Xolver + program": {
+     "label": "Xolver + program",
+     "n": 144,
+     "rescued": 10.0,
+     "lost": 4.0,
+     "cost_ratio": 2.0397285853473366
+    }
+   },
+   "alone_right": [
+    [
+     "hmmt_nov_2026_guts/27",
+     0
+    ]
+   ],
+   "alone_wrong": [],
+   "patterns": {
+    "no member and no first program right": {
+     "n": 21,
+     "methods": {
+      "MathMage-D": {
+       "correct": 3.0,
+       "cost_per_1k": 36.09725496190476
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 18.773483623809522
+      },
+      "SC@5": {
+       "correct": 3.75,
+       "cost_per_1k": 40.351523809523805
+      },
+      "CISC": {
+       "correct": 5.0,
+       "cost_per_1k": 44.01516666666667
+      },
+      "PoT self-consistency": {
+       "correct": 1.3333333333333333,
+       "cost_per_1k": 7.530053571428572
+      },
+      "USC + program": {
+       "correct": 0.0,
+       "cost_per_1k": 21.69895394761905
+      },
+      "MoA + program": {
+       "correct": 0.0,
+       "cost_per_1k": 24.681430138095237
+      },
+      "Self-MoA": {
+       "correct": 6.0,
+       "cost_per_1k": 45.768095238095235
+      },
+      "ReConcile + program": {
+       "correct": 1.5,
+       "cost_per_1k": 61.74431592857143
+      },
+      "debate + program": {
+       "correct": 0.0,
+       "cost_per_1k": 43.96010544761905
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 2.0,
+       "cost_per_1k": 65.16393855238096
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 3.0,
+       "cost_per_1k": 86.37942721428573
+      },
+      "Self-Refine": {
+       "correct": 1.0,
+       "cost_per_1k": 29.647380952380953
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 4.0,
+       "cost_per_1k": 18.684011904761903
+      },
+      "Xolver + program": {
+       "correct": 1.0,
+       "cost_per_1k": 60.66612477619047
+      }
+     }
+    },
+    "every member right": {
+     "n": 58,
+     "methods": {
+      "MathMage-D": {
+       "correct": 58.0,
+       "cost_per_1k": 14.398371270689653
+      },
+      "vote": {
+       "correct": 58.0,
+       "cost_per_1k": 12.25613308275862
+      },
+      "SC@5": {
+       "correct": 58.0,
+       "cost_per_1k": 16.131650862068966
+      },
+      "CISC": {
+       "correct": 58.0,
+       "cost_per_1k": 19.388814655172418
+      },
+      "PoT self-consistency": {
+       "correct": 47.25,
+       "cost_per_1k": 3.1431896224137934
+      },
+      "USC + program": {
+       "correct": 58.0,
+       "cost_per_1k": 14.06463126551724
+      },
+      "MoA + program": {
+       "correct": 56.0,
+       "cost_per_1k": 14.746040748275862
+      },
+      "Self-MoA": {
+       "correct": 55.0,
+       "cost_per_1k": 18.123745689655173
+      },
+      "ReConcile + program": {
+       "correct": 58.0,
+       "cost_per_1k": 12.60873902413793
+      },
+      "debate + program": {
+       "correct": 58.0,
+       "cost_per_1k": 29.066538472413793
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 58.0,
+       "cost_per_1k": 44.01783236206897
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 58.0,
+       "cost_per_1k": 58.58112658965517
+      },
+      "Self-Refine": {
+       "correct": 58.0,
+       "cost_per_1k": 5.566086206896551
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 56.0,
+       "cost_per_1k": 11.900741379310345
+      },
+      "Xolver + program": {
+       "correct": 58.0,
+       "cost_per_1k": 37.25625146551724
+      }
+     },
+     "bought_nothing": 53
+    },
+    "two members agree on a wrong answer, the third right": {
+     "n": 7,
+     "methods": {
+      "MathMage-D": {
+       "correct": 5.0,
+       "cost_per_1k": 26.027493542857144
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 16.3741154
+      },
+      "SC@5": {
+       "correct": 2.7,
+       "cost_per_1k": 28.642392857142855
+      },
+      "CISC": {
+       "correct": 4.0,
+       "cost_per_1k": 32.724785714285716
+      },
+      "PoT self-consistency": {
+       "correct": 5.0,
+       "cost_per_1k": 3.5366374285714284
+      },
+      "USC + program": {
+       "correct": 2.0,
+       "cost_per_1k": 18.909923857142854
+      },
+      "MoA + program": {
+       "correct": 5.0,
+       "cost_per_1k": 20.50360242857143
+      },
+      "Self-MoA": {
+       "correct": 4.0,
+       "cost_per_1k": 31.878107142857143
+      },
+      "ReConcile + program": {
+       "correct": 6.0,
+       "cost_per_1k": 49.62285461428571
+      },
+      "debate + program": {
+       "correct": 5.0,
+       "cost_per_1k": 37.711204800000004
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 5.5,
+       "cost_per_1k": 54.9799762
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 6.0,
+       "cost_per_1k": 72.51914061428572
+      },
+      "Self-Refine": {
+       "correct": 4.0,
+       "cost_per_1k": 12.135857142857143
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 4.0,
+       "cost_per_1k": 14.897964285714284
+      },
+      "Xolver + program": {
+       "correct": 3.0,
+       "cost_per_1k": 48.279193
+      }
+     }
+    },
+    "only the program right": {
+     "n": 6,
+     "methods": {
+      "MathMage-D": {
+       "correct": 3.0,
+       "cost_per_1k": 35.81333335
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 20.84517716666667
+      },
+      "SC@5": {
+       "correct": 2.5,
+       "cost_per_1k": 37.240208333333335
+      },
+      "CISC": {
+       "correct": 2.0,
+       "cost_per_1k": 40.98366666666667
+      },
+      "PoT self-consistency": {
+       "correct": 6.0,
+       "cost_per_1k": 3.46263495
+      },
+      "USC + program": {
+       "correct": 3.0,
+       "cost_per_1k": 24.24549285
+      },
+      "MoA + program": {
+       "correct": 3.0,
+       "cost_per_1k": 26.69624285
+      },
+      "Self-MoA": {
+       "correct": 2.0,
+       "cost_per_1k": 41.44979166666666
+      },
+      "ReConcile + program": {
+       "correct": 3.0,
+       "cost_per_1k": 68.76774968333334
+      },
+      "debate + program": {
+       "correct": 3.5,
+       "cost_per_1k": 47.40169401666666
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 5.0,
+       "cost_per_1k": 66.92768816666667
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 5.5,
+       "cost_per_1k": 86.38900371666665
+      },
+      "Self-Refine": {
+       "correct": 1.0,
+       "cost_per_1k": 14.28275
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 2.0,
+       "cost_per_1k": 11.065875
+      },
+      "Xolver + program": {
+       "correct": 5.0,
+       "cost_per_1k": 57.56844055
+      }
+     }
+    },
+    "the members agree on one wrong answer": {
+     "n": 1,
+     "methods": {
+      "MathMage-D": {
+       "correct": 0.0,
+       "cost_per_1k": 17.3172848
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 13.0857161
+      },
+      "SC@5": {
+       "correct": 0.0,
+       "cost_per_1k": 21.60875
+      },
+      "CISC": {
+       "correct": 0.0,
+       "cost_per_1k": 24.549249999999997
+      },
+      "PoT self-consistency": {
+       "correct": 0.0,
+       "cost_per_1k": 7.735337100000001
+      },
+      "USC + program": {
+       "correct": 0.0,
+       "cost_per_1k": 14.4429661
+      },
+      "MoA + program": {
+       "correct": 0.0,
+       "cost_per_1k": 15.0294661
+      },
+      "Self-MoA": {
+       "correct": 0.0,
+       "cost_per_1k": 23.054499999999997
+      },
+      "ReConcile + program": {
+       "correct": 0.0,
+       "cost_per_1k": 13.0857161
+      },
+      "debate + program": {
+       "correct": 0.0,
+       "cost_per_1k": 25.7745645
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 0.0,
+       "cost_per_1k": 36.697978899999995
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 0.0,
+       "cost_per_1k": 45.917722499999996
+      },
+      "Self-Refine": {
+       "correct": 0.0,
+       "cost_per_1k": 21.433749999999996
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 0.0,
+       "cost_per_1k": 15.795
+      },
+      "Xolver + program": {
+       "correct": 0.0,
+       "cost_per_1k": 45.0215264
+      }
+     }
+    }
+   },
+   "revision": {
+    "units_with_revision": 45,
+    "fixed": 2,
+    "broke": 3
+   },
+   "ladder": {
+    "learners": 92,
+    "least_rung": {
+     "Z2": 12,
+     "Z3": 31,
+     "Z0": 21,
+     "None": 21,
+     "Z1": 7
+    }
+   }
+  },
+  "lane": {
+   "n": 1152,
+   "rescues": {
+    "vote": {
+     "label": "Majority vote",
+     "n": 1152,
+     "rescued": 210.0,
+     "lost": 26.0,
+     "cost_ratio": 0.6512237623779981
+    },
+    "SC@5": {
+     "label": "Strongest SC@5",
+     "n": 1152,
+     "rescued": 192.204,
+     "lost": 39.31333333333333,
+     "cost_ratio": 1.0853729372966636
+    },
+    "CISC": {
+     "label": "CISC",
+     "n": 1152,
+     "rescued": 185.83105555555557,
+     "lost": 46.30661111111111,
+     "cost_ratio": 1.2159129400663493
+    },
+    "PoT self-consistency": {
+     "label": "PoT self-consistency",
+     "n": 1152,
+     "rescued": 81.68416666666667,
+     "lost": 60.784166666666664,
+     "cost_ratio": 0.43034758791229544
+    },
+    "USC + program": {
+     "label": "USC + program",
+     "n": 1152,
+     "rescued": 118.0,
+     "lost": 30.0,
+     "cost_ratio": 0.779158099503251
+    },
+    "MoA + program": {
+     "label": "MoA + program",
+     "n": 1152,
+     "rescued": 127.0,
+     "lost": 36.0,
+     "cost_ratio": 0.879158460943104
+    },
+    "Self-MoA": {
+     "label": "Self-MoA",
+     "n": 1152,
+     "rescued": 151.0,
+     "lost": 50.0,
+     "cost_ratio": 1.2855623739798636
+    },
+    "ReConcile + program": {
+     "label": "ReConcile + program",
+     "n": 1152,
+     "rescued": 80.5,
+     "lost": 54.833333333333336,
+     "cost_ratio": 1.4274291447180139
+    },
+    "debate + program": {
+     "label": "Debate + program",
+     "n": 1152,
+     "rescued": 60.0,
+     "lost": 40.083333333333336,
+     "cost_ratio": 1.3207803774419742
+    },
+    "Debate + program, 2 rounds": {
+     "label": "Debate + program, two rounds",
+     "n": 1152,
+     "rescued": 54.666666666666664,
+     "lost": 48.25,
+     "cost_ratio": 1.8727211688392726
+    },
+    "Debate + program, 3 rounds": {
+     "label": "Debate + program, three rounds",
+     "n": 1152,
+     "rescued": 48.166666666666664,
+     "lost": 56.916666666666664,
+     "cost_ratio": 2.407105570231721
+    },
+    "Self-Refine": {
+     "label": "Self-Refine",
+     "n": 1152,
+     "rescued": 219.0,
+     "lost": 45.0,
+     "cost_ratio": 0.7042234614068391
+    },
+    "Dynamic Cheatsheet": {
+     "label": "Dynamic Cheatsheet",
+     "n": 1152,
+     "rescued": 392.0,
+     "lost": 31.0,
+     "cost_ratio": 0.3552738292970407
+    },
+    "Xolver + program": {
+     "label": "Xolver + program",
+     "n": 1152,
+     "rescued": 110.0,
+     "lost": 69.0,
+     "cost_ratio": 1.727232519505116
+    }
+   },
+   "alone_right": [
+    [
+     "hmmt_nov_2026_guts/30",
+     3
+    ]
+   ],
+   "alone_wrong": [],
+   "patterns": {
+    "every member right": {
+     "n": 551,
+     "methods": {
+      "MathMage-D": {
+       "correct": 539.0,
+       "cost_per_1k": 1.2784315789473684
+      },
+      "vote": {
+       "correct": 551.0,
+       "cost_per_1k": 0.8969314156079855
+      },
+      "SC@5": {
+       "correct": 546.2216666666667,
+       "cost_per_1k": 1.5029907100725954
+      },
+      "CISC": {
+       "correct": 546.8458333333333,
+       "cost_per_1k": 1.7129964307320025
+      },
+      "PoT self-consistency": {
+       "correct": 508.56,
+       "cost_per_1k": 0.6482920598911072
+      },
+      "USC + program": {
+       "correct": 551.0,
+       "cost_per_1k": 1.0992157350272231
+      },
+      "MoA + program": {
+       "correct": 551.0,
+       "cost_per_1k": 1.2200442105263158
+      },
+      "Self-MoA": {
+       "correct": 546.0,
+       "cost_per_1k": 1.7730367150635211
+      },
+      "ReConcile + program": {
+       "correct": 551.0,
+       "cost_per_1k": 0.9918433393829401
+      },
+      "debate + program": {
+       "correct": 550.5,
+       "cost_per_1k": 1.7664947549909258
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 550.5,
+       "cost_per_1k": 2.5531495462794918
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 550.0,
+       "cost_per_1k": 3.3418267876588024
+      },
+      "Self-Refine": {
+       "correct": 546.0,
+       "cost_per_1k": 0.5394475862068966
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 442.0,
+       "cost_per_1k": 0.5740361524500908
+      },
+      "Xolver + program": {
+       "correct": 543.0,
+       "cost_per_1k": 2.5016615245009075
+      }
+     },
+     "bought_nothing": 496
+    },
+    "no member and no first program right": {
+     "n": 202,
+     "methods": {
+      "MathMage-D": {
+       "correct": 20.0,
+       "cost_per_1k": 3.0304651980198023
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 1.4534489603960397
+      },
+      "SC@5": {
+       "correct": 13.810666666666668,
+       "cost_per_1k": 2.4323421204620463
+      },
+      "CISC": {
+       "correct": 18.09272222222222,
+       "cost_per_1k": 2.7031828382838285
+      },
+      "PoT self-consistency": {
+       "correct": 52.31333333333333,
+       "cost_per_1k": 1.0719038675742574
+      },
+      "USC + program": {
+       "correct": 0.0,
+       "cost_per_1k": 1.6608056435643563
+      },
+      "MoA + program": {
+       "correct": 5.0,
+       "cost_per_1k": 1.9195907425742575
+      },
+      "Self-MoA": {
+       "correct": 26.0,
+       "cost_per_1k": 2.9124324257425744
+      },
+      "ReConcile + program": {
+       "correct": 17.833333333333332,
+       "cost_per_1k": 4.510163910891089
+      },
+      "debate + program": {
+       "correct": 4.166666666666667,
+       "cost_per_1k": 3.043167574257426
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 13.75,
+       "cost_per_1k": 4.329612821782178
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 21.0,
+       "cost_per_1k": 5.512601485148516
+      },
+      "Self-Refine": {
+       "correct": 11.0,
+       "cost_per_1k": 2.7013428217821787
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 10.0,
+       "cost_per_1k": 0.7306383663366336
+      },
+      "Xolver + program": {
+       "correct": 41.0,
+       "cost_per_1k": 3.6140856435643562
+      }
+     }
+    },
+    "only the program right": {
+     "n": 116,
+     "methods": {
+      "MathMage-D": {
+       "correct": 113.0,
+       "cost_per_1k": 1.550959396551724
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 1.3180914655172415
+      },
+      "SC@5": {
+       "correct": 15.133333333333333,
+       "cost_per_1k": 2.230455783045977
+      },
+      "CISC": {
+       "correct": 15.809222222222221,
+       "cost_per_1k": 2.485603304597701
+      },
+      "PoT self-consistency": {
+       "correct": 110.86638888888889,
+       "cost_per_1k": 0.6515634159482759
+      },
+      "USC + program": {
+       "correct": 40.0,
+       "cost_per_1k": 1.6310042241379312
+      },
+      "MoA + program": {
+       "correct": 40.0,
+       "cost_per_1k": 1.872994655172414
+      },
+      "Self-MoA": {
+       "correct": 24.0,
+       "cost_per_1k": 2.707071637931035
+      },
+      "ReConcile + program": {
+       "correct": 62.833333333333336,
+       "cost_per_1k": 4.094358879310345
+      },
+      "debate + program": {
+       "correct": 83.5,
+       "cost_per_1k": 2.9636964655172413
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 85.5,
+       "cost_per_1k": 4.233241120689655
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 90.0,
+       "cost_per_1k": 5.429818706896552
+      },
+      "Self-Refine": {
+       "correct": 12.0,
+       "cost_per_1k": 2.033180172413793
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 15.0,
+       "cost_per_1k": 0.6116425
+      },
+      "Xolver + program": {
+       "correct": 63.0,
+       "cost_per_1k": 3.582118706896552
+      }
+     }
+    },
+    "two members agree on a wrong answer, the third right": {
+     "n": 42,
+     "methods": {
+      "MathMage-D": {
+       "correct": 30.0,
+       "cost_per_1k": 1.8943569047619047
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 1.3538847619047618
+      },
+      "SC@5": {
+       "correct": 21.047,
+       "cost_per_1k": 2.218156299603175
+      },
+      "CISC": {
+       "correct": 23.45111111111111,
+       "cost_per_1k": 2.4629230158730158
+      },
+      "PoT self-consistency": {
+       "correct": 31.404166666666665,
+       "cost_per_1k": 0.9176751488095239
+      },
+      "USC + program": {
+       "correct": 17.0,
+       "cost_per_1k": 1.642367619047619
+      },
+      "MoA + program": {
+       "correct": 17.0,
+       "cost_per_1k": 1.8403430952380955
+      },
+      "Self-MoA": {
+       "correct": 28.0,
+       "cost_per_1k": 2.631589285714286
+      },
+      "ReConcile + program": {
+       "correct": 32.666666666666664,
+       "cost_per_1k": 3.6710397619047628
+      },
+      "debate + program": {
+       "correct": 28.25,
+       "cost_per_1k": 2.7683335714285717
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 28.0,
+       "cost_per_1k": 3.8887207142857148
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 31.5,
+       "cost_per_1k": 4.946340476190477
+      },
+      "Self-Refine": {
+       "correct": 18.0,
+       "cost_per_1k": 1.1480814285714287
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 12.0,
+       "cost_per_1k": 0.70114
+      },
+      "Xolver + program": {
+       "correct": 31.0,
+       "cost_per_1k": 3.639874761904762
+      }
+     }
+    },
+    "the members agree on one wrong answer": {
+     "n": 36,
+     "methods": {
+      "MathMage-D": {
+       "correct": 20.0,
+       "cost_per_1k": 1.401973888888889
+      },
+      "vote": {
+       "correct": 0.0,
+       "cost_per_1k": 0.8627575000000002
+      },
+      "SC@5": {
+       "correct": 1.9766666666666666,
+       "cost_per_1k": 1.4897024305555557
+      },
+      "CISC": {
+       "correct": 2.747777777777778,
+       "cost_per_1k": 1.694961400462963
+      },
+      "PoT self-consistency": {
+       "correct": 21.388333333333332,
+       "cost_per_1k": 0.7711529513888888
+      },
+      "USC + program": {
+       "correct": 2.0,
+       "cost_per_1k": 1.0532547222222222
+      },
+      "MoA + program": {
+       "correct": 2.0,
+       "cost_per_1k": 1.1794566666666668
+      },
+      "Self-MoA": {
+       "correct": 3.0,
+       "cost_per_1k": 1.792758888888889
+      },
+      "ReConcile + program": {
+       "correct": 0.0,
+       "cost_per_1k": 0.9416055555555557
+      },
+      "debate + program": {
+       "correct": 7.0,
+       "cost_per_1k": 1.7761786111111113
+      },
+      "Debate + program, 2 rounds": {
+       "correct": 8.5,
+       "cost_per_1k": 2.630656388888889
+      },
+      "Debate + program, 3 rounds": {
+       "correct": 8.5,
+       "cost_per_1k": 3.4506994444444445
+      },
+      "Self-Refine": {
+       "correct": 1.0,
+       "cost_per_1k": 1.622814166666667
+      },
+      "Dynamic Cheatsheet": {
+       "correct": 14.0,
+       "cost_per_1k": 0.6323833333333333
+      },
+      "Xolver + program": {
+       "correct": 7.0,
+       "cost_per_1k": 2.536169722222222
+      }
+     }
+    }
+   },
+   "revision": {
+    "units_with_revision": 113,
+    "fixed": 11,
+    "broke": 2
+   },
+   "ladder": {
+    "learners": 403,
+    "least_rung": {
+     "None": 53,
+     "Z1": 36,
+     "Z0": 211,
+     "Z3": 62,
+     "Z2": 41
+    }
+   }
+  }
+ },
+ "cases": [
+  {
+   "team": "sat26",
+   "item_id": "cmm_2026/ind_08",
+   "seed": 0,
+   "gold": "18",
+   "problem": "Triangle $ABC$ has area 1. Points $D$ and $E$ are on the opposite side of line $BC$ from $A$ such that triangles $BDC$ and $CBE$ are both similar to triangle $ABC$, and have areas 2 and 4 respectively. The perpendicular line from $B$ to $CD$ intersects the perpendicular line from $C$ to $BE$ at point $F$. The length of $AF$ can be expressed as $\\frac{a}{b^{3/4}}$, for relatively prime positive integers $a$ and $b$. Find $a + b$.",
+   "mu_D": 5.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-5-mini-low",
+     "answer": "5",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "haiku-4.5",
+     "answer": "5",
+     "correct": false,
+     "check": "error"
+    },
+    {
+     "id": "s0-2",
+     "model": "deepseek-v3",
+     "answer": "19",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "deepseek-v3",
+     "answer": null,
+     "correct": false,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "5",
+   "steps": [
+    {
+     "answer": "5",
+     "confidence": 0.6126489392243775,
+     "correct": false,
+     "cost_usd": 0.0354836452,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [],
+   "mathmage_d": {
+    "answer": "18",
+    "correct": 1.0,
+    "confidence": 0.6018786822432258,
+    "cost_usd": 0.0490691452,
+    "revisions_bought": [
+     {
+      "model": "gpt-5-mini-low",
+      "answer": "18",
+      "cost_usd": 0.0135855,
+      "correct": true
+     }
+    ]
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.025927452400000002,
+     "answer": "5"
+    },
+    "SC@5": {
+     "correct": 0.5,
+     "cost_usd": 0.04870175,
+     "answers": [
+      "5",
+      null,
+      null,
+      "18",
+      null
+     ]
+    },
+    "CISC": {
+     "correct": 1.0,
+     "cost_usd": 0.05028975,
+     "answer": "18"
+    },
+    "PoT self-consistency": {
+     "correct": 0.0,
+     "cost_usd": 0.0173292876,
+     "answers": [
+      null,
+      null,
+      null,
+      null,
+      "6"
+     ]
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.028253202400000003,
+     "answer": "5"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0331434524,
+     "answer": "5"
+    },
+    "Self-MoA": {
+     "correct": 1.0,
+     "cost_usd": 0.060415750000000004,
+     "answer": "18"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.090505571,
+     "answers": [
+      null,
+      "5",
+      "5"
+     ],
+     "rounds": 2
+    },
+    "debate + program": {
+     "correct": 0.0,
+     "cost_usd": 0.05886667240000001,
+     "answers": [
+      "18",
+      "5",
+      "5"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.08679322610000001,
+     "answers": [
+      "18",
+      "18",
+      "18"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.11268569660000001,
+     "answers": [
+      "18",
+      "18",
+      "18"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.04327475,
+     "answer": "15"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.019674249999999997,
+     "answer": null
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0653237527,
+     "answer": "12"
+    }
+   }
+  },
+  {
+   "team": "sat26",
+   "item_id": "cmm_2026/tb_04",
+   "seed": 0,
+   "gold": "160",
+   "problem": "Alice and Bob play a game. They start with a number $N = 2^p 3^q 5^r 7^s$ for nonnegative integers $p, q, r, s$, and take turns, with Alice going first, dividing the number $N$ by an integer from 2 through 9 such that the quotient is a positive integer. The player who divides the number such that the quotient is 1 wins the game. Compute the smallest three-digit number $N$ for which Bob will win the game.",
+   "mu_D": 5.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-5-mini-low",
+     "answer": "160",
+     "correct": true,
+     "check": "passed"
+    },
+    {
+     "id": "s0-1",
+     "model": "haiku-4.5",
+     "answer": "120",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "deepseek-v3",
+     "answer": "120",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "deepseek-v3",
+     "answer": "160",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "120",
+   "steps": [
+    {
+     "answer": "160",
+     "confidence": 0.8047444472595118,
+     "correct": true,
+     "cost_usd": 0.0224349491,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.012165074698403,
+      "ratio": 11.162730691258291,
+      "cost": 0.0010897938
+     }
+    },
+    {
+     "answer": "160",
+     "confidence": 0.9390085414343721,
+     "correct": true,
+     "cost_usd": 0.023352860899999998,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "160"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "160",
+    "correct": 1.0,
+    "confidence": 0.9390085414343721,
+    "cost_usd": 0.023352860899999998,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.0219899756,
+     "answer": "120"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.05184175,
+     "answers": [
+      "160",
+      "100",
+      "120",
+      "256",
+      "256"
+     ]
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.05780725,
+     "answer": "256"
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0027783080999999998,
+     "answers": [
+      "160",
+      "160",
+      "160",
+      "160",
+      "160"
+     ]
+    },
+    "USC + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0250061991,
+     "answer": "160"
+    },
+    "MoA + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0294679491,
+     "answer": "160"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.060189,
+     "answer": "120"
+    },
+    "ReConcile + program": {
+     "correct": 1.0,
+     "cost_usd": 0.05746550290000001,
+     "answers": [
+      "160",
+      "160",
+      "160"
+     ],
+     "rounds": 1
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0498764161,
+     "answers": [
+      "160",
+      "160",
+      "160",
+      "160"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0728708067,
+     "answers": [
+      "160",
+      "160",
+      "160"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0993606382,
+     "answers": [
+      "160",
+      "160",
+      "160"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 1.0,
+     "cost_usd": 0.01487925,
+     "answer": "160"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 1.0,
+     "cost_usd": 0.01131775,
+     "answer": "160"
+    },
+    "Xolver + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0652591788,
+     "answer": "160"
+    }
+   }
+  },
+  {
+   "team": "sat26",
+   "item_id": "hmmt_nov_2026/team_07",
+   "seed": 0,
+   "gold": "247",
+   "problem": "Alice has $8$ balls labeled $1, 2, 3, \\ldots, 8$ and $8$ boxes labeled $1, 2, 3, \\ldots, 8$. Compute the number of ways for Alice to place exactly $1$ ball in every box such that exactly $1$ ball is labeled with a strictly higher number than its box.",
+   "mu_D": 5.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-5-mini-low",
+     "answer": "247",
+     "correct": true,
+     "check": "partial"
+    },
+    {
+     "id": "s0-1",
+     "model": "haiku-4.5",
+     "answer": "28",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "deepseek-v3",
+     "answer": "28",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "deepseek-v3",
+     "answer": null,
+     "correct": false,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "28",
+   "steps": [
+    {
+     "answer": "247",
+     "confidence": 0.5206681974642651,
+     "correct": true,
+     "cost_usd": 0.0157765676,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.007505512663545488,
+      "ratio": 6.959419539255296,
+      "cost": 0.0010784682
+     }
+    },
+    {
+     "answer": "247",
+     "confidence": 0.9319151075485843,
+     "correct": true,
+     "cost_usd": 0.015950207299999998,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "247"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "247",
+    "correct": 1.0,
+    "confidence": 0.9319151075485843,
+    "cost_usd": 0.015950207299999998,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.0124618298,
+     "answer": "28"
+    },
+    "SC@5": {
+     "correct": 1.0,
+     "cost_usd": 0.010303,
+     "answers": [
+      "247",
+      "247",
+      "247",
+      "247",
+      "247"
+     ]
+    },
+    "CISC": {
+     "correct": 1.0,
+     "cost_usd": 0.013789,
+     "answer": "247"
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0010413099,
+     "answers": [
+      null,
+      "247",
+      "247",
+      "247",
+      "247"
+     ]
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.015854579799999997,
+     "answer": "28"
+    },
+    "MoA + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0154508298,
+     "answer": "247"
+    },
+    "Self-MoA": {
+     "correct": 1.0,
+     "cost_usd": 0.011575499999999999,
+     "answer": "247"
+    },
+    "ReConcile + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0551162979,
+     "answers": [
+      "247",
+      "247",
+      "28"
+     ],
+     "rounds": 2
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0315590048,
+     "answers": [
+      "247",
+      "247",
+      "247"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0479853944,
+     "answers": [
+      "247",
+      "247",
+      "247"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0622446996,
+     "answers": [
+      "247",
+      "247",
+      "247"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 1.0,
+     "cost_usd": 0.00334775,
+     "answer": "247"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 1.0,
+     "cost_usd": 0.0110935,
+     "answer": "247"
+    },
+    "Xolver + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0393548805,
+     "answer": "247"
+    }
+   }
+  },
+  {
+   "team": "sat26",
+   "item_id": "hmmt_nov_2026_guts/27",
+   "seed": 0,
+   "gold": "40",
+   "problem": "Crystal writes two $5$-digit positive integers in her journal using every digit exactly once (where leading zeros are not allowed). Compute the maximum possible sum of the digits of the absolute difference between her numbers.",
+   "mu_D": 5.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-5-mini-low",
+     "answer": "42",
+     "correct": false,
+     "check": "error"
+    },
+    {
+     "id": "s0-1",
+     "model": "haiku-4.5",
+     "answer": "25",
+     "correct": false,
+     "check": "error"
+    },
+    {
+     "id": "s0-2",
+     "model": "deepseek-v3",
+     "answer": "32",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "deepseek-v3",
+     "answer": null,
+     "correct": false,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "42",
+   "steps": [
+    {
+     "answer": "42",
+     "confidence": 0.2907158655791621,
+     "correct": false,
+     "cost_usd": 0.0193016285,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.03569527682005058,
+      "ratio": 33.1535160937971,
+      "cost": 0.0010766664
+     }
+    },
+    {
+     "answer": "42",
+     "confidence": 0.18534811741381974,
+     "correct": false,
+     "cost_usd": 0.0195884171,
+     "bought": {
+      "kind": "judge",
+      "voc": 0.1834382558590214,
+      "ratio": 52.62896452704674,
+      "cost": 0.0034855
+     }
+    },
+    {
+     "answer": "40",
+     "confidence": 0.4214170446497492,
+     "correct": true,
+     "cost_usd": 0.0236286671,
+     "bought": null
+    }
+   ],
+   "judges": [
+    {
+     "judge": "gpt-5-mini-low",
+     "options": [
+      "42",
+      "40",
+      "25"
+     ],
+     "verdict": {
+      "choice": 2,
+      "confidence": 0.9
+     }
+    }
+   ],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "40"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "40",
+    "correct": 1.0,
+    "confidence": 0.42141704464974916,
+    "cost_usd": 0.0266016671,
+    "revisions_bought": [
+     {
+      "model": "gpt-5-mini-low",
+      "answer": null,
+      "cost_usd": 0.002973,
+      "correct": false
+     }
+    ]
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.0162368486,
+     "answer": "42"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.0350115,
+     "answers": [
+      "42",
+      "31",
+      "43",
+      "36",
+      "32"
+     ]
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.038911,
+     "answer": "32"
+    },
+    "PoT self-consistency": {
+     "correct": 0.0,
+     "cost_usd": 0.0049739895,
+     "answers": [
+      null,
+      "39",
+      null,
+      null,
+      null
+     ]
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.017949348599999998,
+     "answer": "32"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.021397598599999998,
+     "answer": "42"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.0389395,
+     "answer": "42"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0609531025,
+     "answers": [
+      "32",
+      "32",
+      "32"
+     ],
+     "rounds": 2
+    },
+    "debate + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0338692984,
+     "answers": [
+      null,
+      "25",
+      "32"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 0.0,
+     "cost_usd": 0.052576451999999996,
+     "answers": [
+      null,
+      "25",
+      "30"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 0.0,
+     "cost_usd": 0.07276981269999999,
+     "answers": [
+      "30",
+      "35",
+      "30"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.01763475,
+     "answer": "42"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.0165075,
+     "answer": "43"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0457459048,
+     "answer": "38"
+    }
+   }
+  },
+  {
+   "team": "sat26",
+   "item_id": "nysml_2026/team_03",
+   "seed": 0,
+   "gold": "410",
+   "problem": "A globe has longitudinal lines spaced out every $15$ degrees and latitudinal lines spaced out every $10$ degrees until the north and south poles, which are labeled on the globe as latitudinal points. Compute the number of distinct points of intersection on the globe between the longitudinal lines and the latitudinal lines and points.",
+   "mu_D": 5.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-5-mini-low",
+     "answer": "410",
+     "correct": true,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "haiku-4.5",
+     "answer": "410",
+     "correct": true,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "deepseek-v3",
+     "answer": "410",
+     "correct": true,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "deepseek-v3",
+     "answer": "456",
+     "correct": false,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "410",
+   "steps": [
+    {
+     "answer": "410",
+     "confidence": 0.9449012012731397,
+     "correct": true,
+     "cost_usd": 0.0085626143,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [],
+   "mathmage_d": {
+    "answer": "410",
+    "correct": 1.0,
+    "confidence": 0.9449012012731397,
+    "cost_usd": 0.0085626143,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 1.0,
+     "cost_usd": 0.0081598283,
+     "answer": "410"
+    },
+    "SC@5": {
+     "correct": 1.0,
+     "cost_usd": 0.01049475,
+     "answers": [
+      "410",
+      "818",
+      "410",
+      "410",
+      "410"
+     ]
+    },
+    "CISC": {
+     "correct": 1.0,
+     "cost_usd": 0.01483725,
+     "answer": "410"
+    },
+    "PoT self-consistency": {
+     "correct": 0.0,
+     "cost_usd": 0.001839051,
+     "answers": [
+      "456",
+      "456",
+      "456",
+      "410",
+      "456"
+     ]
+    },
+    "USC + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0099583643,
+     "answer": "410"
+    },
+    "MoA + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0102321143,
+     "answer": "410"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.013416750000000002,
+     "answer": "818"
+    },
+    "ReConcile + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0085626143,
+     "answers": [
+      "410",
+      "410",
+      "410"
+     ],
+     "rounds": 0
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0219199825,
+     "answers": [
+      "410",
+      "410",
+      "410",
+      "456"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0338874686,
+     "answers": [
+      "410",
+      "410",
+      "410"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.043946436,
+     "answers": [
+      "410",
+      "410",
+      "410"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 1.0,
+     "cost_usd": 0.0032872500000000002,
+     "answer": "410"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.009528,
+     "answer": "818"
+    },
+    "Xolver + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0308037711,
+     "answer": "410"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 0,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "1597",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": "64",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "64",
+     "confidence": 0.4729103855094995,
+     "correct": true,
+     "cost_usd": 0.00121284,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.08778528461441248,
+      "ratio": 321.27537920660404,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.9231297864986889,
+     "correct": true,
+     "cost_usd": 0.00140055,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.9231297864986889,
+    "cost_usd": 0.00140055,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.00106546,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 1.0,
+     "cost_usd": 0.00137864,
+     "answer": "64"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0015353900000000002,
+     "answer": "2025"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.00228248,
+     "answer": "16"
+    },
+    "ReConcile + program": {
+     "correct": 1.0,
+     "cost_usd": 0.00455272,
+     "answers": [
+      "64",
+      "F_{2025L+y}= \\binom{L}{y}",
+      "64"
+     ],
+     "rounds": 2
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.00252746,
+     "answers": [
+      "2025",
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0037267000000000003,
+     "answers": [
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.00463964,
+     "answers": [
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.00396448,
+     "answer": "30"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.00057271,
+     "answer": "16"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00296432,
+     "answer": "11"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 1,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": "64",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "2025",
+     "confidence": 0.5735961525959401,
+     "correct": false,
+     "cost_usd": 0.00119958,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.14260286954731494,
+      "ratio": 521.8960238153818,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.7975626032581811,
+     "correct": true,
+     "cost_usd": 0.0013090900000000002,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.7975626032581811,
+    "cost_usd": 0.0013090900000000002,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.0010804200000000001,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0013307300000000002,
+     "answer": "2025"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0015782600000000002,
+     "answer": "2025"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.00222045,
+     "answer": "1597"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0011995800000000002,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ],
+     "rounds": 0
+    },
+    "debate + program": {
+     "correct": 0.5,
+     "cost_usd": 0.0027157400000000003,
+     "answers": [
+      "64",
+      "2025",
+      "2025",
+      "64"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 0.5,
+     "cost_usd": 0.00420209,
+     "answers": [
+      "2025",
+      "64",
+      "2025"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 0.5,
+     "cost_usd": 0.005864970000000001,
+     "answers": [
+      "2025",
+      "64",
+      "2025"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.00059369,
+     "answer": "2025"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.00059114,
+     "answer": "2025"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0024719900000000003,
+     "answer": "2025"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 2,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "17",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": "64",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "64",
+     "confidence": 0.4357205257608674,
+     "correct": true,
+     "cost_usd": 0.00130498,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.11494561091967259,
+      "ratio": 420.67636846608326,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.91842482958853,
+     "correct": true,
+     "cost_usd": 0.00142741,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.91842482958853,
+    "cost_usd": 0.00142741,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.00114366,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0014547899999999999,
+     "answer": "17"
+    },
+    "MoA + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0018204699999999998,
+     "answer": "64"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.00202738,
+     "answer": "2025"
+    },
+    "ReConcile + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0063746,
+     "answers": [
+      "2025",
+      "64",
+      "64"
+     ],
+     "rounds": 2
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0025622799999999997,
+     "answers": [
+      "2025",
+      "16",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0037697,
+     "answers": [
+      "64",
+      "2025",
+      "64"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0049663599999999995,
+     "answers": [
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.0031218300000000004,
+     "answer": "2025"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.0006357000000000001,
+     "answer": "16"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00280604,
+     "answer": "16"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 3,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": "64",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "2025",
+     "confidence": 0.5735961525959401,
+     "correct": false,
+     "cost_usd": 0.00122236,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.14260286954731494,
+      "ratio": 521.8960238153818,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.7975626032581811,
+     "correct": true,
+     "cost_usd": 0.00140514,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.7975626032581811,
+    "cost_usd": 0.00140514,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.00111765,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 1.0,
+     "cost_usd": 0.00135096,
+     "answer": "64"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00146181,
+     "answer": "2025"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.00230167,
+     "answer": "2025"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00122236,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ],
+     "rounds": 0
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.00231244,
+     "answers": [
+      "64",
+      "2025",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0036210999999999995,
+     "answers": [
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.00473467,
+     "answers": [
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.00340081,
+     "answer": "2025"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.00068526,
+     "answer": "13"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0028232900000000004,
+     "answer": "16"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 4,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": "64",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "2025",
+     "confidence": 0.5735961525959401,
+     "correct": false,
+     "cost_usd": 0.00111832,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.14260286954731494,
+      "ratio": 521.8960238153818,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.7975626032581811,
+     "correct": true,
+     "cost_usd": 0.00126098,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.7975626032581811,
+    "cost_usd": 0.00126098,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.00099916,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 1.0,
+     "cost_usd": 0.00127421,
+     "answer": "64"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0014993,
+     "answer": "2025"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.00219965,
+     "answer": "2025"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0011183200000000001,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ],
+     "rounds": 0
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.00233742,
+     "answers": [
+      "2",
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.00373261,
+     "answers": [
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.0047683299999999994,
+     "answers": [
+      "64",
+      "64",
+      "64"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.00245218,
+     "answer": "2025"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.0005195600000000001,
+     "answer": "2025"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00278168,
+     "answer": "2025"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 5,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": "64",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "2025",
+     "confidence": 0.5735961525959401,
+     "correct": false,
+     "cost_usd": 0.00117238,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.14260286954731494,
+      "ratio": 521.8960238153818,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.7975626032581811,
+     "correct": true,
+     "cost_usd": 0.00131674,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.7975626032581811,
+    "cost_usd": 0.00131674,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.00106155,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00132503,
+     "answer": "2025"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00145203,
+     "answer": "2025"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.00224947,
+     "answer": "2025"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00117238,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ],
+     "rounds": 0
+    },
+    "debate + program": {
+     "correct": 1.0,
+     "cost_usd": 0.0026443800000000004,
+     "answers": [
+      "64",
+      "16",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.00392735,
+     "answers": [
+      "16",
+      "64",
+      "64"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 1.0,
+     "cost_usd": 0.00532149,
+     "answers": [
+      "16",
+      "64",
+      "64"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.00301644,
+     "answer": "11"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.00055922,
+     "answer": "16"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0033888300000000002,
+     "answer": "1597"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 6,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "error"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "16",
+     "correct": false,
+     "check": "error"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": null,
+     "correct": false,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "2025",
+     "confidence": 0.2550646231671242,
+     "correct": false,
+     "cost_usd": 0.00258049,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.2928940595631888,
+      "ratio": 1071.9296573092843,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.5774969247221317,
+     "correct": true,
+     "cost_usd": 0.00272366,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.5774969247221317,
+    "cost_usd": 0.00272366,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.00107362,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0012114699999999999,
+     "answer": "2025"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00137284,
+     "answer": "2025"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.0021183300000000003,
+     "answer": "2025"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00263073,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ],
+     "rounds": 1
+    },
+    "debate + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00244413,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 0.0,
+     "cost_usd": 0.00350224,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 0.0,
+     "cost_usd": 0.00455745,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.0033510700000000003,
+     "answer": "2025"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.0005172499999999999,
+     "answer": "2025"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00247846,
+     "answer": "16"
+    }
+   }
+  },
+  {
+   "team": "lane",
+   "item_id": "hmmt_nov_2026/team_04",
+   "seed": 7,
+   "gold": "64",
+   "problem": "Let $F_0, F_1, F_2, \\ldots$ be a sequence of positive integers with $F_0 = F_1 = F_2 = \\cdots = F_{2025} = 1$ and $F_i = F_{i-2025} + F_{i-2026}$ for all positive integers $i \\ge 2026$. Compute the number of positive integers $n < 2026$ such that there exists a positive integer $k$ satisfying $F_k = n$.",
+   "mu_D": 200.0,
+   "stage0": [
+    {
+     "id": "s0-0",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-1",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-2",
+     "model": "gpt-oss-120b-low",
+     "answer": "2025",
+     "correct": false,
+     "check": "failed"
+    },
+    {
+     "id": "s0-tool",
+     "model": "gpt-oss-120b-low",
+     "answer": "64",
+     "correct": true,
+     "check": "unavailable"
+    }
+   ],
+   "vote": "2025",
+   "steps": [
+    {
+     "answer": "2025",
+     "confidence": 0.5735961525959401,
+     "correct": false,
+     "cost_usd": 0.00123188,
+     "bought": {
+      "kind": "tool_alt",
+      "voc": 0.14260286954731494,
+      "ratio": 521.8960238153818,
+      "cost": 0.00027324
+     }
+    },
+    {
+     "answer": "64",
+     "confidence": 0.7975626032581811,
+     "correct": true,
+     "cost_usd": 0.00142248,
+     "bought": null
+    }
+   ],
+   "judges": [],
+   "later": [
+    {
+     "phase": "tool_alt",
+     "answer": "64"
+    }
+   ],
+   "mathmage_d": {
+    "answer": "64",
+    "correct": 1.0,
+    "confidence": 0.7975626032581811,
+    "cost_usd": 0.00142248,
+    "revisions_bought": []
+   },
+   "baselines": {
+    "vote": {
+     "correct": 0.0,
+     "cost_usd": 0.00114111,
+     "answer": "2025"
+    },
+    "SC@5": {
+     "correct": 0.0,
+     "cost_usd": 0.00180888125
+    },
+    "CISC": {
+     "correct": 0.0,
+     "cost_usd": 0.002060745833333333
+    },
+    "PoT self-consistency": {
+     "correct": 1.0,
+     "cost_usd": 0.0005916562500000001
+    },
+    "USC + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00137341,
+     "answer": "2025"
+    },
+    "MoA + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00150551,
+     "answer": "2025"
+    },
+    "Self-MoA": {
+     "correct": 0.0,
+     "cost_usd": 0.0020446600000000002,
+     "answer": "2025"
+    },
+    "ReConcile + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00123188,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ],
+     "rounds": 0
+    },
+    "debate + program": {
+     "correct": 0.0,
+     "cost_usd": 0.0023616600000000002,
+     "answers": [
+      "2025",
+      "2025",
+      "2025",
+      "64"
+     ]
+    },
+    "Debate + program, 2 rounds": {
+     "correct": 0.0,
+     "cost_usd": 0.0034882399999999997,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ]
+    },
+    "Debate + program, 3 rounds": {
+     "correct": 0.0,
+     "cost_usd": 0.004534089999999999,
+     "answers": [
+      "2025",
+      "2025",
+      "2025"
+     ]
+    },
+    "Self-Refine": {
+     "correct": 0.0,
+     "cost_usd": 0.0027057400000000003,
+     "answer": "16"
+    },
+    "Dynamic Cheatsheet": {
+     "correct": 0.0,
+     "cost_usd": 0.00051269,
+     "answer": "2025"
+    },
+    "Xolver + program": {
+     "correct": 0.0,
+     "cost_usd": 0.00347804,
+     "answer": "2025"
+    }
+   }
+  }
+ ],
+ "ladder": {
+  "hmmt_nov_2026/team_07": [
+   {
+    "learner": "haiku-4.5",
+    "tutor": "gpt-5-mini-low",
+    "level": "socratic",
+    "answers": {
+     "Z0": "28",
+     "Z1": "28",
+     "Z2": "28",
+     "Z3": "247"
+    },
+    "help": {
+     "Z1": {
+      "words": 75,
+      "delivered": true,
+      "text": "Can you test the claim in step 1 by writing a small explicit permutation (say on 3 or 4 elements) and counting its exceedances and deficiencies to see if they must always be equal?  \nIf that claim can fail, what cycle structures (e.g., 2-cycle, 3-cycle, etc.) can occur among the nonfixed points, and for a single k‑cycle how many exceedances does it contribute in terms of the relative order of the entries in the cycle?"
+     },
+     "Z2": {
+      "words": 101,
+      "delivered": true,
+      "text": "1) How does the identity sum(π(i)−i)=0 translate into a relation between the counts of indices with π(i)>i and those with π(i)<i — does it force them to be equal, or could the magnitudes of the positive and negative differences differ?  \n2) Can you test your claim on small n (say n=3 or n=4) by listing all permutations and recording exceedance and deficiency counts to see whether they always match?  \n3) If there is exactly one exceedance, what are the possible cycle structures on the non-fixed points (e.g., 2-cycle, 3-cycle, etc.), and which of those can produce precisely one index with π(i)>i?"
+     },
+     "Z3": {
+      "words": 118,
+      "delivered": true,
+      "text": "Interpret the placement as a permutation σ of {1,...,8}, where σ(i) is the label placed in box i.\n\nThe condition \"exactly one ball is labeled with a strictly higher number than its box\" means exactly one index i satisfies σ(i) > i; such indices are called excedances. Thus we seek the number of permutations of 8 with exactly one excedance.\n\nThe Eulerian number A(n,k) counts permutations of n with exactly k excedances, so the desired count is A(8,1).\n\nUse the known closed form for k=1: A(n,1) = 2^n − n − 1 (valid for n ≥ 1), hence for n = 8 we have\nA(8,1) = 2^8 − 8 − 1.\n\n(Stop here before evaluating the numerical value.)"
+     }
+    }
+   },
+   {
+    "learner": "deepseek-v3",
+    "tutor": "gpt-5-mini-low",
+    "level": "diagnosis",
+    "answers": {
+     "Z0": "247",
+     "Z1": "28",
+     "Z2": "247",
+     "Z3": "247"
+    },
+    "help": {
+     "Z1": {
+      "words": 90,
+      "delivered": true,
+      "text": "They assumed picking a single pair (ball b placed in box B with b>B) determines exactly one valid permutation of the rest. That’s false: choosing that pair does not force the remaining 7 placements to be the identity, and many choices for the remaining balls may create additional j>box violations (or none), so the number of completions per chosen pair is not uniformly one (and can be zero). In short, the argument ignores global constraints on the other placements and overcounts by treating the local choice as a full certificate."
+     },
+     "Z2": {
+      "words": 87,
+      "delivered": true,
+      "text": "They treated choosing a single excedant pair (ball b in box B with b>B) as isolating one forced permutation of the remaining items. That’s false: once you fix one excedance you still must arrange the other elements as a bijection without creating additional excedances, and there can be many (or zero) such completions. In short, the step “remaining balls must be placed in identity-like fashion → exactly one valid permutation per pair” incorrectly assumes uniqueness and ignores global permutation constraints and the excedance condition for the rest."
+     },
+     "Z3": {
+      "words": 116,
+      "delivered": true,
+      "text": "Interpret the placement as a permutation σ of {1,...,8}, where σ(i) is the ball placed in box i.\n\nThe condition \"exactly one ball labeled with a strictly higher number than its box\" means exactly one index i has σ(i) > i; such indices are called excedances. So we need the number of permutations of 8 with exactly one excedance.\n\nThe Eulerian number A(n,k) counts permutations of n with exactly k excedances, hence the desired count is A(8,1).\n\nUse the closed form identity for k = 1: A(n,1) = 2^n − n − 1 for n ≥ 1. Substituting n = 8 gives A(8,1) = 2^8 − 8 − 1.\n\n(Stop here before performing the final arithmetic.)"
+     }
+    }
+   }
+  ]
+ }
+}

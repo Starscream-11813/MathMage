@@ -6,9 +6,10 @@ against its own state's stage-0 panel, as at test time. Fits use the training re
 lifts), the trial alone, and both together. The zone shares then integrate the zones of development (Definition 1)
 over the difficulty prior, as for the paper's ZPD figure, with the right tutor's lift replaced by each refit.
 
-    python analysis/v6_lifts.py --package sat26
-    python analysis/v6_lifts.py --package lane
-Writes results/tables/v6_lifts_<package>.json.
+    python analysis/run_audited.py analysis/v6_lifts.py --package sat26
+    python analysis/run_audited.py analysis/v6_lifts.py --package lane
+Writes results/tables/v6_lifts_<package>.json. Run it under analysis/run_audited.py, so that answers are graded by
+the grading audit's robust equivalence and tutors' stage-0 grades come from the audited rows (audited_coaching).
 """
 from __future__ import annotations
 
@@ -32,7 +33,7 @@ from scipy.special import expit  # noqa: E402
 from scipy.stats import norm  # noqa: E402
 
 from mathmage.experiments.artifacts import read_frozen  # noqa: E402
-from mathmage.psychometrics.calibrate import ItemRecord, Response, fit_coaching_lifts  # noqa: E402
+from mathmage.psychometrics.calibrate import CoachingRecord, ItemRecord, Response, fit_coaching_lifts  # noqa: E402
 
 F6 = FIT.F6
 TAU = 0.5
@@ -72,12 +73,43 @@ def shares(pp, lift):
     return out
 
 
+def audited_coaching(mech):
+    """mechanism_data's hint coaching records, in its order, with each tutor's stage-0 correctness read from the
+    audited graded rows instead of the agent records (which keep the run's grades and a content hash; the grading
+    audit corrects one 2026-team state, where a member's infinite answer had been graded right, so its hints were
+    a wrong tutor's)."""
+    folder = F6.job_dir(PACKAGE, "mech") / "graded"
+    flags = {}
+    for path in sorted(folder.glob("*.json")):
+        row = json.loads(path.read_text(encoding="utf-8"))
+        flags[(row["item_id"], int(row["seed"]))] = row["stage0_member_correct"]
+    coaching = []
+    for record in mech["records"]:
+        item_id, seed = record["item_id"], int(record["seed"])
+        grade = F6.correct_of(item_id)
+        member_keys = [m.split("#")[0] for m in record["members"]]
+        for branch in record["arms"]:
+            arm = branch["arm"]
+            if arm["kind"] != "hint":
+                continue
+            for c in branch["new_candidates"]:
+                coaching.append(CoachingRecord(f"{item_id}#s{seed}", member_keys[arm["solver"]],
+                                               bool(FIT.usable(c) and grade(c["answer"])),
+                                               bool(flags[(item_id, seed)][arm["tutor"]])))
+    return coaching
+
+
 def main():
     plan = F6.load_plan(PACKAGE)
     frozen = read_frozen(F6.SPECS[PACKAGE]["artifact"], live=True)
     pp = frozen["posterior_params"]
     theta = {k: v["theta"] for k, v in pp["agents"].items()}
     mech = FIT.mechanism_data(PACKAGE, plan)
+    recorded = mech["coaching"]
+    mech["coaching"] = audited_coaching(mech)
+    if [(r.item_id, r.solver, r.correct) for r in recorded] != [(r.item_id, r.solver, r.correct)
+                                                                  for r in mech["coaching"]]:
+        raise ValueError("audited coaching records do not line up with mechanism_data's")
     train = FIT.training_data(PACKAGE)
     states = {}
     for record in mech["records"]:

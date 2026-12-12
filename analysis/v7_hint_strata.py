@@ -43,7 +43,8 @@ def units(package):
                 arm, new = g["arm"], g["new_correct"]
                 if arm["kind"] == "sample" and arm["member"] == s and arm["k"] == 1:
                     u["fresh"] = bool(new and new[0])
-                elif arm["kind"] == "hint" and arm["solver"] == s and arm["arm"] == "right":
+                elif (arm["kind"] == "hint" and arm["solver"] == s and arm["arm"] == "right"
+                      and V6R.hint_arm_valid(arm, correct0)):   # as S8: a label the audited grades contradict
                     u["right"] = bool(new and new[0])
                     u["delivered"] = bool(hint and hint.get("delivered"))
             if "right" in u and "fresh" in u:                 # the right-tutor units, as in the paper's figure

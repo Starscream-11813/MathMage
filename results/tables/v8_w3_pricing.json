@@ -1,0 +1,5074 @@
+{
+ "lane": {
+  "team": "open-weight team (3 x gpt-oss-120b)",
+  "states": 1579,
+  "weighted_states": 2209,
+  "mu_star": 420.30719218835964,
+  "epsilon": 0.002,
+  "M (Prop. 2)": 18.445044760780526,
+  "checks": {
+   "max |FULL VOC - logged VOC|": 0.0,
+   "stage0 cluster = logged": [
+    1579,
+    1579
+   ],
+   "stage0 answer = logged": [
+    1579,
+    1579
+   ],
+   "stage0 correct = graded": [
+    1579,
+    1579
+   ],
+   "FULL's own feasibility rule = recorded menu": [
+    1579,
+    1579
+   ],
+   "post cluster = logged": [
+    21093,
+    21093
+   ],
+   "post answer = logged": [
+    21093,
+    21093
+   ],
+   "post correct = graded": [
+    21093,
+    21093
+   ],
+   "first purchase = logged maximal-run step": [
+    1579,
+    1579
+   ]
+  },
+  "wv_abilities": {
+   "gpt-oss-120b-low": -0.3840230207907644,
+   "gpt-oss-120b@matharena": 2.4097491634479504,
+   "tool": 0.921062960433728
+  },
+  "full_abilities": {
+   "gpt-oss-120b-low": -0.5559540332369957,
+   "gpt-oss-120b@matharena": 3.2874157819482734,
+   "tool": 1.3213981063461526
+  },
+  "first_steps": {
+   "FULL": {
+    "first step kinds (states)": {
+     "tool_alt": 1011
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.4861928474422816
+    },
+    "program first (states)": 1011,
+    "program first (weighted share)": 0.4861928474422816,
+    "buys at mu=0 (weighted share)": 0.4861928474422816,
+    "buys at mu* (weighted share)": 0.2838388411045722,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "WV": {
+    "first step kinds (states)": {
+     "tool_alt": 916
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.41602535083748304
+    },
+    "program first (states)": 916,
+    "program first (weighted share)": 0.41602535083748304,
+    "buys at mu=0 (weighted share)": 0.41602535083748304,
+    "buys at mu* (weighted share)": 0.3331824354911725,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "P2": {
+    "first step kinds (states)": {
+     "tool_alt": 916
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.41602535083748304
+    },
+    "program first (states)": 916,
+    "program first (weighted share)": 0.41602535083748304,
+    "buys at mu=0 (weighted share)": 0.41602535083748304,
+    "buys at mu* (weighted share)": 0.33861475780896333,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "WVk": {
+    "first step kinds (states)": {
+     "tool_alt": 982,
+     "review": 6
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.46763241285649615,
+     "review": 0.002716161158895428
+    },
+    "program first (states)": 982,
+    "program first (weighted share)": 0.46763241285649615,
+    "buys at mu=0 (weighted share)": 0.4703485740153916,
+    "buys at mu* (weighted share)": 0.35989135355364416,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "same first step FULL & WV": 1484,
+   "same first step FULL & P2": 1484,
+   "same first step FULL & WVk": 1544,
+   "states": 1579
+  },
+  "paired": {
+   "FULL vs WV": {
+    "mu=0 (each model's first purchase)": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.9298325033952014,
+     "FULL": {
+      "buy_rate": 0.4861928474422816,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.7039384336803983,
+      "gain": 0.017202354006337628,
+      "cost_usd": 0.0001031416342236306,
+      "estimated_cost_usd": 0.0001332167451335446,
+      "gain_per_dollar": {
+       "estimate": 166.78380302797748,
+       "low": -36.23678093514108,
+       "high": 360.1066210340477,
+       "p": 0.114,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "WV": {
+      "buy_rate": 0.41602535083748304,
+      "accuracy_stage0": 0.6776822091444092,
+      "accuracy_after": 0.7120869171570846,
+      "gain": 0.03440470801267537,
+      "cost_usd": 9.14047759167044e-05,
+      "estimated_cost_usd": 0.00011401677229515617,
+      "gain_per_dollar": {
+       "estimate": 376.3994568952046,
+       "low": 225.44152588201342,
+       "high": 555.6022868693814,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.008148483476686284,
+       "low": -0.026630261928178932,
+       "high": 0.008980994369300247,
+       "p": 0.399,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009053870529651425,
+       "low": -0.00655981351913538,
+       "high": 0.025700706621899782,
+       "p": 0.27,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.021903416268103017,
+       "high": 0.010972476132439549,
+       "p": 0.617,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (WV decides)": {
+       "estimate": -0.0004526935264825713,
+       "low": -0.017222675279858508,
+       "high": 0.014909404747313781,
+       "p": 0.999,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": -0.0036215482118605704,
+       "low": -0.009628912112857397,
+       "high": 0.0017652835690151905,
+       "p": 0.2,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": -0.007695789950203712,
+       "low": -0.016280018431181223,
+       "high": -0.000471253534401508,
+       "p": 0.038,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": 1.1736858306926211e-05,
+       "low": 8.467794526339933e-06,
+       "high": 1.5291115369779407e-05,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -209.6156538672271,
+       "low": -433.82000638331607,
+       "high": -22.614676502302363,
+       "p": 0.033,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "mu=0, hints at any level": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.9298325033952014,
+     "FULL": {
+      "buy_rate": 0.4861928474422816,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.7039384336803983,
+      "gain": 0.017202354006337628,
+      "cost_usd": 0.0001031416342236306,
+      "estimated_cost_usd": 0.0001332167451335446,
+      "gain_per_dollar": {
+       "estimate": 166.78380302797748,
+       "low": -36.23678093514108,
+       "high": 360.1066210340477,
+       "p": 0.114,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "WV": {
+      "buy_rate": 0.41602535083748304,
+      "accuracy_stage0": 0.6776822091444092,
+      "accuracy_after": 0.7120869171570846,
+      "gain": 0.03440470801267537,
+      "cost_usd": 9.14047759167044e-05,
+      "estimated_cost_usd": 0.00011401677229515617,
+      "gain_per_dollar": {
+       "estimate": 376.3994568952046,
+       "low": 225.44152588201342,
+       "high": 555.6022868693814,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.008148483476686284,
+       "low": -0.026630261928178932,
+       "high": 0.008980994369300247,
+       "p": 0.399,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009053870529651425,
+       "low": -0.00655981351913538,
+       "high": 0.025700706621899782,
+       "p": 0.27,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.021903416268103017,
+       "high": 0.010972476132439549,
+       "p": 0.617,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (WV decides)": {
+       "estimate": -0.0004526935264825713,
+       "low": -0.017222675279858508,
+       "high": 0.014909404747313781,
+       "p": 0.999,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": -0.0036215482118605704,
+       "low": -0.009628912112857397,
+       "high": 0.0017652835690151905,
+       "p": 0.2,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": -0.007695789950203712,
+       "low": -0.016280018431181223,
+       "high": -0.000471253534401508,
+       "p": 0.038,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": 1.1736858306926211e-05,
+       "low": 8.467794526339933e-06,
+       "high": 1.5291115369779407e-05,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -209.6156538672271,
+       "low": -433.82000638331607,
+       "high": -22.614676502302363,
+       "p": 0.033,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "both at the frozen mu*": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.768673607967406,
+     "FULL": {
+      "buy_rate": 0.2838388411045722,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.6985061113626075,
+      "gain": 0.011770031688546845,
+      "cost_usd": 6.437879130828429e-05,
+      "estimated_cost_usd": 7.778113173381622e-05,
+      "gain_per_dollar": {
+       "estimate": 182.82467640911239,
+       "low": -127.9461306053502,
+       "high": 483.6917819775094,
+       "p": 0.24,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "WV": {
+      "buy_rate": 0.3331824354911725,
+      "accuracy_stage0": 0.6776822091444092,
+      "accuracy_after": 0.7093707559981892,
+      "gain": 0.031688546853779975,
+      "cost_usd": 7.26497827071073e-05,
+      "estimated_cost_usd": 9.131524671797193e-05,
+      "gain_per_dollar": {
+       "estimate": 436.1822661126819,
+       "low": 256.3115247851942,
+       "high": 645.5407451900744,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.010864644635581712,
+       "low": -0.031355014967775846,
+       "high": 0.007951449427937454,
+       "p": 0.314,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009053870529651425,
+       "low": -0.00655981351913538,
+       "high": 0.025700706621899782,
+       "p": 0.27,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.010864644635581712,
+       "low": -0.029688545002419454,
+       "high": 0.006784644936530565,
+       "p": 0.263,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (WV decides)": {
+       "estimate": -0.011770031688546853,
+       "low": -0.031560438517393576,
+       "high": 0.006353029345424811,
+       "p": 0.212,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.0,
+       "low": -0.005737362238242899,
+       "high": 0.005154941819643314,
+       "p": 1.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.0009053870529651426,
+       "low": -0.011857126571558857,
+       "high": 0.013307863970635337,
+       "p": 0.908,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": -8.270991398822998e-06,
+       "low": -1.4681951410679883e-05,
+       "high": -1.8722952163715403e-06,
+       "p": 0.009,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -253.3575897035695,
+       "low": -599.6857599756867,
+       "high": 49.58652407628541,
+       "p": 0.1,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "matched spend": {
+     "mu_FULL": 420.30719218835964,
+     "mu_WV": 441.23370820303495,
+     "estimated spend per state (FULL, other)": [
+      7.778113173381624e-05,
+      7.793868266183793e-05
+     ],
+     "buy rate (FULL, other)": [
+      0.2838388411045722,
+      0.2842915346310548
+     ],
+     "block": {
+      "n_states": 1579,
+      "weighted_n": 2209.0,
+      "same_first_step": 0.7659574468085106,
+      "FULL": {
+       "buy_rate": 0.2838388411045722,
+       "accuracy_stage0": 0.6867360796740607,
+       "accuracy_after": 0.6985061113626075,
+       "gain": 0.011770031688546845,
+       "cost_usd": 6.437879130828429e-05,
+       "estimated_cost_usd": 7.778113173381622e-05,
+       "gain_per_dollar": {
+        "estimate": 182.82467640911239,
+        "low": -127.9461306053502,
+        "high": 483.6917819775094,
+        "p": 0.24,
+        "n": 2209,
+        "clusters": 266
+       }
+      },
+      "WV": {
+       "buy_rate": 0.2842915346310548,
+       "accuracy_stage0": 0.6776822091444092,
+       "accuracy_after": 0.6926210955183341,
+       "gain": 0.01493888637392482,
+       "cost_usd": 6.33777501131734e-05,
+       "estimated_cost_usd": 7.793868266183793e-05,
+       "gain_per_dollar": {
+        "estimate": 235.71184441303996,
+        "low": 87.78206023050929,
+        "high": 390.0089370468834,
+        "p": 0.0,
+        "n": 2209,
+        "clusters": 266
+       }
+      },
+      "difference": {
+       "accuracy after (own decisions)": {
+        "estimate": 0.005885015844273427,
+        "low": -0.016704265800355406,
+        "high": 0.029134927609251727,
+        "p": 0.652,
+        "n": 2209,
+        "clusters": 266
+       },
+       "accuracy at stage 0 (own decisions)": {
+        "estimate": 0.009053870529651425,
+        "low": -0.00655981351913538,
+        "high": 0.025700706621899782,
+        "p": 0.27,
+        "n": 2209,
+        "clusters": 266
+       },
+       "purchase effect (FULL decides)": {
+        "estimate": -0.0018107741059302852,
+        "low": -0.020566414378863317,
+        "high": 0.015970502318252575,
+        "p": 0.869,
+        "n": 2209,
+        "clusters": 266
+       },
+       "purchase effect (WV decides)": {
+        "estimate": 0.004979628791308284,
+        "low": -0.013961027019142536,
+        "high": 0.023403488624724536,
+        "p": 0.593,
+        "n": 2209,
+        "clusters": 266
+       },
+       "decision effect on WV's purchase (FULL - WV reading it)": {
+        "estimate": 0.007695789950203712,
+        "low": -0.005897313533391349,
+        "high": 0.02121920122511985,
+        "p": 0.276,
+        "n": 2209,
+        "clusters": 266
+       },
+       "decision effect on FULL's purchase (FULL - WV reading it)": {
+        "estimate": 0.0009053870529651426,
+        "low": -0.011857126571558857,
+        "high": 0.013307863970635337,
+        "p": 0.908,
+        "n": 2209,
+        "clusters": 266
+       },
+       "cost_usd": {
+        "estimate": 1.0010411951109101e-06,
+        "low": -5.1036214083732504e-06,
+        "high": 6.713692277301105e-06,
+        "p": 0.773,
+        "n": 2209,
+        "clusters": 266
+       },
+       "gain per dollar": {
+        "estimate": -52.88716800392757,
+        "low": -361.49988638234936,
+        "high": 236.30498532469673,
+        "p": 0.723,
+        "n": 2209,
+        "clusters": 266
+       }
+      }
+     }
+    },
+    "realized arms only, mu=0": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.9298325033952014,
+     "FULL": {
+      "buy_rate": 0.4861928474422816,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.7039384336803983,
+      "gain": 0.017202354006337628,
+      "cost_usd": 0.0001031416342236306,
+      "estimated_cost_usd": 0.0001332167451335446,
+      "gain_per_dollar": {
+       "estimate": 166.78380302797748,
+       "low": -36.23678093514108,
+       "high": 360.1066210340477,
+       "p": 0.114,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "WV": {
+      "buy_rate": 0.41602535083748304,
+      "accuracy_stage0": 0.6776822091444092,
+      "accuracy_after": 0.7120869171570846,
+      "gain": 0.03440470801267537,
+      "cost_usd": 9.14047759167044e-05,
+      "estimated_cost_usd": 0.00011401677229515617,
+      "gain_per_dollar": {
+       "estimate": 376.3994568952046,
+       "low": 225.44152588201342,
+       "high": 555.6022868693814,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.008148483476686284,
+       "low": -0.026630261928178932,
+       "high": 0.008980994369300247,
+       "p": 0.399,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009053870529651425,
+       "low": -0.00655981351913538,
+       "high": 0.025700706621899782,
+       "p": 0.27,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.021903416268103017,
+       "high": 0.010972476132439549,
+       "p": 0.617,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (WV decides)": {
+       "estimate": -0.0004526935264825713,
+       "low": -0.017222675279858508,
+       "high": 0.014909404747313781,
+       "p": 0.999,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": -0.0036215482118605704,
+       "low": -0.009628912112857397,
+       "high": 0.0017652835690151905,
+       "p": 0.2,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": -0.007695789950203712,
+       "low": -0.016280018431181223,
+       "high": -0.000471253534401508,
+       "p": 0.038,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": 1.1736858306926211e-05,
+       "low": 8.467794526339933e-06,
+       "high": 1.5291115369779407e-05,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -209.6156538672271,
+       "low": -433.82000638331607,
+       "high": -22.614676502302363,
+       "p": 0.033,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "realized arms only, mu*": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.768673607967406,
+     "FULL": {
+      "buy_rate": 0.2838388411045722,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.6985061113626075,
+      "gain": 0.011770031688546845,
+      "cost_usd": 6.437879130828429e-05,
+      "estimated_cost_usd": 7.778113173381622e-05,
+      "gain_per_dollar": {
+       "estimate": 182.82467640911239,
+       "low": -127.9461306053502,
+       "high": 483.6917819775094,
+       "p": 0.24,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "WV": {
+      "buy_rate": 0.3331824354911725,
+      "accuracy_stage0": 0.6776822091444092,
+      "accuracy_after": 0.7093707559981892,
+      "gain": 0.031688546853779975,
+      "cost_usd": 7.26497827071073e-05,
+      "estimated_cost_usd": 9.131524671797193e-05,
+      "gain_per_dollar": {
+       "estimate": 436.1822661126819,
+       "low": 256.3115247851942,
+       "high": 645.5407451900744,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.010864644635581712,
+       "low": -0.031355014967775846,
+       "high": 0.007951449427937454,
+       "p": 0.314,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009053870529651425,
+       "low": -0.00655981351913538,
+       "high": 0.025700706621899782,
+       "p": 0.27,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.010864644635581712,
+       "low": -0.029688545002419454,
+       "high": 0.006784644936530565,
+       "p": 0.263,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (WV decides)": {
+       "estimate": -0.011770031688546853,
+       "low": -0.031560438517393576,
+       "high": 0.006353029345424811,
+       "p": 0.212,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.0,
+       "low": -0.005737362238242899,
+       "high": 0.005154941819643314,
+       "p": 1.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.0009053870529651426,
+       "low": -0.011857126571558857,
+       "high": 0.013307863970635337,
+       "p": 0.908,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": -8.270991398822998e-06,
+       "low": -1.4681951410679883e-05,
+       "high": -1.8722952163715403e-06,
+       "p": 0.009,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -253.3575897035695,
+       "low": -599.6857599756867,
+       "high": 49.58652407628541,
+       "p": 0.1,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "mu=0, states where the recorded menu is also the other model's own": {
+     "n_states": 822,
+     "weighted_n": 1410.0,
+     "same_first_step": 0.9687943262411347,
+     "FULL": {
+      "buy_rate": 0.2773049645390071,
+      "accuracy_stage0": 0.7836879432624113,
+      "accuracy_after": 0.7858156028368795,
+      "gain": 0.0021276595744681437,
+      "cost_usd": 6.727744680851064e-05,
+      "estimated_cost_usd": 7.599551063829787e-05,
+      "gain_per_dollar": {
+       "estimate": 31.6251533819939,
+       "low": -150.5442906542106,
+       "high": 195.62683754016703,
+       "p": 0.716,
+       "n": 1410,
+       "clusters": 237
+      }
+     },
+     "WV": {
+      "buy_rate": 0.24609929078014184,
+      "accuracy_stage0": 0.7836879432624113,
+      "accuracy_after": 0.7936170212765957,
+      "gain": 0.009929078014184411,
+      "cost_usd": 6.185005673758865e-05,
+      "estimated_cost_usd": 6.746172340425533e-05,
+      "gain_per_dollar": {
+       "estimate": 160.53466298843531,
+       "low": 48.24503692174912,
+       "high": 283.7083627808303,
+       "p": 0.004,
+       "n": 1410,
+       "clusters": 237
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.007801418439716312,
+       "low": -0.017446450936594374,
+       "high": 0.0,
+       "p": 0.06,
+       "n": 1410,
+       "clusters": 237
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 1410,
+       "clusters": 237
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.005673758865248227,
+       "low": -0.014347459783030751,
+       "high": 0.0,
+       "p": 0.289,
+       "n": 1410,
+       "clusters": 237
+      },
+      "purchase effect (WV decides)": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 1410,
+       "clusters": 237
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": -0.002127659574468085,
+       "low": -0.006456589140890352,
+       "high": 0.002113239937847724,
+       "p": 0.391,
+       "n": 1410,
+       "clusters": 237
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": -0.007801418439716312,
+       "low": -0.017446450936594374,
+       "high": 0.0,
+       "p": 0.06,
+       "n": 1410,
+       "clusters": 237
+      },
+      "cost_usd": {
+       "estimate": 5.4273900709219866e-06,
+       "low": 2.860835627383206e-06,
+       "high": 8.275214064756316e-06,
+       "p": 0.0,
+       "n": 1410,
+       "clusters": 237
+      },
+      "gain per dollar": {
+       "estimate": -128.90950960644142,
+       "low": -284.45259210559897,
+       "high": -13.019520600776458,
+       "p": 0.023,
+       "n": 1410,
+       "clusters": 237
+      }
+     }
+    },
+    "own menu states": 822,
+    "disagreements at mu=0 (accuracy after, by who bought and who decides)": {
+     "FULL buys tool_alt / WV buys nothing": {
+      "states": 95,
+      "weighted": 155,
+      "FULL's purchase, FULL decides": 0.5161290322580645,
+      "WV's purchase, FULL decides": 0.5806451612903226,
+      "FULL's purchase, WV decides": 0.5741935483870968,
+      "WV's purchase, WV decides": 0.5806451612903226
+     }
+    },
+    "disagreements at mu* (accuracy after, by who bought and who decides)": {
+     "FULL buys nothing / WV buys tool_alt": {
+      "states": 310,
+      "weighted": 310,
+      "FULL's purchase, FULL decides": 0.6419354838709678,
+      "WV's purchase, FULL decides": 0.6741935483870968,
+      "FULL's purchase, WV decides": 0.5935483870967742,
+      "WV's purchase, WV decides": 0.6741935483870968
+     },
+     "FULL buys tool_alt / WV buys nothing": {
+      "states": 153,
+      "weighted": 201,
+      "FULL's purchase, FULL decides": 0.4228855721393035,
+      "WV's purchase, FULL decides": 0.4925373134328358,
+      "FULL's purchase, WV decides": 0.48258706467661694,
+      "WV's purchase, WV decides": 0.48756218905472637
+     }
+    }
+   },
+   "FULL vs P2": {
+    "mu=0 (each model's first purchase)": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.9298325033952014,
+     "FULL": {
+      "buy_rate": 0.4861928474422816,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.7039384336803983,
+      "gain": 0.017202354006337628,
+      "cost_usd": 0.0001031416342236306,
+      "estimated_cost_usd": 0.0001332167451335446,
+      "gain_per_dollar": {
+       "estimate": 166.78380302797748,
+       "low": -36.23678093514108,
+       "high": 360.1066210340477,
+       "p": 0.114,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "P2": {
+      "buy_rate": 0.41602535083748304,
+      "accuracy_stage0": 0.6772295156179267,
+      "accuracy_after": 0.7129923042100498,
+      "gain": 0.03576278859212312,
+      "cost_usd": 9.14047759167044e-05,
+      "estimated_cost_usd": 0.00011401677229515617,
+      "gain_per_dollar": {
+       "estimate": 391.25733019369954,
+       "low": 242.4298665592108,
+       "high": 566.4041775157775,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.009053870529651425,
+       "low": -0.028446321624615793,
+       "high": 0.009003876667693126,
+       "p": 0.347,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009506564056133997,
+       "low": -0.006367843830476901,
+       "high": 0.025951083089629696,
+       "p": 0.241,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.021903416268103017,
+       "high": 0.010972476132439549,
+       "p": 0.617,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": -0.0004526935264825713,
+       "low": -0.017222675279858508,
+       "high": 0.014909404747313781,
+       "p": 0.999,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.011840655088657396,
+       "high": 0.0018083182640144665,
+       "p": 0.182,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": -0.008601177003168854,
+       "low": -0.018307055455564162,
+       "high": -0.0004498223556196285,
+       "p": 0.041,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": 1.1736858306926211e-05,
+       "low": 8.467794526339933e-06,
+       "high": 1.5291115369779407e-05,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -224.47352716572206,
+       "low": -452.8277294921507,
+       "high": -28.47120581760881,
+       "p": 0.027,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "mu=0, hints at any level": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.9298325033952014,
+     "FULL": {
+      "buy_rate": 0.4861928474422816,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.7039384336803983,
+      "gain": 0.017202354006337628,
+      "cost_usd": 0.0001031416342236306,
+      "estimated_cost_usd": 0.0001332167451335446,
+      "gain_per_dollar": {
+       "estimate": 166.78380302797748,
+       "low": -36.23678093514108,
+       "high": 360.1066210340477,
+       "p": 0.114,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "P2": {
+      "buy_rate": 0.41602535083748304,
+      "accuracy_stage0": 0.6772295156179267,
+      "accuracy_after": 0.7129923042100498,
+      "gain": 0.03576278859212312,
+      "cost_usd": 9.14047759167044e-05,
+      "estimated_cost_usd": 0.00011401677229515617,
+      "gain_per_dollar": {
+       "estimate": 391.25733019369954,
+       "low": 242.4298665592108,
+       "high": 566.4041775157775,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.009053870529651425,
+       "low": -0.028446321624615793,
+       "high": 0.009003876667693126,
+       "p": 0.347,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009506564056133997,
+       "low": -0.006367843830476901,
+       "high": 0.025951083089629696,
+       "p": 0.241,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.021903416268103017,
+       "high": 0.010972476132439549,
+       "p": 0.617,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": -0.0004526935264825713,
+       "low": -0.017222675279858508,
+       "high": 0.014909404747313781,
+       "p": 0.999,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.011840655088657396,
+       "high": 0.0018083182640144665,
+       "p": 0.182,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": -0.008601177003168854,
+       "low": -0.018307055455564162,
+       "high": -0.0004498223556196285,
+       "p": 0.041,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": 1.1736858306926211e-05,
+       "low": 8.467794526339933e-06,
+       "high": 1.5291115369779407e-05,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -224.47352716572206,
+       "low": -452.8277294921507,
+       "high": -28.47120581760881,
+       "p": 0.027,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "both at the frozen mu*": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.7713897691263015,
+     "FULL": {
+      "buy_rate": 0.2838388411045722,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.6985061113626075,
+      "gain": 0.011770031688546845,
+      "cost_usd": 6.437879130828429e-05,
+      "estimated_cost_usd": 7.778113173381622e-05,
+      "gain_per_dollar": {
+       "estimate": 182.82467640911239,
+       "low": -127.9461306053502,
+       "high": 483.6917819775094,
+       "p": 0.24,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "P2": {
+      "buy_rate": 0.33861475780896333,
+      "accuracy_stage0": 0.6772295156179267,
+      "accuracy_after": 0.710728836577637,
+      "gain": 0.03349932095971031,
+      "cost_usd": 7.392107741059303e-05,
+      "estimated_cost_usd": 9.281273426889996e-05,
+      "gain_per_dollar": {
+       "estimate": 453.1768493259239,
+       "low": 287.01046689802195,
+       "high": 651.9207344134539,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.012222725215029425,
+       "low": -0.03152009884506246,
+       "high": 0.005707586083514108,
+       "p": 0.216,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009506564056133997,
+       "low": -0.006367843830476901,
+       "high": 0.025951083089629696,
+       "p": 0.241,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.01041195110909914,
+       "low": -0.028726121345742376,
+       "high": 0.007236954598965936,
+       "p": 0.285,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": -0.013128112267994568,
+       "low": -0.032516682763691504,
+       "high": 0.005021694840141009,
+       "p": 0.14,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": -0.0018107741059302852,
+       "low": -0.008831296389963888,
+       "high": 0.004505116529573048,
+       "p": 0.64,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0009053870529651426,
+       "low": -0.011865907887080978,
+       "high": 0.01363063319303534,
+       "p": 0.921,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": -9.542286102308737e-06,
+       "low": -1.5835998222031645e-05,
+       "high": -3.326511875540081e-06,
+       "p": 0.004,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -270.3521729168115,
+       "low": -604.9160007869764,
+       "high": 14.513002545521646,
+       "p": 0.066,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "matched spend": {
+     "mu_FULL": 420.30719218835964,
+     "mu_P2": 457.62571960374913,
+     "estimated spend per state (FULL, other)": [
+      7.778113173381624e-05,
+      7.843924400181075e-05
+     ],
+     "buy rate (FULL, other)": [
+      0.2838388411045722,
+      0.28610230873698506
+     ],
+     "block": {
+      "n_states": 1579,
+      "weighted_n": 2209.0,
+      "same_first_step": 0.781349026708918,
+      "FULL": {
+       "buy_rate": 0.2838388411045722,
+       "accuracy_stage0": 0.6867360796740607,
+       "accuracy_after": 0.6985061113626075,
+       "gain": 0.011770031688546845,
+       "cost_usd": 6.437879130828429e-05,
+       "estimated_cost_usd": 7.778113173381622e-05,
+       "gain_per_dollar": {
+        "estimate": 182.82467640911239,
+        "low": -127.9461306053502,
+        "high": 483.6917819775094,
+        "p": 0.24,
+        "n": 2209,
+        "clusters": 266
+       }
+      },
+      "P2": {
+       "buy_rate": 0.28610230873698506,
+       "accuracy_stage0": 0.6772295156179267,
+       "accuracy_after": 0.6908103214124038,
+       "gain": 0.01358080579447718,
+       "cost_usd": 6.393679945676776e-05,
+       "estimated_cost_usd": 7.843924400181078e-05,
+       "gain_per_dollar": {
+        "estimate": 212.40984706561815,
+        "low": 96.69360402365263,
+        "high": 341.16920679499526,
+        "p": 0.0,
+        "n": 2209,
+        "clusters": 266
+       }
+      },
+      "difference": {
+       "accuracy after (own decisions)": {
+        "estimate": 0.007695789950203712,
+        "low": -0.015331359759754989,
+        "high": 0.031932434297793334,
+        "p": 0.523,
+        "n": 2209,
+        "clusters": 266
+       },
+       "accuracy at stage 0 (own decisions)": {
+        "estimate": 0.009506564056133997,
+        "low": -0.006367843830476901,
+        "high": 0.025951083089629696,
+        "p": 0.241,
+        "n": 2209,
+        "clusters": 266
+       },
+       "purchase effect (FULL decides)": {
+        "estimate": -0.002716161158895428,
+        "low": -0.021750762512193836,
+        "high": 0.014564622104166309,
+        "p": 0.781,
+        "n": 2209,
+        "clusters": 266
+       },
+       "purchase effect (P2 decides)": {
+        "estimate": 0.006790402897238569,
+        "low": -0.011738812906652503,
+        "high": 0.025036703942321475,
+        "p": 0.452,
+        "n": 2209,
+        "clusters": 266
+       },
+       "decision effect on P2's purchase (FULL - P2 reading it)": {
+        "estimate": 0.01041195110909914,
+        "low": -0.0036113469039935793,
+        "high": 0.02642866813543883,
+        "p": 0.158,
+        "n": 2209,
+        "clusters": 266
+       },
+       "decision effect on FULL's purchase (FULL - P2 reading it)": {
+        "estimate": 0.0009053870529651426,
+        "low": -0.011865907887080978,
+        "high": 0.01363063319303534,
+        "p": 0.921,
+        "n": 2209,
+        "clusters": 266
+       },
+       "cost_usd": {
+        "estimate": 4.41991851516523e-07,
+        "low": -5.4752332942551996e-06,
+        "high": 6.147071410886992e-06,
+        "p": 0.911,
+        "n": 2209,
+        "clusters": 266
+       },
+       "gain per dollar": {
+        "estimate": -29.585170656505767,
+        "low": -319.5749406457705,
+        "high": 248.08814892889959,
+        "p": 0.856,
+        "n": 2209,
+        "clusters": 266
+       }
+      }
+     }
+    },
+    "realized arms only, mu=0": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.9298325033952014,
+     "FULL": {
+      "buy_rate": 0.4861928474422816,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.7039384336803983,
+      "gain": 0.017202354006337628,
+      "cost_usd": 0.0001031416342236306,
+      "estimated_cost_usd": 0.0001332167451335446,
+      "gain_per_dollar": {
+       "estimate": 166.78380302797748,
+       "low": -36.23678093514108,
+       "high": 360.1066210340477,
+       "p": 0.114,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "P2": {
+      "buy_rate": 0.41602535083748304,
+      "accuracy_stage0": 0.6772295156179267,
+      "accuracy_after": 0.7129923042100498,
+      "gain": 0.03576278859212312,
+      "cost_usd": 9.14047759167044e-05,
+      "estimated_cost_usd": 0.00011401677229515617,
+      "gain_per_dollar": {
+       "estimate": 391.25733019369954,
+       "low": 242.4298665592108,
+       "high": 566.4041775157775,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.009053870529651425,
+       "low": -0.028446321624615793,
+       "high": 0.009003876667693126,
+       "p": 0.347,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009506564056133997,
+       "low": -0.006367843830476901,
+       "high": 0.025951083089629696,
+       "p": 0.241,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.021903416268103017,
+       "high": 0.010972476132439549,
+       "p": 0.617,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": -0.0004526935264825713,
+       "low": -0.017222675279858508,
+       "high": 0.014909404747313781,
+       "p": 0.999,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.011840655088657396,
+       "high": 0.0018083182640144665,
+       "p": 0.182,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": -0.008601177003168854,
+       "low": -0.018307055455564162,
+       "high": -0.0004498223556196285,
+       "p": 0.041,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": 1.1736858306926211e-05,
+       "low": 8.467794526339933e-06,
+       "high": 1.5291115369779407e-05,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -224.47352716572206,
+       "low": -452.8277294921507,
+       "high": -28.47120581760881,
+       "p": 0.027,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "realized arms only, mu*": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.7713897691263015,
+     "FULL": {
+      "buy_rate": 0.2838388411045722,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.6985061113626075,
+      "gain": 0.011770031688546845,
+      "cost_usd": 6.437879130828429e-05,
+      "estimated_cost_usd": 7.778113173381622e-05,
+      "gain_per_dollar": {
+       "estimate": 182.82467640911239,
+       "low": -127.9461306053502,
+       "high": 483.6917819775094,
+       "p": 0.24,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "P2": {
+      "buy_rate": 0.33861475780896333,
+      "accuracy_stage0": 0.6772295156179267,
+      "accuracy_after": 0.710728836577637,
+      "gain": 0.03349932095971031,
+      "cost_usd": 7.392107741059303e-05,
+      "estimated_cost_usd": 9.281273426889996e-05,
+      "gain_per_dollar": {
+       "estimate": 453.1768493259239,
+       "low": 287.01046689802195,
+       "high": 651.9207344134539,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.012222725215029425,
+       "low": -0.03152009884506246,
+       "high": 0.005707586083514108,
+       "p": 0.216,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009506564056133997,
+       "low": -0.006367843830476901,
+       "high": 0.025951083089629696,
+       "p": 0.241,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.01041195110909914,
+       "low": -0.028726121345742376,
+       "high": 0.007236954598965936,
+       "p": 0.285,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": -0.013128112267994568,
+       "low": -0.032516682763691504,
+       "high": 0.005021694840141009,
+       "p": 0.14,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": -0.0018107741059302852,
+       "low": -0.008831296389963888,
+       "high": 0.004505116529573048,
+       "p": 0.64,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0009053870529651426,
+       "low": -0.011865907887080978,
+       "high": 0.01363063319303534,
+       "p": 0.921,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": -9.542286102308737e-06,
+       "low": -1.5835998222031645e-05,
+       "high": -3.326511875540081e-06,
+       "p": 0.004,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -270.3521729168115,
+       "low": -604.9160007869764,
+       "high": 14.513002545521646,
+       "p": 0.066,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "mu=0, states where the recorded menu is also the other model's own": {
+     "n_states": 939,
+     "weighted_n": 1527.0,
+     "same_first_step": 0.971185330713818,
+     "FULL": {
+      "buy_rate": 0.2593320235756385,
+      "accuracy_stage0": 0.7884741322855272,
+      "accuracy_after": 0.7910936476751801,
+      "gain": 0.0026195153896528822,
+      "cost_usd": 6.314816633922725e-05,
+      "estimated_cost_usd": 7.107070726915521e-05,
+      "gain_per_dollar": {
+       "estimate": 41.48204993920286,
+       "low": -150.0233027975114,
+       "high": 213.14015203820372,
+       "p": 0.655,
+       "n": 1527,
+       "clusters": 248
+      }
+     },
+     "P2": {
+      "buy_rate": 0.23051735428945644,
+      "accuracy_stage0": 0.7884741322855272,
+      "accuracy_after": 0.7982973149967256,
+      "gain": 0.00982318271119842,
+      "cost_usd": 5.813662737393583e-05,
+      "estimated_cost_usd": 6.31907858546169e-05,
+      "gain_per_dollar": {
+       "estimate": 168.96719254138262,
+       "low": 58.93504634282955,
+       "high": 285.85065776982395,
+       "p": 0.003,
+       "n": 1527,
+       "clusters": 248
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.007203667321545514,
+       "low": -0.01639344262295082,
+       "high": 0.0,
+       "p": 0.074,
+       "n": 1527,
+       "clusters": 248
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 1527,
+       "clusters": 248
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.005239030779305829,
+       "low": -0.013351357811305744,
+       "high": 0.0,
+       "p": 0.291,
+       "n": 1527,
+       "clusters": 248
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 1527,
+       "clusters": 248
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": -0.0019646365422396855,
+       "low": -0.006102151318382674,
+       "high": 0.0019723865877712033,
+       "p": 0.423,
+       "n": 1527,
+       "clusters": 248
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": -0.007203667321545514,
+       "low": -0.01639344262295082,
+       "high": 0.0,
+       "p": 0.074,
+       "n": 1527,
+       "clusters": 248
+      },
+      "cost_usd": {
+       "estimate": 5.011538965291422e-06,
+       "low": 2.705977883355177e-06,
+       "high": 7.70775154321108e-06,
+       "p": 0.0,
+       "n": 1527,
+       "clusters": 248
+      },
+      "gain per dollar": {
+       "estimate": -127.48514260217976,
+       "low": -285.40221278495346,
+       "high": -8.043385879034881,
+       "p": 0.035,
+       "n": 1527,
+       "clusters": 248
+      }
+     }
+    },
+    "own menu states": 939,
+    "disagreements at mu=0 (accuracy after, by who bought and who decides)": {
+     "FULL buys tool_alt / P2 buys nothing": {
+      "states": 95,
+      "weighted": 155,
+      "FULL's purchase, FULL decides": 0.5161290322580645,
+      "P2's purchase, FULL decides": 0.5806451612903226,
+      "FULL's purchase, P2 decides": 0.5741935483870968,
+      "P2's purchase, P2 decides": 0.5806451612903226
+     }
+    },
+    "disagreements at mu* (accuracy after, by who bought and who decides)": {
+     "FULL buys nothing / P2 buys tool_alt": {
+      "states": 313,
+      "weighted": 313,
+      "FULL's purchase, FULL decides": 0.6421725239616614,
+      "P2's purchase, FULL decides": 0.6741214057507987,
+      "FULL's purchase, P2 decides": 0.5910543130990416,
+      "P2's purchase, P2 decides": 0.6837060702875399
+     },
+     "FULL buys tool_alt / P2 buys nothing": {
+      "states": 144,
+      "weighted": 192,
+      "FULL's purchase, FULL decides": 0.4322916666666667,
+      "P2's purchase, FULL decides": 0.5,
+      "FULL's purchase, P2 decides": 0.4947916666666667,
+      "P2's purchase, P2 decides": 0.4947916666666667
+     }
+    }
+   },
+   "FULL vs WVk (robustness: marginal collision rate)": {
+    "kappa": 0.1262960848837903,
+    "mu=0 (each model's first purchase)": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.9787234042553191,
+     "FULL": {
+      "buy_rate": 0.4861928474422816,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.7039384336803983,
+      "gain": 0.017202354006337628,
+      "cost_usd": 0.0001031416342236306,
+      "estimated_cost_usd": 0.0001332167451335446,
+      "gain_per_dollar": {
+       "estimate": 166.78380302797748,
+       "low": -36.23678093514108,
+       "high": 360.1066210340477,
+       "p": 0.114,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "WVk": {
+      "buy_rate": 0.4703485740153916,
+      "accuracy_stage0": 0.6776822091444092,
+      "accuracy_after": 0.7093707559981892,
+      "gain": 0.031688546853779975,
+      "cost_usd": 9.989976007243098e-05,
+      "estimated_cost_usd": 0.00013067167496604802,
+      "gain_per_dollar": {
+       "estimate": 317.2034330293149,
+       "low": 88.29767216763952,
+       "high": 559.2944238848286,
+       "p": 0.009,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.005432322317790856,
+       "low": -0.012184115523465704,
+       "high": 0.0004465647392034077,
+       "p": 0.074,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009053870529651425,
+       "low": -0.006204101129818343,
+       "high": 0.025207100398815623,
+       "p": 0.258,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.0004526935264825713,
+       "low": -0.001403180542563143,
+       "high": 0.0,
+       "p": 0.726,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (WVk decides)": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on WVk's purchase (FULL - WVk reading it)": {
+       "estimate": -0.004979628791308284,
+       "low": -0.011711843659793187,
+       "high": 0.000874426028114551,
+       "p": 0.102,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - WVk reading it)": {
+       "estimate": -0.005432322317790856,
+       "low": -0.012184115523465704,
+       "high": 0.0004465647392034077,
+       "p": 0.074,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": 3.2418741511996382e-06,
+       "low": 1.8079843146270786e-06,
+       "high": 4.902787483691693e-06,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -150.41963000133742,
+       "low": -301.74536358223185,
+       "high": -22.810775906882267,
+       "p": 0.025,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    },
+    "both at the frozen mu*": {
+     "n_states": 1579,
+     "weighted_n": 2209.0,
+     "same_first_step": 0.7926663648709823,
+     "FULL": {
+      "buy_rate": 0.2838388411045722,
+      "accuracy_stage0": 0.6867360796740607,
+      "accuracy_after": 0.6985061113626075,
+      "gain": 0.011770031688546845,
+      "cost_usd": 6.437879130828429e-05,
+      "estimated_cost_usd": 7.778113173381622e-05,
+      "gain_per_dollar": {
+       "estimate": 182.82467640911239,
+       "low": -127.9461306053502,
+       "high": 483.6917819775094,
+       "p": 0.24,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "WVk": {
+      "buy_rate": 0.35989135355364416,
+      "accuracy_stage0": 0.6776822091444092,
+      "accuracy_after": 0.708465368945224,
+      "gain": 0.030783159800814808,
+      "cost_usd": 7.822638297872342e-05,
+      "estimated_cost_usd": 9.863778632865552e-05,
+      "gain_per_dollar": {
+       "estimate": 393.51378177855264,
+       "low": 213.11898534653534,
+       "high": 598.8830730611827,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": -0.009959257582616569,
+       "low": -0.028302617621756163,
+       "high": 0.007259161729207797,
+       "p": 0.282,
+       "n": 2209,
+       "clusters": 266
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.009053870529651425,
+       "low": -0.006204101129818343,
+       "high": 0.025207100398815623,
+       "p": 0.258,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.005432322317790856,
+       "low": -0.023162619651157977,
+       "high": 0.011761123656265771,
+       "p": 0.57,
+       "n": 2209,
+       "clusters": 266
+      },
+      "purchase effect (WVk decides)": {
+       "estimate": -0.01403349932095971,
+       "low": -0.03300390589517667,
+       "high": 0.0036348355181427573,
+       "p": 0.119,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on WVk's purchase (FULL - WVk reading it)": {
+       "estimate": -0.004526935264825713,
+       "low": -0.01121088806941519,
+       "high": 0.00093331311671059,
+       "p": 0.129,
+       "n": 2209,
+       "clusters": 266
+      },
+      "decision effect on FULL's purchase (FULL - WVk reading it)": {
+       "estimate": 0.004074241738343142,
+       "low": -0.006282913250948244,
+       "high": 0.015213629466903716,
+       "p": 0.488,
+       "n": 2209,
+       "clusters": 266
+      },
+      "cost_usd": {
+       "estimate": -1.3847591670439114e-05,
+       "low": -1.9912319544320893e-05,
+       "high": -7.889727828488849e-06,
+       "p": 0.0,
+       "n": 2209,
+       "clusters": 266
+      },
+      "gain per dollar": {
+       "estimate": -210.68910536944026,
+       "low": -541.7177973696106,
+       "high": 66.53828078679892,
+       "p": 0.147,
+       "n": 2209,
+       "clusters": 266
+      }
+     }
+    }
+   }
+  },
+  "per_model": {
+   "FULL": {
+    "mu=0": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.4861928474422816,
+     "accuracy_stage0": 0.6867360796740607,
+     "accuracy_after": 0.7039384336803983,
+     "cost_usd": 0.0001031416342236306,
+     "gain_per_dollar": 166.78380302797748
+    },
+    "mu*": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.2838388411045722,
+     "accuracy_stage0": 0.6867360796740607,
+     "accuracy_after": 0.6985061113626075,
+     "cost_usd": 6.437879130828429e-05,
+     "gain_per_dollar": 182.82467640911239
+    }
+   },
+   "WV": {
+    "mu=0": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.41602535083748304,
+     "accuracy_stage0": 0.6776822091444092,
+     "accuracy_after": 0.7120869171570846,
+     "cost_usd": 9.14047759167044e-05,
+     "gain_per_dollar": 376.3994568952046
+    },
+    "mu*": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.3331824354911725,
+     "accuracy_stage0": 0.6776822091444092,
+     "accuracy_after": 0.7093707559981892,
+     "cost_usd": 7.26497827071073e-05,
+     "gain_per_dollar": 436.1822661126819
+    }
+   },
+   "P2": {
+    "mu=0": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.41602535083748304,
+     "accuracy_stage0": 0.6772295156179267,
+     "accuracy_after": 0.7129923042100498,
+     "cost_usd": 9.14047759167044e-05,
+     "gain_per_dollar": 391.25733019369954
+    },
+    "mu*": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.33861475780896333,
+     "accuracy_stage0": 0.6772295156179267,
+     "accuracy_after": 0.710728836577637,
+     "cost_usd": 7.392107741059303e-05,
+     "gain_per_dollar": 453.1768493259239
+    }
+   },
+   "WVk": {
+    "mu=0": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.4703485740153916,
+     "accuracy_stage0": 0.6776822091444092,
+     "accuracy_after": 0.7093707559981892,
+     "cost_usd": 9.989976007243098e-05,
+     "gain_per_dollar": 317.2034330293149
+    },
+    "mu*": {
+     "realized_states": 1579,
+     "unrealized_states": 0,
+     "buy_rate": 0.35989135355364416,
+     "accuracy_stage0": 0.6776822091444092,
+     "accuracy_after": 0.708465368945224,
+     "cost_usd": 7.822638297872342e-05,
+     "gain_per_dollar": 393.5137817785526
+    }
+   }
+  },
+  "calibration": {
+   "sample": {
+    "n": 4737,
+    "FULL": {
+     "mean_predicted": 0.014478748365830461,
+     "mean_realized": {
+      "estimate": 0.007695789950203712,
+      "low": -0.001672371342612324,
+      "high": 0.01695974335209919,
+      "p": 0.103,
+      "n": 6627,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.5315231507417875
+    },
+    "WV": {
+     "mean_predicted": 0.03746724714016083,
+     "mean_realized": {
+      "estimate": 0.0001508978421608571,
+      "low": -0.00830849728713436,
+      "high": 0.007759814230451125,
+      "p": 0.987,
+      "n": 6627,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.004027460079902987
+    },
+    "P2": {
+     "mean_predicted": 0.03662633469851262,
+     "mean_realized": {
+      "estimate": -0.0010562848951259998,
+      "low": -0.009416740265317044,
+      "high": 0.006507095076813642,
+      "p": 0.816,
+      "n": 6627,
+      "clusters": 266
+     },
+     "realized_over_predicted": -0.028839492234774316
+    }
+   },
+   "tool_alt": {
+    "n": 1579,
+    "FULL": {
+     "mean_predicted": 0.08263017626538621,
+     "mean_realized": {
+      "estimate": 0.017202354006337708,
+      "low": -0.003599885787493651,
+      "high": 0.03694156117620826,
+      "p": 0.114,
+      "n": 2209,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.20818488818283903
+    },
+    "WV": {
+     "mean_predicted": 0.08059026370762058,
+     "mean_realized": {
+      "estimate": 0.033952014486192846,
+      "low": 0.010680182581177687,
+      "high": 0.05774464971141259,
+      "p": 0.005,
+      "n": 2209,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.42129176558312165
+    },
+    "P2": {
+     "mean_predicted": 0.08095856339378107,
+     "mean_realized": {
+      "estimate": 0.034404708012675415,
+      "low": 0.012015238378498137,
+      "high": 0.05767911290985288,
+      "p": 0.005,
+      "n": 2209,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.4249668789863711
+    }
+   },
+   "diversify": {
+    "n": 1579,
+    "FULL": {
+     "mean_predicted": 0.01749821336553008,
+     "mean_realized": {
+      "estimate": 0.011317338162064282,
+      "low": -0.0032237742758107805,
+      "high": 0.024414909950273327,
+      "p": 0.116,
+      "n": 2209,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.6467710688885774
+    },
+    "WV": {
+     "mean_predicted": 0.04765957306140176,
+     "mean_realized": {
+      "estimate": -0.023540063377093707,
+      "low": -0.04025427309009398,
+      "high": -0.007976105712849737,
+      "p": 0.0,
+      "n": 2209,
+      "clusters": 266
+     },
+     "realized_over_predicted": -0.4939209872225689
+    },
+    "P2": {
+     "mean_predicted": 0.047022683879771106,
+     "mean_realized": {
+      "estimate": -0.023087369850611137,
+      "low": -0.03958986871151388,
+      "high": -0.007287404154453838,
+      "p": 0.0,
+      "n": 2209,
+      "clusters": 266
+     },
+     "realized_over_predicted": -0.49098366885313394
+    }
+   },
+   "review": {
+    "n": 1575,
+    "FULL": {
+     "mean_predicted": 0.011283437553081128,
+     "mean_realized": {
+      "estimate": 0.013151927437641724,
+      "low": 0.0013654828757719499,
+      "high": 0.02487816367752517,
+      "p": 0.027,
+      "n": 2205,
+      "clusters": 266
+     },
+     "realized_over_predicted": 1.1655958014364491
+    },
+    "WV": {
+     "mean_predicted": 0.012725733207804273,
+     "mean_realized": {
+      "estimate": 0.006802721088435374,
+      "low": 0.0018509307579071441,
+      "high": 0.011754587119285885,
+      "p": 0.008,
+      "n": 2205,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.534564176173636
+    },
+    "P2": {
+     "mean_predicted": 0.012900825799782415,
+     "mean_realized": {
+      "estimate": 0.0072562358276643995,
+      "low": 0.002249212775528565,
+      "high": 0.012578689620003868,
+      "p": 0.006,
+      "n": 2205,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.5624628950331833
+    }
+   },
+   "judge": {
+    "n": 607,
+    "FULL": {
+     "mean_predicted": 0.0623142752404009,
+     "mean_realized": {
+      "estimate": 0.05701078582434515,
+      "low": 0.011438617673932908,
+      "high": 0.10366707317073165,
+      "p": 0.021,
+      "n": 649,
+      "clusters": 183
+     },
+     "realized_over_predicted": 0.9148912605402929
+    },
+    "WV": {
+     "mean_predicted": 0.06468641869280983,
+     "mean_realized": {
+      "estimate": 0.01848998459167951,
+      "low": 0.0016440714954862885,
+      "high": 0.035603830006155204,
+      "p": 0.034,
+      "n": 649,
+      "clusters": 183
+     },
+     "realized_over_predicted": 0.28584028866224354
+    },
+    "P2": {
+     "mean_predicted": 0.06483310908127024,
+     "mean_realized": {
+      "estimate": 0.020030816640986132,
+      "low": 0.0028111404890489066,
+      "high": 0.03839893412097084,
+      "p": 0.033,
+      "n": 649,
+      "clusters": 183
+     },
+     "realized_over_predicted": 0.30895968008995073
+    }
+   },
+   "coach (right tutor, any level; as S9)": {
+    "n": 891,
+    "FULL": {
+     "mean_predicted": 0.00679049922256421,
+     "mean_realized": {
+      "estimate": 0.004489337822671156,
+      "low": -0.012291882198772329,
+      "high": 0.021518163701871835,
+      "p": 0.645,
+      "n": 891,
+      "clusters": 171
+     },
+     "realized_over_predicted": 0.6611204383550322
+    },
+    "WV": {
+     "mean_predicted": 0.0053339548560343885,
+     "mean_realized": {
+      "estimate": 0.003367003367003367,
+      "low": -0.012702151524421331,
+      "high": 0.020652901195387704,
+      "p": 0.8,
+      "n": 891,
+      "clusters": 171
+     },
+     "realized_over_predicted": 0.6312395694902109
+    },
+    "P2": {
+     "mean_predicted": 0.004850653539972303,
+     "mean_realized": {
+      "estimate": 0.004489337822671156,
+      "low": -0.010576104237229558,
+      "high": 0.02111169818316648,
+      "p": 0.674,
+      "n": 891,
+      "clusters": 171
+     },
+     "realized_over_predicted": 0.9255119512610646
+    }
+   },
+   "coach (deployed level, any tutor)": {
+    "n": 1130,
+    "FULL": {
+     "mean_predicted": 0.00960165379079703,
+     "mean_realized": {
+      "estimate": 0.005309734513274336,
+      "low": -0.01044719391880964,
+      "high": 0.021338432457030827,
+      "p": 0.545,
+      "n": 1130,
+      "clusters": 216
+     },
+     "realized_over_predicted": 0.5530020795337984
+    },
+    "WV": {
+     "mean_predicted": 0.007485030747878206,
+     "mean_realized": {
+      "estimate": -0.0017699115044247787,
+      "low": -0.012658495124871707,
+      "high": 0.0092263758908461,
+      "p": 0.784,
+      "n": 1130,
+      "clusters": 216
+     },
+     "realized_over_predicted": -0.23646015147319183
+    },
+    "P2": {
+     "mean_predicted": 0.006483873477413003,
+     "mean_realized": {
+      "estimate": 0.0017699115044247787,
+      "low": -0.009307447598328671,
+      "high": 0.012810175936373515,
+      "p": 0.845,
+      "n": 1130,
+      "clusters": 216
+     },
+     "realized_over_predicted": 0.2729713203982745
+    }
+   },
+   "every deployed first-step action (pooled)": {
+    "n": 11207,
+    "FULL": {
+     "mean_predicted": 0.026169811120780977,
+     "mean_realized": {
+      "estimate": 0.012376072925677025,
+      "low": 0.002753080879491354,
+      "high": 0.022402003856939384,
+      "p": 0.009,
+      "n": 15029,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.4729141096417546
+    },
+    "WV": {
+     "mean_predicted": 0.04059479329433499,
+     "mean_realized": {
+      "estimate": 0.0032603632976245926,
+      "low": -0.0035414102026699776,
+      "high": 0.009567193237477364,
+      "p": 0.338,
+      "n": 15029,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.08031481461144863
+    },
+    "P2": {
+     "mean_predicted": 0.04014126561887425,
+     "mean_realized": {
+      "estimate": 0.0032603632976245926,
+      "low": -0.0034941232784229683,
+      "high": 0.009374730291387851,
+      "p": 0.339,
+      "n": 15029,
+      "clusters": 266
+     },
+     "realized_over_predicted": 0.08122223470930083
+    }
+   }
+  },
+  "ranking": {
+   "FULL vs WV": {
+    "units": 11207,
+    "pooled_spearman": {
+     "FULL": {
+      "estimate": 0.07034674950834989,
+      "low": 0.014856346530769502,
+      "high": 0.12395270389822503,
+      "p": 0.01,
+      "n": 15029,
+      "clusters": 266
+     },
+     "WV": {
+      "estimate": 0.017565423003179773,
+      "low": -0.017829266218895377,
+      "high": 0.05098976475823476,
+      "p": 0.311,
+      "n": 15029,
+      "clusters": 266
+     },
+     "FULL - WV": {
+      "estimate": 0.05278132650517012,
+      "low": -0.006309811960423684,
+      "high": 0.11581044049835093,
+      "p": 0.088,
+      "n": 15029,
+      "clusters": 266
+     }
+    },
+    "within_state_concordance": {
+     "FULL": {
+      "estimate": 0.5600297176820208,
+      "low": 0.5011518050971421,
+      "high": 0.6149605260474383,
+      "p": 0.0,
+      "n": 2209,
+      "clusters": 266,
+      "pairs": 3365.0
+     },
+     "WV": {
+      "estimate": 0.5438527799530148,
+      "low": 0.4986935941073157,
+      "high": 0.5870591348738098,
+      "p": 0.0,
+      "n": 2209,
+      "clusters": 266,
+      "pairs": 3831.0
+     },
+     "FULL - WV": {
+      "estimate": 0.01617693772900597,
+      "low": -0.020910346542931658,
+      "high": 0.05373914457094979,
+      "p": 0.391,
+      "n": 2209,
+      "clusters": 266
+     }
+    }
+   },
+   "FULL vs P2": {
+    "units": 11207,
+    "pooled_spearman": {
+     "FULL": {
+      "estimate": 0.07034674950834989,
+      "low": 0.014856346530769502,
+      "high": 0.12395270389822503,
+      "p": 0.01,
+      "n": 15029,
+      "clusters": 266
+     },
+     "P2": {
+      "estimate": 0.01946996790213077,
+      "low": -0.014510192278634503,
+      "high": 0.04997807969921317,
+      "p": 0.239,
+      "n": 15029,
+      "clusters": 266
+     },
+     "FULL - P2": {
+      "estimate": 0.05087678160621912,
+      "low": -0.007320417882854674,
+      "high": 0.11104571027175154,
+      "p": 0.085,
+      "n": 15029,
+      "clusters": 266
+     }
+    },
+    "within_state_concordance": {
+     "FULL": {
+      "estimate": 0.5600297176820208,
+      "low": 0.5011518050971421,
+      "high": 0.6149605260474383,
+      "p": 0.0,
+      "n": 2209,
+      "clusters": 266,
+      "pairs": 3365.0
+     },
+     "P2": {
+      "estimate": 0.5462104689203926,
+      "low": 0.5017519126339175,
+      "high": 0.5897430131301044,
+      "p": 0.0,
+      "n": 2209,
+      "clusters": 266,
+      "pairs": 3668.0
+     },
+     "FULL - P2": {
+      "estimate": 0.013819248761628211,
+      "low": -0.0243536599667509,
+      "high": 0.05147784830952164,
+      "p": 0.474,
+      "n": 2209,
+      "clusters": 266
+     }
+    }
+   }
+  },
+  "program": {
+   "tool_alt_arms": 1579,
+   "abstention": {
+    "prior (frozen artifact)": 0.25,
+    "training panels": {
+     "abstained": 6,
+     "responses": 16,
+     "prior": 0.25
+    },
+    "alt program answers (report tally: any answer, unweighted)": 0.5535148828372387,
+    "alt program usable answer, unweighted": 0.5535148828372387,
+    "alt program usable answer, weighted": 0.596650067904029,
+    "stage-0 program usable answer, weighted": 0.6500679040289724
+   },
+   "kappa": 0.054215102916219955,
+   "kappa_same": 0.054215102916219955,
+   "trap_weight": 0.15226220343748706,
+   "kappa_trap": 0.5276154632174814,
+   "echo (report tally: string-equal answers, both answered)": {
+    "alt wrong": 135,
+    "alt wrong and equal to stage-0 program": 35,
+    "rate": 0.25925925925925924,
+    "alt right": 535,
+    "alt right and equal": 480
+   },
+   "echo (equivalence clusters, both programs wrong)": {
+    "pairs": 93,
+    "alt joins the stage-0 program's cluster": 41,
+    "rate": 0.44086021505376344,
+    "model collision rate for a same-author wrong answer: kappa_same": 0.054215102916219955,
+    "trap-mixture marginal (1 - pi) kappa_same + pi max(kappa_same, kappa_trap)": 0.1262960848837903
+   },
+   "predictive check of the program attempt": {
+    "FULL": {
+     "abstain": 0.25,
+     "correct": 0.5682107321017075,
+     "new": 0.22360690181956125,
+     "echo": 0.5279191372989408
+    },
+    "WV": {
+     "abstain": 0.25,
+     "correct": 0.5364439812748134,
+     "new": 0.2532337169203614,
+     "echo": 0.40903280847553675
+    },
+    "P2": {
+     "abstain": 0.25,
+     "correct": 0.5364439812747391,
+     "new": 0.25192024472705304,
+     "echo": 0.4098416597127959
+    },
+    "WVk": {
+     "abstain": 0.25,
+     "correct": 0.5364439812748039,
+     "new": 0.24350245991457511,
+     "echo": 0.417860275069619
+    },
+    "realized": {
+     "abstain": 0.40334993209597103,
+     "correct": 0.45178813942960616,
+     "new": 0.12041647804436396,
+     "echo": 0.5954038997214485
+    },
+    "n (echo: states where the stage-0 program answered)": 944
+   }
+  }
+ },
+ "sat26": {
+  "team": "2026 team (GPT-5-mini, Haiku 4.5, DeepSeek-V3)",
+  "states": 187,
+  "weighted_states": 187,
+  "mu_star": 23.14821768897697,
+  "epsilon": 0.002,
+  "M (Prop. 2)": 17.773234578782304,
+  "checks": {
+   "max |FULL VOC - logged VOC|": 0.0,
+   "stage0 cluster = logged": [
+    187,
+    187
+   ],
+   "stage0 answer = logged": [
+    187,
+    187
+   ],
+   "stage0 correct = graded": [
+    187,
+    187
+   ],
+   "FULL's own feasibility rule = recorded menu": [
+    187,
+    187
+   ],
+   "post cluster = logged": [
+    2217,
+    2217
+   ],
+   "post answer = logged": [
+    2217,
+    2217
+   ],
+   "post correct = graded": [
+    2217,
+    2217
+   ],
+   "first purchase = logged maximal-run step": [
+    187,
+    187
+   ]
+  },
+  "wv_abilities": {
+   "deepseek-v3": -0.7910426501515093,
+   "deepseek-v3@matharena": -1.2927814162609308,
+   "gpt-5-mini-low": 0.15925217976471734,
+   "gpt-5-mini@matharena": 2.2791562819979867,
+   "haiku-4.5": -0.3606912526304452,
+   "tool": 0.14309131925811638
+  },
+  "full_abilities": {
+   "deepseek-v3": -1.3942098504928029,
+   "deepseek-v3@matharena": -2.244879365453847,
+   "gpt-5-mini-low": 0.2832735753814974,
+   "gpt-5-mini@matharena": 3.7949373664173875,
+   "haiku-4.5": -0.6405360512576719,
+   "tool": 0.2545466519764743
+  },
+  "first_steps": {
+   "FULL": {
+    "first step kinds (states)": {
+     "tool_alt": 74,
+     "judge": 6,
+     "diversify": 7
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.39572192513368987,
+     "judge": 0.03208556149732621,
+     "diversify": 0.0374331550802139
+    },
+    "program first (states)": 74,
+    "program first (weighted share)": 0.39572192513368987,
+    "buys at mu=0 (weighted share)": 0.46524064171123,
+    "buys at mu* (weighted share)": 0.36363636363636365,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "WV": {
+    "first step kinds (states)": {
+     "tool_alt": 86,
+     "diversify": 1
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.45989304812834225,
+     "diversify": 0.0053475935828877
+    },
+    "program first (states)": 86,
+    "program first (weighted share)": 0.45989304812834225,
+    "buys at mu=0 (weighted share)": 0.46524064171123,
+    "buys at mu* (weighted share)": 0.4117647058823529,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "P2": {
+    "first step kinds (states)": {
+     "tool_alt": 86,
+     "diversify": 1
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.45989304812834225,
+     "diversify": 0.0053475935828877
+    },
+    "program first (states)": 86,
+    "program first (weighted share)": 0.45989304812834225,
+    "buys at mu=0 (weighted share)": 0.46524064171123,
+    "buys at mu* (weighted share)": 0.4117647058823529,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "WVk": {
+    "first step kinds (states)": {
+     "tool_alt": 86,
+     "diversify": 1
+    },
+    "first step kinds (weighted share)": {
+     "tool_alt": 0.45989304812834225,
+     "diversify": 0.0053475935828877
+    },
+    "program first (states)": 86,
+    "program first (weighted share)": 0.45989304812834225,
+    "buys at mu=0 (weighted share)": 0.46524064171123,
+    "buys at mu* (weighted share)": 0.4117647058823529,
+    "unrealized first steps at mu=0": {},
+    "unrealized at mu*": {}
+   },
+   "same first step FULL & WV": 173,
+   "same first step FULL & P2": 173,
+   "same first step FULL & WVk": 173,
+   "states": 187
+  },
+  "paired": {
+   "FULL vs WV": {
+    "mu=0 (each model's first purchase)": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.9251336898395722,
+     "FULL": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6844919786096256,
+      "gain": 0.0267379679144385,
+      "cost_usd": 0.000988495243315508,
+      "estimated_cost_usd": 0.0007655551796791443,
+      "gain_per_dollar": {
+       "estimate": 27.049161941090166,
+       "low": 0.0,
+       "high": 62.08057301435502,
+       "p": 0.059,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "WV": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0005364337042780748,
+      "estimated_cost_usd": 0.0005289537593582887,
+      "gain_per_dollar": {
+       "estimate": 9.96878745731389,
+       "low": -39.72240860417446,
+       "high": 63.64674173678226,
+       "p": 0.847,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.03208556149732621,
+       "low": 0.0106951871657754,
+       "high": 0.058823529411764705,
+       "p": 0.003,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0053475935828877,
+       "low": 0.0,
+       "high": 0.016042780748663103,
+       "p": 0.726,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (WV decides)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.267,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.026737967914438502,
+       "low": 0.0053475935828877,
+       "high": 0.053475935828877004,
+       "p": 0.013,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": 0.0004520615390374332,
+       "low": 0.0001932357933823529,
+       "high": 0.000769904749104278,
+       "p": 0.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 17.080374483776275,
+       "low": -15.645769282565674,
+       "high": 56.72345847126432,
+       "p": 0.33,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "mu=0, hints at any level": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.9251336898395722,
+     "FULL": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6844919786096256,
+      "gain": 0.0267379679144385,
+      "cost_usd": 0.000988495243315508,
+      "estimated_cost_usd": 0.0007655551796791443,
+      "gain_per_dollar": {
+       "estimate": 27.049161941090166,
+       "low": 0.0,
+       "high": 62.08057301435502,
+       "p": 0.059,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "WV": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0005364337042780748,
+      "estimated_cost_usd": 0.0005289537593582887,
+      "gain_per_dollar": {
+       "estimate": 9.96878745731389,
+       "low": -39.72240860417446,
+       "high": 63.64674173678226,
+       "p": 0.847,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.03208556149732621,
+       "low": 0.0106951871657754,
+       "high": 0.058823529411764705,
+       "p": 0.003,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0053475935828877,
+       "low": 0.0,
+       "high": 0.016042780748663103,
+       "p": 0.726,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (WV decides)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.267,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.026737967914438502,
+       "low": 0.0053475935828877,
+       "high": 0.053475935828877004,
+       "p": 0.013,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": 0.0004520615390374332,
+       "low": 0.0001932357933823529,
+       "high": 0.000769904749104278,
+       "p": 0.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 17.080374483776275,
+       "low": -15.645769282565674,
+       "high": 56.72345847126432,
+       "p": 0.33,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "both at the frozen mu*": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.93048128342246,
+     "FULL": {
+      "buy_rate": 0.36363636363636365,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6737967914438503,
+      "gain": 0.016042780748663166,
+      "cost_usd": 0.00043875466363636366,
+      "estimated_cost_usd": 0.0003939734310160427,
+      "gain_per_dollar": {
+       "estimate": 36.56435379102712,
+       "low": -13.51294953812971,
+       "high": 98.86810234060596,
+       "p": 0.218,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "WV": {
+      "buy_rate": 0.4117647058823529,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0004706424866310161,
+      "estimated_cost_usd": 0.00044586455294117643,
+      "gain_per_dollar": {
+       "estimate": 11.362326468158868,
+       "low": -38.13344001183283,
+       "high": 63.008427428777956,
+       "p": 0.844,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0,
+       "high": 0.0481283422459893,
+       "p": 0.118,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0,
+       "low": -0.016042780748663103,
+       "high": 0.016042780748663103,
+       "p": 1.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (WV decides)": {
+       "estimate": 0.0,
+       "low": -0.016042780748663103,
+       "high": 0.016042780748663103,
+       "p": 1.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": -3.18878229946524e-05,
+       "low": -8.162577457219251e-05,
+       "high": 1.6383914037433146e-05,
+       "p": 0.18,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 25.202027322868254,
+       "low": -17.18445812070556,
+       "high": 78.82691980716375,
+       "p": 0.236,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "matched spend": {
+     "mu_FULL": 23.14821768897697,
+     "mu_WV": 26.979085892762274,
+     "estimated spend per state (FULL, other)": [
+      0.00039397343101604267,
+      0.0003938082545454545
+     ],
+     "buy rate (FULL, other)": [
+      0.36363636363636365,
+      0.36363636363636365
+     ],
+     "block": {
+      "n_states": 187,
+      "weighted_n": 187.0,
+      "same_first_step": 0.9679144385026738,
+      "FULL": {
+       "buy_rate": 0.36363636363636365,
+       "accuracy_stage0": 0.6577540106951871,
+       "accuracy_after": 0.6737967914438503,
+       "gain": 0.016042780748663166,
+       "cost_usd": 0.00043875466363636366,
+       "estimated_cost_usd": 0.0003939734310160427,
+       "gain_per_dollar": {
+        "estimate": 36.56435379102712,
+        "low": -13.51294953812971,
+        "high": 98.86810234060596,
+        "p": 0.218,
+        "n": 187,
+        "clusters": 187
+       }
+      },
+      "WV": {
+       "buy_rate": 0.36363636363636365,
+       "accuracy_stage0": 0.6470588235294118,
+       "accuracy_after": 0.6577540106951871,
+       "gain": 0.010695187165775333,
+       "cost_usd": 0.0004234162379679144,
+       "estimated_cost_usd": 0.0003938082545454545,
+       "gain_per_dollar": {
+        "estimate": 25.259274932639357,
+        "low": -22.14905481119625,
+        "high": 78.14600008326157,
+        "p": 0.45,
+        "n": 187,
+        "clusters": 187
+       }
+      },
+      "difference": {
+       "accuracy after (own decisions)": {
+        "estimate": 0.016042780748663103,
+        "low": -0.0053475935828877,
+        "high": 0.0427807486631016,
+        "p": 0.231,
+        "n": 187,
+        "clusters": 187
+       },
+       "accuracy at stage 0 (own decisions)": {
+        "estimate": 0.0106951871657754,
+        "low": 0.0,
+        "high": 0.026737967914438502,
+        "p": 0.27,
+        "n": 187,
+        "clusters": 187
+       },
+       "purchase effect (FULL decides)": {
+        "estimate": -0.0053475935828877,
+        "low": -0.016042780748663103,
+        "high": 0.0,
+        "p": 0.742,
+        "n": 187,
+        "clusters": 187
+       },
+       "purchase effect (WV decides)": {
+        "estimate": -0.0053475935828877,
+        "low": -0.016042780748663103,
+        "high": 0.0,
+        "p": 0.742,
+        "n": 187,
+        "clusters": 187
+       },
+       "decision effect on WV's purchase (FULL - WV reading it)": {
+        "estimate": 0.0213903743315508,
+        "low": 0.0053475935828877,
+        "high": 0.0481283422459893,
+        "p": 0.031,
+        "n": 187,
+        "clusters": 187
+       },
+       "decision effect on FULL's purchase (FULL - WV reading it)": {
+        "estimate": 0.0213903743315508,
+        "low": 0.0053475935828877,
+        "high": 0.0481283422459893,
+        "p": 0.031,
+        "n": 187,
+        "clusters": 187
+       },
+       "cost_usd": {
+        "estimate": 1.53384256684492e-05,
+        "low": -8.96923756684492e-06,
+        "high": 5.244527141711227e-05,
+        "p": 0.368,
+        "n": 187,
+        "clusters": 187
+       },
+       "gain per dollar": {
+        "estimate": 11.305078858387766,
+        "low": -29.25155627533186,
+        "high": 58.148068018747296,
+        "p": 0.677,
+        "n": 187,
+        "clusters": 187
+       }
+      }
+     }
+    },
+    "realized arms only, mu=0": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.9251336898395722,
+     "FULL": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6844919786096256,
+      "gain": 0.0267379679144385,
+      "cost_usd": 0.000988495243315508,
+      "estimated_cost_usd": 0.0007655551796791443,
+      "gain_per_dollar": {
+       "estimate": 27.049161941090166,
+       "low": 0.0,
+       "high": 62.08057301435502,
+       "p": 0.059,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "WV": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0005364337042780748,
+      "estimated_cost_usd": 0.0005289537593582887,
+      "gain_per_dollar": {
+       "estimate": 9.96878745731389,
+       "low": -39.72240860417446,
+       "high": 63.64674173678226,
+       "p": 0.847,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.03208556149732621,
+       "low": 0.0106951871657754,
+       "high": 0.058823529411764705,
+       "p": 0.003,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0053475935828877,
+       "low": 0.0,
+       "high": 0.016042780748663103,
+       "p": 0.726,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (WV decides)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.267,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.026737967914438502,
+       "low": 0.0053475935828877,
+       "high": 0.053475935828877004,
+       "p": 0.013,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": 0.0004520615390374332,
+       "low": 0.0001932357933823529,
+       "high": 0.000769904749104278,
+       "p": 0.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 17.080374483776275,
+       "low": -15.645769282565674,
+       "high": 56.72345847126432,
+       "p": 0.33,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "realized arms only, mu*": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.93048128342246,
+     "FULL": {
+      "buy_rate": 0.36363636363636365,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6737967914438503,
+      "gain": 0.016042780748663166,
+      "cost_usd": 0.00043875466363636366,
+      "estimated_cost_usd": 0.0003939734310160427,
+      "gain_per_dollar": {
+       "estimate": 36.56435379102712,
+       "low": -13.51294953812971,
+       "high": 98.86810234060596,
+       "p": 0.218,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "WV": {
+      "buy_rate": 0.4117647058823529,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0004706424866310161,
+      "estimated_cost_usd": 0.00044586455294117643,
+      "gain_per_dollar": {
+       "estimate": 11.362326468158868,
+       "low": -38.13344001183283,
+       "high": 63.008427428777956,
+       "p": 0.844,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0,
+       "high": 0.0481283422459893,
+       "p": 0.118,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0,
+       "low": -0.016042780748663103,
+       "high": 0.016042780748663103,
+       "p": 1.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (WV decides)": {
+       "estimate": 0.0,
+       "low": -0.016042780748663103,
+       "high": 0.016042780748663103,
+       "p": 1.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": -3.18878229946524e-05,
+       "low": -8.162577457219251e-05,
+       "high": 1.6383914037433146e-05,
+       "p": 0.18,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 25.202027322868254,
+       "low": -17.18445812070556,
+       "high": 78.82691980716375,
+       "p": 0.236,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "mu=0, states where the recorded menu is also the other model's own": {
+     "n_states": 131,
+     "weighted_n": 131.0,
+     "same_first_step": 0.9465648854961832,
+     "FULL": {
+      "buy_rate": 0.32061068702290074,
+      "accuracy_stage0": 0.7557251908396947,
+      "accuracy_after": 0.7786259541984732,
+      "gain": 0.022900763358778553,
+      "cost_usd": 0.0005741984419847328,
+      "estimated_cost_usd": 0.00046864343816793887,
+      "gain_per_dollar": {
+       "estimate": 39.883012011703656,
+       "low": 0.0,
+       "high": 101.83507429899075,
+       "p": 0.116,
+       "n": 131,
+       "clusters": 131
+      }
+     },
+     "WV": {
+      "buy_rate": 0.32061068702290074,
+      "accuracy_stage0": 0.7557251908396947,
+      "accuracy_after": 0.7557251908396947,
+      "gain": 0.0,
+      "cost_usd": 0.0003749866076335877,
+      "estimated_cost_usd": 0.00038276019389312974,
+      "gain_per_dollar": {
+       "estimate": 0.0,
+       "low": -63.11374883620216,
+       "high": 64.50630625254581,
+       "p": 1.0,
+       "n": 131,
+       "clusters": 131
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.022900763358778626,
+       "low": 0.0,
+       "high": 0.05343511450381679,
+       "p": 0.094,
+       "n": 131,
+       "clusters": 131
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 131,
+       "clusters": 131
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.007633587786259542,
+       "low": 0.0,
+       "high": 0.022900763358778626,
+       "p": 0.727,
+       "n": 131,
+       "clusters": 131
+      },
+      "purchase effect (WV decides)": {
+       "estimate": 0.007633587786259542,
+       "low": 0.0,
+       "high": 0.022900763358778626,
+       "p": 0.727,
+       "n": 131,
+       "clusters": 131
+      },
+      "decision effect on WV's purchase (FULL - WV reading it)": {
+       "estimate": 0.015267175572519083,
+       "low": 0.0,
+       "high": 0.03816793893129771,
+       "p": 0.266,
+       "n": 131,
+       "clusters": 131
+      },
+      "decision effect on FULL's purchase (FULL - WV reading it)": {
+       "estimate": 0.015267175572519083,
+       "low": 0.0,
+       "high": 0.03816793893129771,
+       "p": 0.266,
+       "n": 131,
+       "clusters": 131
+      },
+      "cost_usd": {
+       "estimate": 0.00019921183435114503,
+       "low": 3.656127196564886e-05,
+       "high": 0.0003971287366603052,
+       "p": 0.011,
+       "n": 131,
+       "clusters": 131
+      },
+      "gain per dollar": {
+       "estimate": 39.883012011703656,
+       "low": -6.4955910705624085,
+       "high": 103.33923323040685,
+       "p": 0.136,
+       "n": 131,
+       "clusters": 131
+      }
+     }
+    },
+    "own menu states": 131,
+    "disagreements at mu=0 (accuracy after, by who bought and who decides)": {
+     "FULL buys diversify / WV buys tool_alt": {
+      "states": 7,
+      "weighted": 7,
+      "FULL's purchase, FULL decides": 0.42857142857142855,
+      "WV's purchase, FULL decides": 0.42857142857142855,
+      "FULL's purchase, WV decides": 0.42857142857142855,
+      "WV's purchase, WV decides": 0.2857142857142857
+     },
+     "FULL buys judge / WV buys tool_alt": {
+      "states": 6,
+      "weighted": 6,
+      "FULL's purchase, FULL decides": 0.6666666666666666,
+      "WV's purchase, FULL decides": 0.5,
+      "FULL's purchase, WV decides": 0.6666666666666666,
+      "WV's purchase, WV decides": 0.5
+     },
+     "FULL buys tool_alt / WV buys diversify": {
+      "states": 1,
+      "weighted": 1,
+      "FULL's purchase, FULL decides": 0.0,
+      "WV's purchase, FULL decides": 0.0,
+      "FULL's purchase, WV decides": 0.0,
+      "WV's purchase, WV decides": 0.0
+     }
+    },
+    "disagreements at mu* (accuracy after, by who bought and who decides)": {
+     "FULL buys nothing / WV buys tool_alt": {
+      "states": 11,
+      "weighted": 11,
+      "FULL's purchase, FULL decides": 0.45454545454545453,
+      "WV's purchase, FULL decides": 0.45454545454545453,
+      "FULL's purchase, WV decides": 0.45454545454545453,
+      "WV's purchase, WV decides": 0.45454545454545453
+     },
+     "FULL buys tool_alt / WV buys nothing": {
+      "states": 2,
+      "weighted": 2,
+      "FULL's purchase, FULL decides": 0.0,
+      "WV's purchase, FULL decides": 0.0,
+      "FULL's purchase, WV decides": 0.0,
+      "WV's purchase, WV decides": 0.0
+     }
+    }
+   },
+   "FULL vs P2": {
+    "mu=0 (each model's first purchase)": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.9251336898395722,
+     "FULL": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6844919786096256,
+      "gain": 0.0267379679144385,
+      "cost_usd": 0.000988495243315508,
+      "estimated_cost_usd": 0.0007655551796791443,
+      "gain_per_dollar": {
+       "estimate": 27.049161941090166,
+       "low": 0.0,
+       "high": 62.08057301435502,
+       "p": 0.059,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "P2": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0005364337042780748,
+      "estimated_cost_usd": 0.0005289537593582887,
+      "gain_per_dollar": {
+       "estimate": 9.96878745731389,
+       "low": -39.72240860417446,
+       "high": 63.64674173678226,
+       "p": 0.847,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.03208556149732621,
+       "low": 0.0106951871657754,
+       "high": 0.058823529411764705,
+       "p": 0.003,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0053475935828877,
+       "low": 0.0,
+       "high": 0.016042780748663103,
+       "p": 0.726,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.267,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": 0.026737967914438502,
+       "low": 0.0053475935828877,
+       "high": 0.053475935828877004,
+       "p": 0.013,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": 0.0004520615390374332,
+       "low": 0.0001932357933823529,
+       "high": 0.000769904749104278,
+       "p": 0.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 17.080374483776275,
+       "low": -15.645769282565674,
+       "high": 56.72345847126432,
+       "p": 0.33,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "mu=0, hints at any level": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.9251336898395722,
+     "FULL": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6844919786096256,
+      "gain": 0.0267379679144385,
+      "cost_usd": 0.000988495243315508,
+      "estimated_cost_usd": 0.0007655551796791443,
+      "gain_per_dollar": {
+       "estimate": 27.049161941090166,
+       "low": 0.0,
+       "high": 62.08057301435502,
+       "p": 0.059,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "P2": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0005364337042780748,
+      "estimated_cost_usd": 0.0005289537593582887,
+      "gain_per_dollar": {
+       "estimate": 9.96878745731389,
+       "low": -39.72240860417446,
+       "high": 63.64674173678226,
+       "p": 0.847,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.03208556149732621,
+       "low": 0.0106951871657754,
+       "high": 0.058823529411764705,
+       "p": 0.003,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0053475935828877,
+       "low": 0.0,
+       "high": 0.016042780748663103,
+       "p": 0.726,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.267,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": 0.026737967914438502,
+       "low": 0.0053475935828877,
+       "high": 0.053475935828877004,
+       "p": 0.013,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": 0.0004520615390374332,
+       "low": 0.0001932357933823529,
+       "high": 0.000769904749104278,
+       "p": 0.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 17.080374483776275,
+       "low": -15.645769282565674,
+       "high": 56.72345847126432,
+       "p": 0.33,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "both at the frozen mu*": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.93048128342246,
+     "FULL": {
+      "buy_rate": 0.36363636363636365,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6737967914438503,
+      "gain": 0.016042780748663166,
+      "cost_usd": 0.00043875466363636366,
+      "estimated_cost_usd": 0.0003939734310160427,
+      "gain_per_dollar": {
+       "estimate": 36.56435379102712,
+       "low": -13.51294953812971,
+       "high": 98.86810234060596,
+       "p": 0.218,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "P2": {
+      "buy_rate": 0.4117647058823529,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6577540106951871,
+      "gain": 0.010695187165775333,
+      "cost_usd": 0.00045469889518716573,
+      "estimated_cost_usd": 0.0004457558117647059,
+      "gain_per_dollar": {
+       "estimate": 23.521471635362094,
+       "low": -31.417782218404014,
+       "high": 84.18753031886668,
+       "p": 0.52,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.016042780748663103,
+       "low": -0.0106951871657754,
+       "high": 0.0481283422459893,
+       "p": 0.328,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.0053475935828877,
+       "low": -0.026737967914438502,
+       "high": 0.0106951871657754,
+       "p": 0.764,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": -0.0053475935828877,
+       "low": -0.026737967914438502,
+       "high": 0.0106951871657754,
+       "p": 0.764,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": -1.5944231550802134e-05,
+       "low": -4.957526827540107e-05,
+       "high": 2.5916515628342206e-05,
+       "p": 0.366,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 13.04288215566503,
+       "low": -38.2246566827751,
+       "high": 71.56378567136322,
+       "p": 0.55,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "matched spend": {
+     "mu_FULL": 23.14821768897697,
+     "mu_P2": 29.139314065158896,
+     "estimated spend per state (FULL, other)": [
+      0.00039397343101604267,
+      0.0003939197486631015
+     ],
+     "buy rate (FULL, other)": [
+      0.36363636363636365,
+      0.36363636363636365
+     ],
+     "block": {
+      "n_states": 187,
+      "weighted_n": 187.0,
+      "same_first_step": 0.9786096256684492,
+      "FULL": {
+       "buy_rate": 0.36363636363636365,
+       "accuracy_stage0": 0.6577540106951871,
+       "accuracy_after": 0.6737967914438503,
+       "gain": 0.016042780748663166,
+       "cost_usd": 0.00043875466363636366,
+       "estimated_cost_usd": 0.0003939734310160427,
+       "gain_per_dollar": {
+        "estimate": 36.56435379102712,
+        "low": -13.51294953812971,
+        "high": 98.86810234060596,
+        "p": 0.218,
+        "n": 187,
+        "clusters": 187
+       }
+      },
+      "P2": {
+       "buy_rate": 0.36363636363636365,
+       "accuracy_stage0": 0.6470588235294118,
+       "accuracy_after": 0.6577540106951871,
+       "gain": 0.010695187165775333,
+       "cost_usd": 0.0004270649101604277,
+       "estimated_cost_usd": 0.0003939197486631015,
+       "gain_per_dollar": {
+        "estimate": 25.043469766124623,
+        "low": -22.140327000441,
+        "high": 77.99678752512776,
+        "p": 0.45,
+        "n": 187,
+        "clusters": 187
+       }
+      },
+      "difference": {
+       "accuracy after (own decisions)": {
+        "estimate": 0.016042780748663103,
+        "low": -0.0053475935828877,
+        "high": 0.0427807486631016,
+        "p": 0.231,
+        "n": 187,
+        "clusters": 187
+       },
+       "accuracy at stage 0 (own decisions)": {
+        "estimate": 0.0106951871657754,
+        "low": 0.0,
+        "high": 0.026737967914438502,
+        "p": 0.27,
+        "n": 187,
+        "clusters": 187
+       },
+       "purchase effect (FULL decides)": {
+        "estimate": -0.0053475935828877,
+        "low": -0.016042780748663103,
+        "high": 0.0,
+        "p": 0.742,
+        "n": 187,
+        "clusters": 187
+       },
+       "purchase effect (P2 decides)": {
+        "estimate": -0.0053475935828877,
+        "low": -0.016042780748663103,
+        "high": 0.0,
+        "p": 0.742,
+        "n": 187,
+        "clusters": 187
+       },
+       "decision effect on P2's purchase (FULL - P2 reading it)": {
+        "estimate": 0.0213903743315508,
+        "low": 0.0053475935828877,
+        "high": 0.0481283422459893,
+        "p": 0.031,
+        "n": 187,
+        "clusters": 187
+       },
+       "decision effect on FULL's purchase (FULL - P2 reading it)": {
+        "estimate": 0.0213903743315508,
+        "low": 0.0053475935828877,
+        "high": 0.0481283422459893,
+        "p": 0.031,
+        "n": 187,
+        "clusters": 187
+       },
+       "cost_usd": {
+        "estimate": 1.168975347593583e-05,
+        "low": -1.0021273796791442e-05,
+        "high": 4.6146835828877005e-05,
+        "p": 0.588,
+        "n": 187,
+        "clusters": 187
+       },
+       "gain per dollar": {
+        "estimate": 11.5208840249025,
+        "low": -28.72010060635906,
+        "high": 58.54078466253155,
+        "p": 0.627,
+        "n": 187,
+        "clusters": 187
+       }
+      }
+     }
+    },
+    "realized arms only, mu=0": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.9251336898395722,
+     "FULL": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6844919786096256,
+      "gain": 0.0267379679144385,
+      "cost_usd": 0.000988495243315508,
+      "estimated_cost_usd": 0.0007655551796791443,
+      "gain_per_dollar": {
+       "estimate": 27.049161941090166,
+       "low": 0.0,
+       "high": 62.08057301435502,
+       "p": 0.059,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "P2": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0005364337042780748,
+      "estimated_cost_usd": 0.0005289537593582887,
+      "gain_per_dollar": {
+       "estimate": 9.96878745731389,
+       "low": -39.72240860417446,
+       "high": 63.64674173678226,
+       "p": 0.847,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.03208556149732621,
+       "low": 0.0106951871657754,
+       "high": 0.058823529411764705,
+       "p": 0.003,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0053475935828877,
+       "low": 0.0,
+       "high": 0.016042780748663103,
+       "p": 0.726,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.267,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": 0.026737967914438502,
+       "low": 0.0053475935828877,
+       "high": 0.053475935828877004,
+       "p": 0.013,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": 0.0004520615390374332,
+       "low": 0.0001932357933823529,
+       "high": 0.000769904749104278,
+       "p": 0.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 17.080374483776275,
+       "low": -15.645769282565674,
+       "high": 56.72345847126432,
+       "p": 0.33,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "realized arms only, mu*": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.93048128342246,
+     "FULL": {
+      "buy_rate": 0.36363636363636365,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6737967914438503,
+      "gain": 0.016042780748663166,
+      "cost_usd": 0.00043875466363636366,
+      "estimated_cost_usd": 0.0003939734310160427,
+      "gain_per_dollar": {
+       "estimate": 36.56435379102712,
+       "low": -13.51294953812971,
+       "high": 98.86810234060596,
+       "p": 0.218,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "P2": {
+      "buy_rate": 0.4117647058823529,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6577540106951871,
+      "gain": 0.010695187165775333,
+      "cost_usd": 0.00045469889518716573,
+      "estimated_cost_usd": 0.0004457558117647059,
+      "gain_per_dollar": {
+       "estimate": 23.521471635362094,
+       "low": -31.417782218404014,
+       "high": 84.18753031886668,
+       "p": 0.52,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.016042780748663103,
+       "low": -0.0106951871657754,
+       "high": 0.0481283422459893,
+       "p": 0.328,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": -0.0053475935828877,
+       "low": -0.026737967914438502,
+       "high": 0.0106951871657754,
+       "p": 0.764,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": -0.0053475935828877,
+       "low": -0.026737967914438502,
+       "high": 0.0106951871657754,
+       "p": 0.764,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": -1.5944231550802134e-05,
+       "low": -4.957526827540107e-05,
+       "high": 2.5916515628342206e-05,
+       "p": 0.366,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 13.04288215566503,
+       "low": -38.2246566827751,
+       "high": 71.56378567136322,
+       "p": 0.55,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "mu=0, states where the recorded menu is also the other model's own": {
+     "n_states": 131,
+     "weighted_n": 131.0,
+     "same_first_step": 0.9465648854961832,
+     "FULL": {
+      "buy_rate": 0.32061068702290074,
+      "accuracy_stage0": 0.7557251908396947,
+      "accuracy_after": 0.7786259541984732,
+      "gain": 0.022900763358778553,
+      "cost_usd": 0.0005741984419847328,
+      "estimated_cost_usd": 0.00046864343816793887,
+      "gain_per_dollar": {
+       "estimate": 39.883012011703656,
+       "low": 0.0,
+       "high": 101.83507429899075,
+       "p": 0.116,
+       "n": 131,
+       "clusters": 131
+      }
+     },
+     "P2": {
+      "buy_rate": 0.32061068702290074,
+      "accuracy_stage0": 0.7557251908396947,
+      "accuracy_after": 0.7557251908396947,
+      "gain": 0.0,
+      "cost_usd": 0.0003749866076335877,
+      "estimated_cost_usd": 0.00038276019389312974,
+      "gain_per_dollar": {
+       "estimate": 0.0,
+       "low": -63.11374883620216,
+       "high": 64.50630625254581,
+       "p": 1.0,
+       "n": 131,
+       "clusters": 131
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.022900763358778626,
+       "low": 0.0,
+       "high": 0.05343511450381679,
+       "p": 0.094,
+       "n": 131,
+       "clusters": 131
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0,
+       "low": 0.0,
+       "high": 0.0,
+       "p": 1.0,
+       "n": 131,
+       "clusters": 131
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.007633587786259542,
+       "low": 0.0,
+       "high": 0.022900763358778626,
+       "p": 0.727,
+       "n": 131,
+       "clusters": 131
+      },
+      "purchase effect (P2 decides)": {
+       "estimate": 0.007633587786259542,
+       "low": 0.0,
+       "high": 0.022900763358778626,
+       "p": 0.727,
+       "n": 131,
+       "clusters": 131
+      },
+      "decision effect on P2's purchase (FULL - P2 reading it)": {
+       "estimate": 0.015267175572519083,
+       "low": 0.0,
+       "high": 0.03816793893129771,
+       "p": 0.266,
+       "n": 131,
+       "clusters": 131
+      },
+      "decision effect on FULL's purchase (FULL - P2 reading it)": {
+       "estimate": 0.015267175572519083,
+       "low": 0.0,
+       "high": 0.03816793893129771,
+       "p": 0.266,
+       "n": 131,
+       "clusters": 131
+      },
+      "cost_usd": {
+       "estimate": 0.00019921183435114503,
+       "low": 3.656127196564886e-05,
+       "high": 0.0003971287366603052,
+       "p": 0.011,
+       "n": 131,
+       "clusters": 131
+      },
+      "gain per dollar": {
+       "estimate": 39.883012011703656,
+       "low": -6.4955910705624085,
+       "high": 103.33923323040685,
+       "p": 0.136,
+       "n": 131,
+       "clusters": 131
+      }
+     }
+    },
+    "own menu states": 131,
+    "disagreements at mu=0 (accuracy after, by who bought and who decides)": {
+     "FULL buys diversify / P2 buys tool_alt": {
+      "states": 7,
+      "weighted": 7,
+      "FULL's purchase, FULL decides": 0.42857142857142855,
+      "P2's purchase, FULL decides": 0.42857142857142855,
+      "FULL's purchase, P2 decides": 0.42857142857142855,
+      "P2's purchase, P2 decides": 0.2857142857142857
+     },
+     "FULL buys judge / P2 buys tool_alt": {
+      "states": 6,
+      "weighted": 6,
+      "FULL's purchase, FULL decides": 0.6666666666666666,
+      "P2's purchase, FULL decides": 0.5,
+      "FULL's purchase, P2 decides": 0.6666666666666666,
+      "P2's purchase, P2 decides": 0.5
+     },
+     "FULL buys tool_alt / P2 buys diversify": {
+      "states": 1,
+      "weighted": 1,
+      "FULL's purchase, FULL decides": 0.0,
+      "P2's purchase, FULL decides": 0.0,
+      "FULL's purchase, P2 decides": 0.0,
+      "P2's purchase, P2 decides": 0.0
+     }
+    },
+    "disagreements at mu* (accuracy after, by who bought and who decides)": {
+     "FULL buys nothing / P2 buys tool_alt": {
+      "states": 11,
+      "weighted": 11,
+      "FULL's purchase, FULL decides": 0.45454545454545453,
+      "P2's purchase, FULL decides": 0.5454545454545454,
+      "FULL's purchase, P2 decides": 0.45454545454545453,
+      "P2's purchase, P2 decides": 0.5454545454545454
+     },
+     "FULL buys tool_alt / P2 buys nothing": {
+      "states": 2,
+      "weighted": 2,
+      "FULL's purchase, FULL decides": 0.0,
+      "P2's purchase, FULL decides": 0.0,
+      "FULL's purchase, P2 decides": 0.0,
+      "P2's purchase, P2 decides": 0.0
+     }
+    }
+   },
+   "FULL vs WVk (robustness: marginal collision rate)": {
+    "kappa": 0.05626438212430041,
+    "mu=0 (each model's first purchase)": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.9251336898395722,
+     "FULL": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6844919786096256,
+      "gain": 0.0267379679144385,
+      "cost_usd": 0.000988495243315508,
+      "estimated_cost_usd": 0.0007655551796791443,
+      "gain_per_dollar": {
+       "estimate": 27.049161941090166,
+       "low": 0.0,
+       "high": 62.08057301435502,
+       "p": 0.059,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "WVk": {
+      "buy_rate": 0.46524064171123,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0005364337042780748,
+      "estimated_cost_usd": 0.0005289537593582887,
+      "gain_per_dollar": {
+       "estimate": 9.96878745731389,
+       "low": -39.72240860417446,
+       "high": 63.64674173678226,
+       "p": 0.847,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.03208556149732621,
+       "low": 0.0106951871657754,
+       "high": 0.058823529411764705,
+       "p": 0.003,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0053475935828877,
+       "low": 0.0,
+       "high": 0.016042780748663103,
+       "p": 0.726,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (WVk decides)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.267,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on WVk's purchase (FULL - WVk reading it)": {
+       "estimate": 0.026737967914438502,
+       "low": 0.0053475935828877,
+       "high": 0.053475935828877004,
+       "p": 0.013,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - WVk reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": 0.0004520615390374332,
+       "low": 0.0001932357933823529,
+       "high": 0.000769904749104278,
+       "p": 0.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 17.080374483776275,
+       "low": -15.645769282565674,
+       "high": 56.72345847126432,
+       "p": 0.33,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    },
+    "both at the frozen mu*": {
+     "n_states": 187,
+     "weighted_n": 187.0,
+     "same_first_step": 0.93048128342246,
+     "FULL": {
+      "buy_rate": 0.36363636363636365,
+      "accuracy_stage0": 0.6577540106951871,
+      "accuracy_after": 0.6737967914438503,
+      "gain": 0.016042780748663166,
+      "cost_usd": 0.00043875466363636366,
+      "estimated_cost_usd": 0.0003939734310160427,
+      "gain_per_dollar": {
+       "estimate": 36.56435379102712,
+       "low": -13.51294953812971,
+       "high": 98.86810234060596,
+       "p": 0.218,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "WVk": {
+      "buy_rate": 0.4117647058823529,
+      "accuracy_stage0": 0.6470588235294118,
+      "accuracy_after": 0.6524064171122995,
+      "gain": 0.005347593582887722,
+      "cost_usd": 0.0004706424866310161,
+      "estimated_cost_usd": 0.00044586455294117643,
+      "gain_per_dollar": {
+       "estimate": 11.362326468158868,
+       "low": -38.13344001183283,
+       "high": 63.008427428777956,
+       "p": 0.844,
+       "n": 187,
+       "clusters": 187
+      }
+     },
+     "difference": {
+      "accuracy after (own decisions)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0,
+       "high": 0.0481283422459893,
+       "p": 0.118,
+       "n": 187,
+       "clusters": 187
+      },
+      "accuracy at stage 0 (own decisions)": {
+       "estimate": 0.0106951871657754,
+       "low": 0.0,
+       "high": 0.026737967914438502,
+       "p": 0.27,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (FULL decides)": {
+       "estimate": 0.0,
+       "low": -0.016042780748663103,
+       "high": 0.016042780748663103,
+       "p": 1.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "purchase effect (WVk decides)": {
+       "estimate": 0.0,
+       "low": -0.016042780748663103,
+       "high": 0.016042780748663103,
+       "p": 1.0,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on WVk's purchase (FULL - WVk reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "decision effect on FULL's purchase (FULL - WVk reading it)": {
+       "estimate": 0.0213903743315508,
+       "low": 0.0053475935828877,
+       "high": 0.0481283422459893,
+       "p": 0.031,
+       "n": 187,
+       "clusters": 187
+      },
+      "cost_usd": {
+       "estimate": -3.18878229946524e-05,
+       "low": -8.162577457219251e-05,
+       "high": 1.6383914037433146e-05,
+       "p": 0.18,
+       "n": 187,
+       "clusters": 187
+      },
+      "gain per dollar": {
+       "estimate": 25.202027322868254,
+       "low": -17.18445812070556,
+       "high": 78.82691980716375,
+       "p": 0.236,
+       "n": 187,
+       "clusters": 187
+      }
+     }
+    }
+   }
+  },
+  "per_model": {
+   "FULL": {
+    "mu=0": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.46524064171123,
+     "accuracy_stage0": 0.6577540106951871,
+     "accuracy_after": 0.6844919786096256,
+     "cost_usd": 0.000988495243315508,
+     "gain_per_dollar": 27.049161941090166
+    },
+    "mu*": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.36363636363636365,
+     "accuracy_stage0": 0.6577540106951871,
+     "accuracy_after": 0.6737967914438503,
+     "cost_usd": 0.00043875466363636366,
+     "gain_per_dollar": 36.56435379102712
+    }
+   },
+   "WV": {
+    "mu=0": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.46524064171123,
+     "accuracy_stage0": 0.6470588235294118,
+     "accuracy_after": 0.6524064171122995,
+     "cost_usd": 0.0005364337042780748,
+     "gain_per_dollar": 9.96878745731389
+    },
+    "mu*": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.4117647058823529,
+     "accuracy_stage0": 0.6470588235294118,
+     "accuracy_after": 0.6524064171122995,
+     "cost_usd": 0.0004706424866310161,
+     "gain_per_dollar": 11.362326468158868
+    }
+   },
+   "P2": {
+    "mu=0": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.46524064171123,
+     "accuracy_stage0": 0.6470588235294118,
+     "accuracy_after": 0.6524064171122995,
+     "cost_usd": 0.0005364337042780748,
+     "gain_per_dollar": 9.96878745731389
+    },
+    "mu*": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.4117647058823529,
+     "accuracy_stage0": 0.6470588235294118,
+     "accuracy_after": 0.6577540106951871,
+     "cost_usd": 0.00045469889518716573,
+     "gain_per_dollar": 23.521471635362094
+    }
+   },
+   "WVk": {
+    "mu=0": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.46524064171123,
+     "accuracy_stage0": 0.6470588235294118,
+     "accuracy_after": 0.6524064171122995,
+     "cost_usd": 0.0005364337042780748,
+     "gain_per_dollar": 9.96878745731389
+    },
+    "mu*": {
+     "realized_states": 187,
+     "unrealized_states": 0,
+     "buy_rate": 0.4117647058823529,
+     "accuracy_stage0": 0.6470588235294118,
+     "accuracy_after": 0.6524064171122995,
+     "cost_usd": 0.0004706424866310161,
+     "gain_per_dollar": 11.362326468158868
+    }
+   }
+  },
+  "calibration": {
+   "sample": {
+    "n": 561,
+    "FULL": {
+     "mean_predicted": 0.017392356716595465,
+     "mean_realized": {
+      "estimate": 0.026737967914438502,
+      "low": 0.0071301247771836,
+      "high": 0.049910873440285206,
+      "p": 0.012,
+      "n": 561,
+      "clusters": 187
+     },
+     "realized_over_predicted": 1.5373401287776962
+    },
+    "WV": {
+     "mean_predicted": 0.050686270066858344,
+     "mean_realized": {
+      "estimate": 0.0338680926916221,
+      "low": 0.008912655971479501,
+      "high": 0.062388591800356503,
+      "p": 0.01,
+      "n": 561,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.6681906687343137
+    },
+    "P2": {
+     "mean_predicted": 0.05003755737682276,
+     "mean_realized": {
+      "estimate": 0.0338680926916221,
+      "low": 0.008912655971479501,
+      "high": 0.062388591800356503,
+      "p": 0.01,
+      "n": 561,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.6768534370406678
+    }
+   },
+   "tool_alt": {
+    "n": 187,
+    "FULL": {
+     "mean_predicted": 0.025252863543956318,
+     "mean_realized": {
+      "estimate": 0.0213903743315508,
+      "low": -0.0053475935828877,
+      "high": 0.053475935828877004,
+      "p": 0.191,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.8470474761928568
+    },
+    "WV": {
+     "mean_predicted": 0.05089376781108141,
+     "mean_realized": {
+      "estimate": 0.0053475935828877,
+      "low": -0.0213903743315508,
+      "high": 0.03208556149732621,
+      "p": 0.847,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.10507364286209
+    },
+    "P2": {
+     "mean_predicted": 0.05071676784512244,
+     "mean_realized": {
+      "estimate": 0.0053475935828877,
+      "low": -0.0213903743315508,
+      "high": 0.03208556149732621,
+      "p": 0.847,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.10544034665651494
+    }
+   },
+   "diversify": {
+    "n": 187,
+    "FULL": {
+     "mean_predicted": 0.04382087457276871,
+     "mean_realized": {
+      "estimate": 0.03208556149732621,
+      "low": -0.0106951871657754,
+      "high": 0.0748663101604278,
+      "p": 0.172,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.7321981090095565
+    },
+    "WV": {
+     "mean_predicted": 0.08683836654303362,
+     "mean_realized": {
+      "estimate": 0.0427807486631016,
+      "low": 0.0,
+      "high": 0.09090909090909091,
+      "p": 0.065,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.49264801223432936
+    },
+    "P2": {
+     "mean_predicted": 0.0869379155350085,
+     "mean_realized": {
+      "estimate": 0.0427807486631016,
+      "low": 0.0,
+      "high": 0.09090909090909091,
+      "p": 0.065,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.4920839014811033
+    }
+   },
+   "review": {
+    "n": 187,
+    "FULL": {
+     "mean_predicted": 0.019034200498362727,
+     "mean_realized": {
+      "estimate": 0.03208556149732621,
+      "low": 0.0053475935828877,
+      "high": 0.06417112299465241,
+      "p": 0.037,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 1.6856794957101626
+    },
+    "WV": {
+     "mean_predicted": 0.030677596271966836,
+     "mean_realized": {
+      "estimate": 0.03208556149732621,
+      "low": 0.0053475935828877,
+      "high": 0.06417112299465241,
+      "p": 0.04,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 1.0458955523398021
+    },
+    "P2": {
+     "mean_predicted": 0.030835541662281078,
+     "mean_realized": {
+      "estimate": 0.03208556149732621,
+      "low": 0.0053475935828877,
+      "high": 0.06417112299465241,
+      "p": 0.04,
+      "n": 187,
+      "clusters": 187
+     },
+     "realized_over_predicted": 1.0405382804276855
+    }
+   },
+   "judge": {
+    "n": 80,
+    "FULL": {
+     "mean_predicted": 0.11690793884594128,
+     "mean_realized": {
+      "estimate": 0.0875,
+      "low": 0.0125,
+      "high": 0.1625,
+      "p": 0.041,
+      "n": 80,
+      "clusters": 80
+     },
+     "realized_over_predicted": 0.7484521655565717
+    },
+    "WV": {
+     "mean_predicted": 0.18786960162595742,
+     "mean_realized": {
+      "estimate": 0.1125,
+      "low": 0.025,
+      "high": 0.2,
+      "p": 0.009,
+      "n": 80,
+      "clusters": 80
+     },
+     "realized_over_predicted": 0.5988196016084818
+    },
+    "P2": {
+     "mean_predicted": 0.19039383688903017,
+     "mean_realized": {
+      "estimate": 0.1125,
+      "low": 0.025,
+      "high": 0.2,
+      "p": 0.009,
+      "n": 80,
+      "clusters": 80
+     },
+     "realized_over_predicted": 0.5908804709134041
+    }
+   },
+   "coach (right tutor, any level; as S9)": {
+    "n": 112,
+    "FULL": {
+     "mean_predicted": 0.009059875266820491,
+     "mean_realized": {
+      "estimate": 0.044642857142857144,
+      "low": 0.0,
+      "high": 0.10084226351090894,
+      "p": 0.097,
+      "n": 112,
+      "clusters": 72
+     },
+     "realized_over_predicted": 4.927535515455753
+    },
+    "WV": {
+     "mean_predicted": 0.03478169320466514,
+     "mean_realized": {
+      "estimate": -0.008928571428571428,
+      "low": -0.06363636363636363,
+      "high": 0.043478260869565216,
+      "p": 0.857,
+      "n": 112,
+      "clusters": 72
+     },
+     "realized_over_predicted": -0.2567031850931821
+    },
+    "P2": {
+     "mean_predicted": 0.03348825524095391,
+     "mean_realized": {
+      "estimate": -0.008928571428571428,
+      "low": -0.06363636363636363,
+      "high": 0.043478260869565216,
+      "p": 0.857,
+      "n": 112,
+      "clusters": 72
+     },
+     "realized_over_predicted": -0.26661799381092804
+    }
+   },
+   "coach (deployed level, any tutor)": {
+    "n": 120,
+    "FULL": {
+     "mean_predicted": 0.012395188710242875,
+     "mean_realized": {
+      "estimate": 0.041666666666666664,
+      "low": -0.00893262987012987,
+      "high": 0.1092436974789916,
+      "p": 0.215,
+      "n": 120,
+      "clusters": 79
+     },
+     "realized_over_predicted": 3.3615193476025937
+    },
+    "WV": {
+     "mean_predicted": 0.04068443916429895,
+     "mean_realized": {
+      "estimate": -0.03333333333333333,
+      "low": -0.10281985175636481,
+      "high": 0.031752380952380914,
+      "p": 0.369,
+      "n": 120,
+      "clusters": 79
+     },
+     "realized_over_predicted": -0.8193140674428592
+    },
+    "P2": {
+     "mean_predicted": 0.039340336528632384,
+     "mean_realized": {
+      "estimate": -0.03333333333333333,
+      "low": -0.10281985175636481,
+      "high": 0.031752380952380914,
+      "p": 0.369,
+      "n": 120,
+      "clusters": 79
+     },
+     "realized_over_predicted": -0.8473067664043219
+    }
+   },
+   "every deployed first-step action (pooled)": {
+    "n": 1322,
+    "FULL": {
+     "mean_predicted": 0.02804338456273518,
+     "mean_realized": {
+      "estimate": 0.03252647503782148,
+      "low": 0.011130898524498887,
+      "high": 0.05842915785126056,
+      "p": 0.002,
+      "n": 1322,
+      "clusters": 187
+     },
+     "realized_over_predicted": 1.1598626751010488
+    },
+    "WV": {
+     "mean_predicted": 0.060392827507093266,
+     "mean_realized": {
+      "estimate": 0.029500756429652043,
+      "low": 0.005286511790206389,
+      "high": 0.0566065896930442,
+      "p": 0.018,
+      "n": 1322,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.4884811267726638
+    },
+    "P2": {
+     "mean_predicted": 0.060159674058915966,
+     "mean_realized": {
+      "estimate": 0.029500756429652043,
+      "low": 0.005286511790206389,
+      "high": 0.0566065896930442,
+      "p": 0.018,
+      "n": 1322,
+      "clusters": 187
+     },
+     "realized_over_predicted": 0.49037427298494285
+    }
+   }
+  },
+  "ranking": {
+   "FULL vs WV": {
+    "units": 1322,
+    "pooled_spearman": {
+     "FULL": {
+      "estimate": 0.1691262843858655,
+      "low": 0.05208800206974058,
+      "high": 0.2669636748686481,
+      "p": 0.006,
+      "n": 1322,
+      "clusters": 187
+     },
+     "WV": {
+      "estimate": 0.09701476289285732,
+      "low": -0.002063583566275239,
+      "high": 0.19103961920596332,
+      "p": 0.052,
+      "n": 1322,
+      "clusters": 187
+     },
+     "FULL - WV": {
+      "estimate": 0.07211152149300817,
+      "low": -0.006771827519372793,
+      "high": 0.14035411393890893,
+      "p": 0.066,
+      "n": 1322,
+      "clusters": 187
+     }
+    },
+    "within_state_concordance": {
+     "FULL": {
+      "estimate": 0.6125730994152047,
+      "low": 0.48812968065564505,
+      "high": 0.7254962820342583,
+      "p": 0.0,
+      "n": 187,
+      "clusters": 187,
+      "pairs": 342.0
+     },
+     "WV": {
+      "estimate": 0.6445396145610278,
+      "low": 0.5577090592334495,
+      "high": 0.7256294106427618,
+      "p": 0.0,
+      "n": 187,
+      "clusters": 187,
+      "pairs": 467.0
+     },
+     "FULL - WV": {
+      "estimate": -0.03196651514582316,
+      "low": -0.11508936708945341,
+      "high": 0.0304035786624477,
+      "p": 0.356,
+      "n": 187,
+      "clusters": 187
+     }
+    }
+   },
+   "FULL vs P2": {
+    "units": 1322,
+    "pooled_spearman": {
+     "FULL": {
+      "estimate": 0.1691262843858655,
+      "low": 0.05208800206974058,
+      "high": 0.2669636748686481,
+      "p": 0.006,
+      "n": 1322,
+      "clusters": 187
+     },
+     "P2": {
+      "estimate": 0.10058200956419583,
+      "low": 0.002066249156308725,
+      "high": 0.19519201004344724,
+      "p": 0.044,
+      "n": 1322,
+      "clusters": 187
+     },
+     "FULL - P2": {
+      "estimate": 0.06854427482166967,
+      "low": -0.008145749858904525,
+      "high": 0.1346213610104392,
+      "p": 0.071,
+      "n": 1322,
+      "clusters": 187
+     }
+    },
+    "within_state_concordance": {
+     "FULL": {
+      "estimate": 0.6125730994152047,
+      "low": 0.48812968065564505,
+      "high": 0.7254962820342583,
+      "p": 0.0,
+      "n": 187,
+      "clusters": 187,
+      "pairs": 342.0
+     },
+     "P2": {
+      "estimate": 0.6445396145610278,
+      "low": 0.5565027476967835,
+      "high": 0.7251263594773032,
+      "p": 0.0,
+      "n": 187,
+      "clusters": 187,
+      "pairs": 467.0
+     },
+     "FULL - P2": {
+      "estimate": -0.03196651514582316,
+      "low": -0.11548151806494611,
+      "high": 0.03224685254848808,
+      "p": 0.376,
+      "n": 187,
+      "clusters": 187
+     }
+    }
+   }
+  },
+  "program": {
+   "tool_alt_arms": 187,
+   "abstention": {
+    "prior (frozen artifact)": 0.28846153846153844,
+    "training panels": {
+     "abstained": 7,
+     "responses": 16,
+     "prior": 0.28846153846153844
+    },
+    "alt program answers (report tally: any answer, unweighted)": 0.6042780748663101,
+    "alt program usable answer, unweighted": 0.6042780748663101,
+    "alt program usable answer, weighted": 0.6042780748663101,
+    "stage-0 program usable answer, weighted": 0.6203208556149733
+   },
+   "kappa": 0.056264378640104175,
+   "kappa_same": 0.25080462697697176,
+   "trap_weight": 1.7987428833407008e-08,
+   "kappa_trap": 0.24996611764180154,
+   "echo (report tally: string-equal answers, both answered)": {
+    "alt wrong": 30,
+    "alt wrong and equal to stage-0 program": 6,
+    "rate": 0.2,
+    "alt right": 54,
+    "alt right and equal": 45
+   },
+   "echo (equivalence clusters, both programs wrong)": {
+    "pairs": 19,
+    "alt joins the stage-0 program's cluster": 7,
+    "rate": 0.3684210526315789,
+    "model collision rate for a same-author wrong answer: kappa_same": 0.25080462697697176,
+    "trap-mixture marginal (1 - pi) kappa_same + pi max(kappa_same, kappa_trap)": 0.25080462697697176
+   },
+   "predictive check of the program attempt": {
+    "FULL": {
+     "abstain": 0.2884615384615384,
+     "correct": 0.4362367455340329,
+     "new": 0.25753695004765637,
+     "echo": 0.41153857373300357
+    },
+    "WV": {
+     "abstain": 0.2884615384615384,
+     "correct": 0.3811796330838072,
+     "new": 0.34710532393603977,
+     "echo": 0.2570032885811155
+    },
+    "P2": {
+     "abstain": 0.2884615384615384,
+     "correct": 0.38117963308370484,
+     "new": 0.34440535372522085,
+     "echo": 0.2577511289269552
+    },
+    "WVk": {
+     "abstain": 0.2884615384615384,
+     "correct": 0.3811796330838072,
+     "new": 0.3471053228294846,
+     "echo": 0.2570032889322284
+    },
+    "realized": {
+     "abstain": 0.39572192513368987,
+     "correct": 0.3689839572192513,
+     "new": 0.18181818181818182,
+     "echo": 0.49137931034482757
+    },
+    "n (echo: states where the stage-0 program answered)": 116
+   }
+  }
+ },
+ "_combined (exploratory Stouffer over teams)": {
+  "FULL vs WV": {
+   "pooled Spearman difference": {
+    "teams": {
+     "lane": {
+      "estimate": 0.05278132650517012,
+      "p": 0.088
+     },
+     "sat26": {
+      "estimate": 0.07211152149300817,
+      "p": 0.066
+     }
+    },
+    "z": 2.5063166981576748,
+    "p_one_sided (FULL better)": 0.006099814724960216,
+    "p_two_sided": 0.012199629449920433
+   },
+   "within-state concordance difference": {
+    "teams": {
+     "lane": {
+      "estimate": 0.01617693772900597,
+      "p": 0.391
+     },
+     "sat26": {
+      "estimate": -0.03196651514582316,
+      "p": 0.356
+     }
+    },
+    "z": -0.04610941326097541,
+    "p_one_sided (FULL better)": 0.5183884783536925,
+    "p_two_sided": 0.963223043292615
+   },
+   "purchase effect at mu=0 (FULL decides)": {
+    "teams": {
+     "lane": {
+      "estimate": -0.004526935264825713,
+      "p": 0.617
+     },
+     "sat26": {
+      "estimate": 0.0053475935828877,
+      "p": 0.726
+     }
+    },
+    "z": -0.10582226607817923,
+    "p_one_sided (FULL better)": 0.542138314897172,
+    "p_two_sided": 0.9157233702056559
+   },
+   "accuracy after at mu=0 (own decisions)": {
+    "teams": {
+     "lane": {
+      "estimate": -0.008148483476686284,
+      "p": 0.399
+     },
+     "sat26": {
+      "estimate": 0.03208556149732621,
+      "p": 0.003
+     }
+    },
+    "z": 1.50212771718635,
+    "p_one_sided (FULL better)": 0.06653206395672995,
+    "p_two_sided": 0.1330641279134599
+   }
+  },
+  "FULL vs P2": {
+   "pooled Spearman difference": {
+    "teams": {
+     "lane": {
+      "estimate": 0.05087678160621912,
+      "p": 0.085
+     },
+     "sat26": {
+      "estimate": 0.06854427482166967,
+      "p": 0.071
+     }
+    },
+    "z": 2.494574681796981,
+    "p_one_sided (FULL better)": 0.006305409299548115,
+    "p_two_sided": 0.01261081859909623
+   },
+   "within-state concordance difference": {
+    "teams": {
+     "lane": {
+      "estimate": 0.013819248761628211,
+      "p": 0.474
+     },
+     "sat26": {
+      "estimate": -0.03196651514582316,
+      "p": 0.376
+     }
+    },
+    "z": -0.11971633119918507,
+    "p_one_sided (FULL better)": 0.5476460685110563,
+    "p_two_sided": 0.9047078629778874
+   },
+   "purchase effect at mu=0 (FULL decides)": {
+    "teams": {
+     "lane": {
+      "estimate": -0.004526935264825713,
+      "p": 0.617
+     },
+     "sat26": {
+      "estimate": 0.0053475935828877,
+      "p": 0.726
+     }
+    },
+    "z": -0.10582226607817923,
+    "p_one_sided (FULL better)": 0.542138314897172,
+    "p_two_sided": 0.9157233702056559
+   },
+   "accuracy after at mu=0 (own decisions)": {
+    "teams": {
+     "lane": {
+      "estimate": -0.009053870529651425,
+      "p": 0.347
+     },
+     "sat26": {
+      "estimate": 0.03208556149732621,
+      "p": 0.003
+     }
+    },
+    "z": 1.433527263731602,
+    "p_one_sided (FULL better)": 0.07585360662096041,
+    "p_two_sided": 0.15170721324192082
+   }
+  }
+ },
+ "_verdict": "open-weight team (3 x gpt-oss-120b), FULL vs WV: tie at mu=0 (-0.8 [-2.7, +0.9] (p = 0.399), 1579 states); tie at the frozen mu* (-1.1 [-3.1, +0.8] (p = 0.314), 1579 states); tie at matched spend (+0.6 [-1.7, +2.9] (p = 0.652)).\nopen-weight team (3 x gpt-oss-120b), FULL vs P2: tie at mu=0 (-0.9 [-2.8, +0.9] (p = 0.347), 1579 states); tie at the frozen mu* (-1.2 [-3.2, +0.6] (p = 0.216), 1579 states); tie at matched spend (+0.8 [-1.5, +3.2] (p = 0.523)).\n2026 team (GPT-5-mini, Haiku 4.5, DeepSeek-V3), FULL vs WV: FULL beats WV at mu=0 (+3.2 [+1.1, +5.9] (p = 0.003), 187 states); tie at the frozen mu* (+2.1 [+0.0, +4.8] (p = 0.118), 187 states); tie at matched spend (+1.6 [-0.5, +4.3] (p = 0.231)).\n2026 team (GPT-5-mini, Haiku 4.5, DeepSeek-V3), FULL vs P2: FULL beats P2 at mu=0 (+3.2 [+1.1, +5.9] (p = 0.003), 187 states); tie at the frozen mu* (+1.6 [-1.1, +4.8] (p = 0.328), 187 states); tie at matched spend (+1.6 [-0.5, +4.3] (p = 0.231)).",
+ "_meta": {
+  "script": "paper/v8_w3_pricing.py",
+  "draws": 2000,
+  "extract_source_sha256": "9b66601a92e05b2d2bca5dd7ccb119680bec9ae5fb4c1603297ec8fd27b0c5bb",
+  "inputs": {
+   "lane": {
+    "plan_sha256": "31947c37a7fc716568de9b13c71b03340ce5a196e51f24089164ad778dce5f7f",
+    "artifact_sha256": "ceee7b3b44a28a2a6764f439701bf9de69ade1a61d1db27baeb2a23b230fc686",
+    "extract_script_sha256": "475bf8e192cad683bb6846f79d149bb37fd32c971fe3ef1c90776da8c4a784ce",
+    "extract_source_sha256": "9b66601a92e05b2d2bca5dd7ccb119680bec9ae5fb4c1603297ec8fd27b0c5bb",
+    "n_states": 1579
+   },
+   "sat26": {
+    "plan_sha256": "35bde66eed188a4fecc8775437dac93a070d1759a3ff4cc139b19fde99f850e1",
+    "artifact_sha256": "d7c6fb7bbba18a70f1a2cb5616620aef7f8c47001609b7355af240e2043a7705",
+    "extract_script_sha256": "475bf8e192cad683bb6846f79d149bb37fd32c971fe3ef1c90776da8c4a784ce",
+    "extract_source_sha256": "9b66601a92e05b2d2bca5dd7ccb119680bec9ae5fb4c1603297ec8fd27b0c5bb",
+    "n_states": 187
+   }
+  },
+  "bootstrap_check": {
+   "_cluster_mean": [
+    0.6381511173565583,
+    0.7327351646228621
+   ],
+   "Boot": [
+    0.6381511173565583,
+    0.7327351646228621
+   ]
+  }
+ }
+}

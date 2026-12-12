@@ -46,17 +46,18 @@ def install_grading_guard():
 
     The frozen thread-based timeout cannot stop exact evaluations that hold the interpreter lock (a fresh-set
     answer contains 5^(2^32)); the guard returns the frozen helper's timeout value instead of hanging. The
-    grading code is identical in every package copy, and the guard agrees with it on every pair it finishes.
+    grading code is identical in every package copy.
+
+    Grading audit (2026-11-17): under load the guard's short deadlines turned plain comparisons into False, so
+    analyses now compare answers through analysis/grading_audit.robust_exact_correct (60 s deadlines, no marking) and
+    read the guarded-era rows re-graded by that module (runs/live_20261018/grading_audit/overlay.json).
     """
     import importlib.util
     spec = importlib.util.spec_from_file_location("v6_worker_guarded", REPO / "scripts" / "v6_worker_guarded.py")
     guard = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(guard)
-    import functools
-    memo = functools.lru_cache(maxsize=None)(guard.guarded_exact_correct)     # a pure function of two strings
-    guard.EQ.exact_correct = memo
-    guard.VERIFY.exact_correct = memo
-    return guard
+    import grading_audit
+    return grading_audit.install(guard)
 
 
 GUARD = install_grading_guard()
@@ -297,6 +298,18 @@ def mech_records(package):
     return out
 
 
+def hint_arm_valid(arm, correct0):
+    """Whether a hint arm's label still holds under the stage-0 grades the analysis reads. The run labelled each hint
+    from its own stage-0 grades (right tutor: tutor right, solver wrong; wrong: both wrong; harm: a wrong tutor's hint
+    to a right solver). The grading audit corrects those grades (analysis/grading_audit.py; one 2026-team state, where
+    a member's infinite answer had been graded right and so served as the right tutor); an arm whose label the
+    corrected grades contradict no longer belongs to its contrast and is dropped. On uncorrected grades this is
+    always true, so the prespecified analysis is unchanged everywhere else."""
+    solver, tutor = bool(correct0[arm["solver"]]), bool(correct0[arm["tutor"]])
+    return {"right": tutor and not solver, "wrong": not tutor and not solver,
+            "harm": solver and not tutor}.get(arm.get("arm"), True)
+
+
 def _cluster_mean(values, clusters, draws=2000, seed=0):
     """Mean with a problem-clustered bootstrap 95% CI."""
     values, clusters = np.asarray(values, float), np.asarray(clusters)
@@ -343,7 +356,8 @@ def hint_trial(package, draws):
                     outcome[f"fresh k={arm['k']}"] = bool(new and new[0])
                 elif arm["kind"] == "placebo" and arm["solver"] == s:
                     outcome["placebo"] = bool(new and new[0])
-                elif arm["kind"] == "hint" and arm["solver"] == s and arm["arm"] in ("right", "wrong"):
+                elif (arm["kind"] == "hint" and arm["solver"] == s and arm["arm"] in ("right", "wrong")
+                      and hint_arm_valid(arm, correct0)):
                     delivered = bool(hint and hint.get("delivered"))
                     residual = bool(hint and (hint.get("residual_audit") or {}).get("residual_pass"))
                     outcome[f"{arm['arm']} hint"] = bool(new and new[0])
@@ -359,7 +373,7 @@ def hint_trial(package, draws):
             clusters["_units"].append(cluster)
         for key, (g, hint) in by_arm.items():
             arm = json.loads(key)
-            if arm["kind"] == "hint" and arm["arm"] == "harm":
+            if arm["kind"] == "hint" and arm["arm"] == "harm" and hint_arm_valid(arm, correct0):
                 new = g["new_correct"]
                 delivered = bool(hint and hint.get("delivered"))
                 harm["itt"].append(float(delivered and not (new and new[0])))
@@ -440,7 +454,8 @@ def voc_calibration(package, draws):
         for row in rows:
             weight = 1 if not all(row["stage0_member_correct"]) else ALL_CORRECT_WEIGHT[package]
             for g in row["arms"]:
-                if test(g["arm"]) and g["predicted_voc"] is not None:
+                if (test(g["arm"]) and g["predicted_voc"] is not None
+                        and (g["arm"]["kind"] != "hint" or hint_arm_valid(g["arm"], row["stage0_member_correct"]))):
                     predicted.append(float(g["predicted_voc"]))
                     realized.append(float(g["post_correct"]) - float(row["stage0_correct"]))
                     weights.append(weight)

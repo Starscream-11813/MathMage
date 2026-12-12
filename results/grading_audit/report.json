@@ -1,0 +1,46 @@
+{
+ "waves 1-3": {
+  "answers": 39400,
+  "right -> wrong (infinite answer)": 3,
+  "rows changed": 4,
+  "outcomes changed": 1
+ },
+ "wave 4": {
+  "answers": 47677,
+  "right -> wrong (infinite answer)": 49,
+  "rows changed": 42,
+  "outcomes changed": 12
+ },
+ "parity I": {
+  "answers": 17909,
+  "right -> wrong (infinite answer)": 25,
+  "wrong -> right": 119,
+  "fallback answer re-chosen": 3,
+  "rows changed": 78,
+  "outcomes changed": 43
+ },
+ "parity II": {
+  "answers": 28711,
+  "wrong -> right": 26,
+  "fallback answer re-chosen": 1,
+  "right -> wrong (infinite answer)": 2,
+  "rows changed": 22,
+  "outcomes changed": 8
+ },
+ "wave 5": {
+  "answers": 20552,
+  "right -> wrong (infinite answer)": 1,
+  "wrong -> right": 330,
+  "fallback answer re-chosen": 1,
+  "right -> wrong (re-chosen answer)": 1,
+  "rows changed": 157,
+  "outcomes changed": 125
+ },
+ "MathMage-R": {
+  "answers": 6931,
+  "wrong -> right": 139,
+  "right -> wrong (infinite answer)": 11,
+  "rows changed": 51,
+  "outcomes changed": 40
+ }
+}

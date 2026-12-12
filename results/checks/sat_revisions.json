@@ -1,0 +1,184 @@
+{
+ "E1": {
+  "n": 237,
+  "revisions_bought": 121,
+  "revisions_per_problem": 0.510548523206751,
+  "problems_with_revision": 73,
+  "revisions_distribution": {
+   "0": 164,
+   "1": 25,
+   "2": 48
+  },
+  "wins_vs_mu*": 9,
+  "losses_vs_mu*": 5,
+  "changed_without_revision": 1,
+  "available_revisions": {
+   "haiku-4.5": 237,
+   "deepseek-v3": 237
+  },
+  "available_total": 474,
+  "revision_correct_rate": {
+   "haiku-4.5": 0.6666666666666666,
+   "deepseek-v3": 0.6497890295358649
+  },
+  "stage0_correct_rate_by_k": {
+   "0": 0.5232067510548524,
+   "1": 0.4936708860759494,
+   "2": 0.5485232067510548
+  },
+  "by_benchmark": {
+   "aime_2024": {
+    "n": 30,
+    "revisions": 17,
+    "wins": 2,
+    "losses": 0
+   },
+   "aime_2025": {
+    "n": 30,
+    "revisions": 28,
+    "wins": 2,
+    "losses": 1
+   },
+   "aime_2026": {
+    "n": 30,
+    "revisions": 31,
+    "wins": 3,
+    "losses": 2
+   },
+   "hmmt_feb_2026": {
+    "n": 33,
+    "revisions": 26,
+    "wins": 1,
+    "losses": 0
+   },
+   "tqa_phys": {
+    "n": 114,
+    "revisions": 19,
+    "wins": 1,
+    "losses": 2
+   }
+  },
+  "loss_items": [
+   "aime_2025/25",
+   "aime_2026/02",
+   "aime_2026/09",
+   "tqa_phys/panlu/physical_pendulum1",
+   "tqa_phys/wenhuchen/optics1"
+  ],
+  "win_items": [
+   "aime_2024/13",
+   "aime_2024/24",
+   "aime_2025/10",
+   "aime_2025/22",
+   "aime_2026/11",
+   "aime_2026/26",
+   "aime_2026/30",
+   "hmmt_feb_2026/02",
+   "tqa_phys/panlu/sound_wave_amplitude1"
+  ]
+ },
+ "sat216": {
+  "n": 216,
+  "revisions_bought": 164,
+  "revisions_per_problem": 0.7592592592592593,
+  "problems_with_revision": 107,
+  "revisions_distribution": {
+   "0": 109,
+   "1": 50,
+   "2": 57
+  },
+  "wins_vs_mu*": 7,
+  "losses_vs_mu*": 10,
+  "changed_without_revision": 0,
+  "available_revisions": {
+   "haiku-4.5": 216,
+   "deepseek-v3": 216
+  },
+  "available_total": 432,
+  "revision_correct_rate": {
+   "haiku-4.5": 0.6018518518518519,
+   "deepseek-v3": 0.5879629629629629
+  },
+  "stage0_correct_rate_by_k": {
+   "0": 0.4537037037037037,
+   "1": 0.33796296296296297,
+   "2": 0.38425925925925924
+  },
+  "by_benchmark": {
+   "aime_2026": {
+    "n": 30,
+    "revisions": 31,
+    "wins": 3,
+    "losses": 2
+   },
+   "brumo_2025": {
+    "n": 30,
+    "revisions": 18,
+    "wins": 2,
+    "losses": 2
+   },
+   "cmimc_2025": {
+    "n": 40,
+    "revisions": 40,
+    "wins": 0,
+    "losses": 3
+   },
+   "hmmt_feb_2026": {
+    "n": 33,
+    "revisions": 26,
+    "wins": 1,
+    "losses": 0
+   },
+   "hmmt_nov_2025": {
+    "n": 30,
+    "revisions": 24,
+    "wins": 0,
+    "losses": 2
+   },
+   "smt_2025": {
+    "n": 53,
+    "revisions": 25,
+    "wins": 1,
+    "losses": 1
+   }
+  },
+  "loss_items": [
+   "aime_2026/02",
+   "aime_2026/09",
+   "brumo_2025/27",
+   "brumo_2025/29",
+   "cmimc_2025/26",
+   "cmimc_2025/33",
+   "cmimc_2025/39",
+   "hmmt_nov_2025/18",
+   "hmmt_nov_2025/21",
+   "smt_2025/34"
+  ],
+  "win_items": [
+   "aime_2026/11",
+   "aime_2026/26",
+   "aime_2026/30",
+   "brumo_2025/17",
+   "brumo_2025/21",
+   "hmmt_feb_2026/02",
+   "smt_2025/29"
+  ]
+ },
+ "union": {
+  "n": 390,
+  "revisions_bought": 228,
+  "problems_with_revision": 147,
+  "wins": 12,
+  "losses": 13
+ },
+ "fresh26": {
+  "n_units": 187,
+  "revisions_bought": 100,
+  "revisions_per_unit": 0.5347593582887701
+ },
+ "fresh_open": {
+  "n_units": 1496,
+  "revisions_bought": 150,
+  "revisions_per_unit": 0.10026737967914438
+ }
+}
